@@ -1,0 +1,1001 @@
+job_id,company_id,title,location,job_type,salary_min,salary_max,required_skills,posted_at,closes_at,is_active
+1,296,Backend Developer,Indore,Part-time,800000,1500000,"[""Spark"", ""Python"", ""Kafka"", ""Excel"", ""AWS""]",2024-07-19 20:07:00,2024-09-16 20:07:00,1
+2,26,Backend Developer,Chennai,Part-time,500000,800000,"[""FastAPI"", ""Python"", ""Tableau""]",2024-06-20 07:03:00,2024-07-07 07:03:00,1
+3,19,Frontend Developer,Ahmedabad,Part-time,300000,1200000,"[""React"", ""Data Analysis"", ""MongoDB""]",2024-01-03 19:09:00,2024-03-28 19:09:00,1
+4,117,Cloud Engineer,Pune,Internship,600000,2000000,"[""Docker"", ""Tableau"", ""Machine Learning"", ""Excel""]",2024-03-31 15:52:00,2024-06-25 15:52:00,0
+5,203,QA Engineer,Patna,Internship,400000,1200000,"[""MongoDB"", ""Machine Learning""]",2024-03-05 19:15:00,2024-04-19 19:15:00,1
+6,258,Data Analyst,Nagpur,Full-time,800000,800000,"[""Kafka"", ""Java""]",2024-09-20 02:50:00,2024-11-17 02:50:00,1
+7,91,Product Manager,Chennai,Contract,500000,1200000,"[""Machine Learning"", ""MongoDB"", ""Git""]",2024-11-15 06:14:00,2025-01-18 06:14:00,1
+8,69,QA Engineer,Kochi,Internship,400000,1000000,"[""Docker"", ""Git""]",2024-03-10 12:31:00,2024-04-22 12:31:00,1
+9,201,Cloud Engineer,Patna,Internship,400000,2000000,"[""Tableau"", ""Git"", ""React"", ""Java"", ""Spark""]",2024-06-12 01:49:00,2024-07-08 01:49:00,1
+10,217,Software Engineer,Visakhapatnam,Part-time,400000,1200000,"[""React"", ""Excel"", ""Data Analysis"", ""AWS""]",2024-06-22 22:49:00,2024-07-14 22:49:00,1
+11,166,Backend Developer,Patna,Part-time,600000,1200000,"[""SQL"", ""Kafka"", ""Spark"", ""React"", ""MongoDB""]",2024-01-03 23:21:00,2024-03-16 23:21:00,1
+12,61,Cloud Engineer,Bengaluru,Contract,600000,1200000,"[""Java"", ""FastAPI"", ""Data Analysis"", ""MongoDB""]",2024-08-20 04:12:00,2024-11-15 04:12:00,1
+13,194,Product Manager,Nagpur,Contract,500000,2000000,"[""Django"", ""FastAPI""]",2024-12-06 16:21:00,2024-12-28 16:21:00,1
+14,71,Frontend Developer,Indore,Contract,500000,2000000,"[""React"", ""AWS"", ""Excel"", ""MongoDB""]",2024-07-26 01:47:00,2024-09-01 01:47:00,1
+15,80,Full Stack Developer,Vadodara,Full-time,600000,1000000,"[""Data Analysis"", ""React"", ""MongoDB"", ""Excel"", ""PostgreSQL""]",2024-05-17 06:56:00,2024-07-02 06:56:00,1
+16,75,Data Analyst,Pune,Contract,400000,800000,"[""Data Analysis"", ""Spark"", ""SQL"", ""Docker"", ""Git""]",2024-12-28 08:09:00,2025-02-03 08:09:00,0
+17,132,Product Manager,Kolkata,Full-time,600000,1200000,"[""Java"", ""Machine Learning""]",2024-12-15 18:01:00,2025-01-27 18:01:00,1
+18,168,Software Engineer,Coimbatore,Internship,400000,1000000,"[""React"", ""Python"", ""AWS"", ""Machine Learning"", ""Kafka""]",2024-07-06 17:15:00,2024-09-29 17:15:00,1
+19,219,QA Engineer,Kolkata,Contract,400000,800000,"[""SQL"", ""Kafka"", ""Django"", ""React"", ""MongoDB""]",2024-06-14 02:13:00,2024-08-07 02:13:00,1
+20,184,Full Stack Developer,Kolkata,Internship,800000,1000000,"[""AWS"", ""React"", ""MongoDB"", ""Django""]",2024-06-27 08:28:00,2024-07-21 08:28:00,1
+21,17,DevOps Engineer,Visakhapatnam,Internship,800000,2000000,"[""Docker"", ""Java"", ""Machine Learning"", ""PostgreSQL""]",2024-10-19 04:44:00,2024-11-20 04:44:00,1
+22,286,DevOps Engineer,Patna,Full-time,800000,2000000,"[""FastAPI"", ""Machine Learning""]",2024-06-04 11:29:00,2024-07-03 11:29:00,1
+23,55,Full Stack Developer,Chandigarh,Internship,600000,1200000,"[""Data Analysis"", ""Kafka""]",2024-05-30 19:38:00,2024-07-08 19:38:00,0
+24,213,Product Manager,Lucknow,Part-time,300000,1500000,"[""FastAPI"", ""Python""]",2024-08-10 03:50:00,2024-09-21 03:50:00,1
+25,248,Mobile Developer,Ahmedabad,Part-time,600000,800000,"[""MongoDB"", ""Tableau"", ""Kafka""]",2024-05-03 07:28:00,2024-05-19 07:28:00,1
+26,90,Data Analyst,Surat,Contract,300000,1500000,"[""Node.js"", ""FastAPI"", ""PostgreSQL"", ""SQL"", ""Spark""]",2024-11-06 11:15:00,2024-11-29 11:15:00,1
+27,101,Data Analyst,Vadodara,Full-time,600000,1500000,"[""Docker"", ""Django"", ""Tableau"", ""Excel"", ""Node.js""]",2024-02-15 17:27:00,2024-03-21 17:27:00,1
+28,187,ML Engineer,Ahmedabad,Full-time,600000,1200000,"[""Python"", ""Tableau"", ""Django"", ""FastAPI""]",2024-02-29 19:52:00,2024-04-01 19:52:00,1
+29,278,QA Engineer,Jaipur,Full-time,400000,2000000,"[""Node.js"", ""Django"", ""MongoDB"", ""Machine Learning"", ""Kafka""]",2024-02-27 09:45:00,2024-04-10 09:45:00,1
+30,298,Full Stack Developer,Bengaluru,Contract,400000,1200000,"[""Git"", ""Django""]",2024-08-02 18:40:00,2024-08-23 18:40:00,1
+31,261,ML Engineer,Chandigarh,Internship,800000,2000000,"[""Data Analysis"", ""React"", ""Kafka""]",2024-12-12 23:03:00,2025-01-22 23:03:00,1
+32,111,Full Stack Developer,Kolkata,Contract,800000,1200000,"[""PostgreSQL"", ""Kafka""]",2024-11-13 13:31:00,2025-01-31 13:31:00,1
+33,295,Backend Developer,Chennai,Contract,500000,1000000,"[""FastAPI"", ""Data Analysis"", ""Kafka"", ""Spark"", ""SQL""]",2024-09-19 11:32:00,2024-11-22 11:32:00,1
+34,224,ML Engineer,Kolkata,Contract,800000,1200000,"[""Data Analysis"", ""Tableau"", ""Git"", ""Django""]",2024-02-19 02:29:00,2024-03-18 02:29:00,1
+35,258,Mobile Developer,Chennai,Contract,800000,1500000,"[""Java"", ""PostgreSQL"", ""Node.js""]",2024-12-06 18:33:00,2025-02-01 18:33:00,1
+36,63,Product Manager,Patna,Internship,800000,1200000,"[""SQL"", ""AWS"", ""React""]",2024-06-15 22:40:00,2024-08-03 22:40:00,1
+37,17,Cloud Engineer,Indore,Part-time,600000,1000000,"[""Node.js"", ""Git"", ""MongoDB"", ""Kafka""]",2024-02-06 11:16:00,2024-03-30 11:16:00,1
+38,239,Software Engineer,Kolkata,Contract,500000,1500000,"[""Django"", ""Excel"", ""Java"", ""Spark"", ""Kafka""]",2024-01-12 11:10:00,2024-03-28 11:10:00,0
+39,165,Data Analyst,Mumbai,Full-time,600000,1200000,"[""AWS"", ""Python""]",2024-08-14 18:51:00,2024-10-29 18:51:00,1
+40,53,ML Engineer,Delhi,Contract,300000,800000,"[""Java"", ""Spark"", ""Node.js"", ""AWS"", ""SQL""]",2024-04-26 08:51:00,2024-07-01 08:51:00,1
+41,46,QA Engineer,Kolkata,Full-time,300000,1000000,"[""Java"", ""SQL"", ""Spark"", ""Node.js""]",2024-10-27 04:52:00,2024-12-20 04:52:00,1
+42,29,QA Engineer,Bhopal,Contract,500000,1000000,"[""MongoDB"", ""Spark"", ""Data Analysis""]",2024-12-11 14:11:00,2025-03-08 14:11:00,1
+43,177,Product Manager,Lucknow,Contract,600000,2000000,"[""AWS"", ""Node.js"", ""Django"", ""React""]",2024-01-15 08:39:00,2024-04-01 08:39:00,1
+44,158,QA Engineer,Nagpur,Contract,300000,2000000,"[""Data Analysis"", ""AWS""]",2024-05-05 20:35:00,2024-07-27 20:35:00,1
+45,46,Frontend Developer,Delhi,Full-time,600000,800000,"[""Tableau"", ""Kafka"", ""Java"", ""React"", ""Machine Learning""]",2024-01-28 17:08:00,2024-03-19 17:08:00,1
+46,61,Product Manager,Kochi,Internship,400000,1200000,"[""Java"", ""PostgreSQL"", ""React""]",2024-10-16 07:55:00,2024-12-06 07:55:00,1
+47,82,Data Analyst,Indore,Full-time,600000,1000000,"[""Excel"", ""SQL"", ""Django""]",2024-03-18 03:40:00,2024-06-08 03:40:00,1
+48,44,Mobile Developer,Mumbai,Full-time,400000,1000000,"[""Django"", ""MongoDB"", ""Python""]",2024-11-21 21:33:00,2024-12-19 21:33:00,1
+49,231,Cloud Engineer,Chandigarh,Internship,500000,1500000,"[""Tableau"", ""SQL"", ""Spark"", ""AWS""]",2024-03-12 21:50:00,2024-05-10 21:50:00,1
+50,95,Business Analyst,Indore,Internship,800000,2000000,"[""Machine Learning"", ""AWS"", ""Python"", ""Docker"", ""SQL""]",2024-04-06 11:18:00,2024-06-16 11:18:00,1
+51,30,Frontend Developer,Bengaluru,Part-time,500000,2000000,"[""Tableau"", ""Docker""]",2024-12-25 08:39:00,2025-01-26 08:39:00,1
+52,98,Cloud Engineer,Bhopal,Part-time,400000,2000000,"[""Excel"", ""Docker"", ""Kafka"", ""AWS"", ""Spark""]",2024-01-23 19:41:00,2024-02-09 19:41:00,1
+53,116,Frontend Developer,Kolkata,Internship,600000,1500000,"[""Data Analysis"", ""AWS"", ""Java"", ""FastAPI""]",2024-02-15 00:24:00,2024-04-30 00:24:00,1
+54,267,Cloud Engineer,Patna,Internship,400000,2000000,"[""Kafka"", ""Git"", ""Docker"", ""Spark""]",2024-06-02 18:24:00,2024-08-05 18:24:00,1
+55,187,Mobile Developer,Lucknow,Contract,500000,2000000,"[""MongoDB"", ""Node.js"", ""Python"", ""Excel""]",2024-02-07 00:43:00,2024-03-06 00:43:00,1
+56,239,Software Engineer,Kolkata,Internship,400000,800000,"[""PostgreSQL"", ""Docker"", ""Java"", ""SQL"", ""Machine Learning""]",2024-07-06 03:51:00,2024-09-28 03:51:00,1
+57,294,Data Analyst,Mumbai,Internship,400000,800000,"[""React"", ""Java"", ""Excel"", ""Docker""]",2024-11-17 19:33:00,2024-12-31 19:33:00,1
+58,233,Backend Developer,Vadodara,Contract,600000,1200000,"[""React"", ""Node.js"", ""FastAPI"", ""Kafka""]",2024-09-17 02:03:00,2024-10-20 02:03:00,1
+59,109,Frontend Developer,Mumbai,Internship,400000,1200000,"[""PostgreSQL"", ""Django""]",2024-11-25 01:31:00,2025-02-01 01:31:00,1
+60,61,Backend Developer,Kochi,Contract,600000,1000000,"[""Data Analysis"", ""Kafka""]",2024-09-29 19:39:00,2024-11-04 19:39:00,1
+61,91,Mobile Developer,Vadodara,Contract,600000,1200000,"[""Machine Learning"", ""SQL"", ""Kafka"", ""AWS"", ""Git""]",2024-10-22 22:22:00,2025-01-15 22:22:00,1
+62,156,Full Stack Developer,Bengaluru,Contract,600000,1200000,"[""PostgreSQL"", ""FastAPI"", ""Data Analysis""]",2024-11-02 01:37:00,2025-01-27 01:37:00,1
+63,179,DevOps Engineer,Lucknow,Contract,800000,1500000,"[""MongoDB"", ""FastAPI"", ""Spark"", ""AWS""]",2024-10-11 22:52:00,2024-11-16 22:52:00,1
+64,249,QA Engineer,Mumbai,Contract,300000,2000000,"[""Git"", ""Java"", ""Django"", ""Excel"", ""AWS""]",2024-12-05 10:43:00,2025-02-20 10:43:00,1
+65,173,Data Analyst,Hyderabad,Contract,800000,800000,"[""Node.js"", ""Docker"", ""FastAPI"", ""Tableau""]",2024-10-24 13:59:00,2024-12-12 13:59:00,1
+66,194,Cloud Engineer,Kochi,Contract,300000,2000000,"[""AWS"", ""Django""]",2024-06-07 05:27:00,2024-07-24 05:27:00,1
+67,113,Business Analyst,Pune,Contract,300000,1200000,"[""FastAPI"", ""Node.js""]",2024-01-04 22:40:00,2024-03-07 22:40:00,1
+68,15,Mobile Developer,Vadodara,Internship,400000,1200000,"[""React"", ""Machine Learning"", ""Excel""]",2024-06-18 00:54:00,2024-07-22 00:54:00,1
+69,136,QA Engineer,Indore,Internship,600000,1500000,"[""Docker"", ""React"", ""AWS""]",2024-03-30 18:52:00,2024-05-19 18:52:00,1
+70,47,ML Engineer,Hyderabad,Internship,800000,1200000,"[""Git"", ""Excel"", ""Docker"", ""React""]",2024-05-14 18:54:00,2024-07-27 18:54:00,0
+71,293,Cloud Engineer,Vadodara,Full-time,600000,2000000,"[""Excel"", ""Git"", ""Docker"", ""SQL""]",2024-04-26 10:32:00,2024-06-16 10:32:00,1
+72,41,Backend Developer,Mumbai,Full-time,300000,2000000,"[""MongoDB"", ""AWS""]",2024-08-30 20:43:00,2024-10-24 20:43:00,1
+73,63,Data Analyst,Lucknow,Part-time,400000,1000000,"[""Python"", ""React"", ""Java"", ""Machine Learning"", ""Docker""]",2024-08-22 07:49:00,2024-09-13 07:49:00,1
+74,53,Cloud Engineer,Surat,Contract,300000,800000,"[""MongoDB"", ""Git"", ""Data Analysis"", ""Node.js""]",2024-12-10 10:38:00,2025-02-11 10:38:00,0
+75,87,Data Analyst,Mumbai,Contract,400000,800000,"[""SQL"", ""Spark"", ""Machine Learning"", ""Tableau""]",2024-05-28 11:38:00,2024-07-15 11:38:00,1
+76,19,Product Manager,Visakhapatnam,Part-time,400000,1200000,"[""Java"", ""Git"", ""AWS"", ""Kafka""]",2024-07-27 10:17:00,2024-10-21 10:17:00,1
+77,105,Product Manager,Bhopal,Part-time,600000,800000,"[""Django"", ""Python"", ""Kafka"", ""Java"", ""Docker""]",2024-03-02 19:03:00,2024-05-28 19:03:00,1
+78,52,Backend Developer,Visakhapatnam,Contract,800000,1000000,"[""Docker"", ""Git"", ""Spark"", ""Tableau"", ""SQL""]",2024-05-21 03:13:00,2024-07-20 03:13:00,1
+79,68,Backend Developer,Nagpur,Full-time,500000,1500000,"[""Python"", ""FastAPI"", ""Kafka"", ""Spark""]",2024-02-01 22:26:00,2024-04-29 22:26:00,1
+80,10,Software Engineer,Pune,Internship,500000,800000,"[""Python"", ""Tableau"", ""Git""]",2024-04-01 15:27:00,2024-04-30 15:27:00,0
+81,172,Product Manager,Kolkata,Contract,800000,1200000,"[""Kafka"", ""Git"", ""FastAPI""]",2024-12-28 12:37:00,2025-01-25 12:37:00,1
+82,138,Cloud Engineer,Bengaluru,Internship,800000,1500000,"[""Python"", ""React"", ""SQL"", ""Docker"", ""Django""]",2024-09-01 11:36:00,2024-11-19 11:36:00,1
+83,119,Frontend Developer,Kochi,Contract,400000,1000000,"[""React"", ""Tableau"", ""Excel""]",2024-12-26 21:05:00,2025-01-24 21:05:00,1
+84,7,Mobile Developer,Surat,Full-time,400000,1500000,"[""FastAPI"", ""Excel"", ""Spark"", ""Git"", ""Tableau""]",2024-02-11 20:57:00,2024-04-21 20:57:00,1
+85,36,Frontend Developer,Pune,Internship,300000,2000000,"[""Machine Learning"", ""Java"", ""AWS""]",2024-11-11 20:02:00,2025-01-29 20:02:00,1
+86,163,Data Analyst,Vadodara,Part-time,800000,2000000,"[""FastAPI"", ""Tableau""]",2024-05-30 21:52:00,2024-07-13 21:52:00,1
+87,149,Backend Developer,Chandigarh,Full-time,300000,1000000,"[""Machine Learning"", ""Node.js"", ""Tableau"", ""Django""]",2024-08-31 03:51:00,2024-09-18 03:51:00,1
+88,115,Mobile Developer,Hyderabad,Internship,600000,1500000,"[""Data Analysis"", ""Tableau"", ""Java"", ""React""]",2024-01-23 22:07:00,2024-04-15 22:07:00,0
+89,294,Backend Developer,Chandigarh,Full-time,600000,1000000,"[""Excel"", ""Git"", ""React""]",2024-01-31 10:47:00,2024-04-14 10:47:00,1
+90,25,Data Analyst,Chandigarh,Internship,800000,1500000,"[""Kafka"", ""Git"", ""AWS"", ""Data Analysis"", ""SQL""]",2024-09-13 05:48:00,2024-10-17 05:48:00,1
+91,214,Backend Developer,Delhi,Internship,300000,1000000,"[""Python"", ""PostgreSQL"", ""Django"", ""Data Analysis""]",2024-07-16 14:00:00,2024-08-05 14:00:00,1
+92,200,Backend Developer,Patna,Internship,300000,1000000,"[""Java"", ""React"", ""Spark"", ""MongoDB""]",2024-11-21 20:21:00,2025-01-01 20:21:00,1
+93,168,Software Engineer,Patna,Internship,800000,800000,"[""Spark"", ""Tableau"", ""Git"", ""Node.js""]",2024-11-06 12:34:00,2025-02-02 12:34:00,1
+94,225,Backend Developer,Bhopal,Contract,600000,1000000,"[""AWS"", ""MongoDB""]",2024-10-25 08:47:00,2025-01-23 08:47:00,1
+95,230,ML Engineer,Nagpur,Internship,800000,1200000,"[""Tableau"", ""Django""]",2024-06-05 04:43:00,2024-07-02 04:43:00,1
+96,216,QA Engineer,Bhopal,Part-time,500000,2000000,"[""AWS"", ""Docker""]",2024-05-25 09:16:00,2024-07-17 09:16:00,1
+97,262,Business Analyst,Indore,Contract,600000,1200000,"[""Kafka"", ""Excel""]",2024-03-09 22:56:00,2024-05-27 22:56:00,0
+98,286,Full Stack Developer,Chennai,Full-time,400000,2000000,"[""Excel"", ""FastAPI""]",2024-05-08 07:05:00,2024-07-21 07:05:00,1
+99,270,Frontend Developer,Vadodara,Internship,600000,1500000,"[""Node.js"", ""PostgreSQL"", ""React"", ""Machine Learning"", ""Kafka""]",2024-11-12 15:21:00,2024-12-29 15:21:00,0
+100,163,Software Engineer,Kolkata,Internship,500000,800000,"[""AWS"", ""MongoDB"", ""Node.js""]",2024-03-24 08:07:00,2024-04-28 08:07:00,1
+101,153,Data Analyst,Vadodara,Part-time,500000,1000000,"[""Java"", ""Kafka"", ""FastAPI"", ""React"", ""SQL""]",2024-08-21 04:02:00,2024-10-30 04:02:00,1
+102,251,Product Manager,Kolkata,Internship,500000,1000000,"[""Python"", ""Spark""]",2024-11-05 17:42:00,2025-01-29 17:42:00,1
+103,188,ML Engineer,Visakhapatnam,Internship,600000,1000000,"[""SQL"", ""Spark"", ""Tableau""]",2024-09-28 06:40:00,2024-12-09 06:40:00,0
+104,286,Business Analyst,Bhopal,Full-time,800000,800000,"[""Tableau"", ""Machine Learning""]",2024-07-08 03:46:00,2024-07-29 03:46:00,1
+105,147,Backend Developer,Mumbai,Part-time,500000,1000000,"[""Docker"", ""Kafka"", ""Data Analysis""]",2024-09-11 22:35:00,2024-10-25 22:35:00,0
+106,233,QA Engineer,Hyderabad,Part-time,400000,800000,"[""Java"", ""Data Analysis"", ""Machine Learning"", ""Node.js""]",2024-04-10 06:18:00,2024-07-05 06:18:00,1
+107,13,Cloud Engineer,Bengaluru,Part-time,400000,800000,"[""Data Analysis"", ""Excel"", ""Node.js"", ""MongoDB"", ""Docker""]",2024-04-10 20:49:00,2024-04-28 20:49:00,1
+108,88,Full Stack Developer,Jaipur,Part-time,800000,1000000,"[""MongoDB"", ""React""]",2024-12-02 16:41:00,2025-02-17 16:41:00,0
+109,277,Cloud Engineer,Nagpur,Full-time,300000,1000000,"[""React"", ""Spark"", ""Machine Learning"", ""Excel""]",2024-02-12 05:23:00,2024-04-29 05:23:00,1
+110,91,Software Engineer,Surat,Part-time,800000,2000000,"[""Git"", ""Node.js""]",2024-05-23 09:41:00,2024-07-22 09:41:00,0
+111,290,Product Manager,Kochi,Contract,300000,1500000,"[""Git"", ""Java"", ""React"", ""PostgreSQL"", ""Tableau""]",2024-10-03 06:05:00,2024-10-28 06:05:00,1
+112,74,Product Manager,Surat,Part-time,300000,800000,"[""Excel"", ""React"", ""Django""]",2024-07-09 08:18:00,2024-07-25 08:18:00,1
+113,18,Software Engineer,Kolkata,Part-time,600000,2000000,"[""MongoDB"", ""AWS"", ""Excel"", ""Spark""]",2024-08-29 11:05:00,2024-09-15 11:05:00,1
+114,139,Product Manager,Bengaluru,Contract,500000,2000000,"[""Django"", ""Excel""]",2024-08-31 20:15:00,2024-11-23 20:15:00,0
+115,40,Business Analyst,Pune,Internship,600000,1000000,"[""Node.js"", ""Docker"", ""React"", ""Java"", ""SQL""]",2024-03-31 03:11:00,2024-06-28 03:11:00,1
+116,45,Software Engineer,Chennai,Part-time,400000,1000000,"[""Python"", ""Git"", ""Java"", ""Data Analysis"", ""Django""]",2024-09-23 01:47:00,2024-11-02 01:47:00,1
+117,180,Backend Developer,Chennai,Internship,500000,1200000,"[""Docker"", ""Tableau"", ""MongoDB"", ""Data Analysis"", ""React""]",2024-05-30 17:46:00,2024-07-05 17:46:00,0
+118,190,ML Engineer,Vadodara,Full-time,400000,1500000,"[""Excel"", ""Git"", ""AWS"", ""SQL""]",2024-08-09 19:05:00,2024-09-30 19:05:00,0
+119,224,DevOps Engineer,Surat,Part-time,400000,1000000,"[""MongoDB"", ""Django"", ""SQL"", ""Excel"", ""Node.js""]",2024-04-14 14:10:00,2024-05-30 14:10:00,1
+120,172,Backend Developer,Chennai,Contract,400000,800000,"[""FastAPI"", ""Tableau"", ""Node.js"", ""Machine Learning""]",2024-10-28 00:17:00,2024-12-26 00:17:00,1
+121,140,Frontend Developer,Kochi,Full-time,800000,1500000,"[""Data Analysis"", ""AWS""]",2024-08-18 17:03:00,2024-10-19 17:03:00,0
+122,36,Data Analyst,Nagpur,Full-time,300000,1200000,"[""Docker"", ""Excel"", ""Git"", ""SQL"", ""Java""]",2024-09-18 19:31:00,2024-10-30 19:31:00,1
+123,144,Backend Developer,Jaipur,Full-time,300000,1200000,"[""Tableau"", ""Data Analysis""]",2024-11-23 23:43:00,2025-01-16 23:43:00,0
+124,269,DevOps Engineer,Visakhapatnam,Full-time,800000,2000000,"[""Docker"", ""Spark"", ""Git""]",2024-08-26 19:50:00,2024-09-16 19:50:00,0
+125,134,ML Engineer,Jaipur,Part-time,500000,2000000,"[""MongoDB"", ""Tableau"", ""Node.js"", ""Machine Learning"", ""Git""]",2024-09-14 20:14:00,2024-11-21 20:14:00,1
+126,156,Frontend Developer,Indore,Internship,600000,1200000,"[""Spark"", ""Tableau"", ""MongoDB"", ""PostgreSQL"", ""Docker""]",2024-03-23 20:37:00,2024-04-13 20:37:00,1
+127,268,Mobile Developer,Nagpur,Part-time,400000,1200000,"[""Java"", ""Spark"", ""React""]",2024-02-01 22:56:00,2024-04-12 22:56:00,1
+128,225,Business Analyst,Vadodara,Contract,500000,800000,"[""Excel"", ""Machine Learning""]",2024-01-03 17:54:00,2024-03-08 17:54:00,0
+129,80,Product Manager,Chandigarh,Internship,400000,1500000,"[""Python"", ""Kafka""]",2024-07-30 15:04:00,2024-10-24 15:04:00,1
+130,98,ML Engineer,Bengaluru,Part-time,500000,1500000,"[""Git"", ""Data Analysis""]",2024-11-14 11:55:00,2025-01-16 11:55:00,0
+131,193,Data Analyst,Ahmedabad,Full-time,300000,1200000,"[""FastAPI"", ""Tableau"", ""React"", ""AWS""]",2024-01-22 18:45:00,2024-03-07 18:45:00,0
+132,37,Mobile Developer,Delhi,Internship,600000,1500000,"[""Spark"", ""Python"", ""Django"", ""AWS""]",2024-03-21 22:36:00,2024-05-10 22:36:00,1
+133,137,Software Engineer,Bengaluru,Full-time,600000,800000,"[""Java"", ""Excel"", ""MongoDB""]",2024-04-23 04:45:00,2024-07-13 04:45:00,1
+134,211,Product Manager,Patna,Full-time,800000,1500000,"[""Excel"", ""MongoDB"", ""Data Analysis"", ""Docker"", ""Java""]",2024-08-23 03:33:00,2024-10-09 03:33:00,0
+135,87,Product Manager,Lucknow,Part-time,300000,800000,"[""Python"", ""Django""]",2024-10-19 04:28:00,2024-12-16 04:28:00,1
+136,27,Software Engineer,Vadodara,Part-time,300000,800000,"[""Node.js"", ""Git"", ""Django""]",2024-11-29 14:30:00,2025-01-19 14:30:00,1
+137,49,Software Engineer,Coimbatore,Contract,400000,1500000,"[""Python"", ""MongoDB""]",2024-02-06 17:00:00,2024-04-08 17:00:00,1
+138,72,Backend Developer,Hyderabad,Internship,600000,2000000,"[""Java"", ""Docker"", ""React""]",2024-01-11 03:00:00,2024-02-13 03:00:00,0
+139,280,Data Analyst,Indore,Internship,500000,2000000,"[""Python"", ""Django""]",2024-01-19 03:59:00,2024-02-11 03:59:00,0
+140,34,Software Engineer,Hyderabad,Contract,800000,1200000,"[""SQL"", ""FastAPI""]",2024-08-11 19:33:00,2024-10-25 19:33:00,1
+141,186,Data Analyst,Patna,Part-time,500000,1000000,"[""Spark"", ""Django"", ""React"", ""Data Analysis""]",2024-04-01 17:09:00,2024-05-04 17:09:00,1
+142,11,Backend Developer,Chandigarh,Contract,500000,2000000,"[""Docker"", ""Kafka"", ""Java"", ""SQL"", ""Git""]",2024-02-25 02:57:00,2024-05-11 02:57:00,1
+143,73,ML Engineer,Jaipur,Full-time,500000,1500000,"[""Docker"", ""Python"", ""Machine Learning"", ""Node.js""]",2024-03-21 22:05:00,2024-06-09 22:05:00,1
+144,215,Frontend Developer,Ahmedabad,Contract,400000,1000000,"[""PostgreSQL"", ""Docker""]",2024-05-08 20:49:00,2024-06-08 20:49:00,1
+145,79,Software Engineer,Chennai,Full-time,600000,800000,"[""Node.js"", ""Python"", ""Excel""]",2024-08-14 15:07:00,2024-09-21 15:07:00,1
+146,237,Full Stack Developer,Lucknow,Internship,400000,2000000,"[""Kafka"", ""Python"", ""MongoDB"", ""PostgreSQL"", ""React""]",2024-09-25 13:28:00,2024-12-02 13:28:00,1
+147,118,Software Engineer,Patna,Part-time,600000,1500000,"[""FastAPI"", ""Machine Learning"", ""Django"", ""Python"", ""Docker""]",2024-01-23 09:39:00,2024-04-01 09:39:00,1
+148,160,Cloud Engineer,Vadodara,Full-time,300000,1200000,"[""React"", ""FastAPI"", ""AWS"", ""Spark"", ""MongoDB""]",2024-12-29 19:54:00,2025-03-08 19:54:00,1
+149,136,QA Engineer,Lucknow,Part-time,500000,1500000,"[""React"", ""Excel"", ""PostgreSQL"", ""Java"", ""Machine Learning""]",2024-05-11 10:40:00,2024-07-28 10:40:00,1
+150,109,Mobile Developer,Pune,Part-time,400000,1000000,"[""PostgreSQL"", ""Django"", ""FastAPI""]",2024-03-26 14:32:00,2024-06-22 14:32:00,0
+151,66,Product Manager,Lucknow,Contract,600000,1200000,"[""Tableau"", ""Java"", ""Data Analysis"", ""PostgreSQL""]",2024-05-11 23:34:00,2024-07-01 23:34:00,1
+152,154,Frontend Developer,Indore,Part-time,500000,2000000,"[""Git"", ""Data Analysis"", ""Machine Learning"", ""React""]",2024-01-15 04:41:00,2024-02-10 04:41:00,1
+153,126,Frontend Developer,Bhopal,Part-time,600000,2000000,"[""Node.js"", ""Spark"", ""FastAPI""]",2024-05-07 09:50:00,2024-07-02 09:50:00,0
+154,77,Mobile Developer,Mumbai,Internship,800000,2000000,"[""React"", ""Data Analysis""]",2024-09-04 21:23:00,2024-10-26 21:23:00,1
+155,38,Cloud Engineer,Bengaluru,Contract,600000,1500000,"[""React"", ""AWS""]",2024-11-21 14:40:00,2025-01-24 14:40:00,0
+156,56,Mobile Developer,Indore,Internship,400000,800000,"[""Excel"", ""Tableau"", ""Machine Learning"", ""Spark""]",2024-02-28 02:22:00,2024-05-19 02:22:00,1
+157,173,Software Engineer,Patna,Full-time,600000,1000000,"[""Git"", ""Python"", ""Kafka"", ""PostgreSQL"", ""Excel""]",2024-07-02 17:29:00,2024-09-05 17:29:00,0
+158,33,Software Engineer,Vadodara,Full-time,300000,800000,"[""AWS"", ""Excel"", ""Python"", ""MongoDB""]",2024-11-06 04:07:00,2025-01-06 04:07:00,1
+159,193,ML Engineer,Indore,Contract,400000,1500000,"[""Data Analysis"", ""Python"", ""Machine Learning"", ""Kafka"", ""FastAPI""]",2024-09-06 07:08:00,2024-09-21 07:08:00,1
+160,214,QA Engineer,Ahmedabad,Full-time,300000,1200000,"[""SQL"", ""Java"", ""PostgreSQL""]",2024-03-25 12:51:00,2024-06-03 12:51:00,1
+161,41,Full Stack Developer,Hyderabad,Contract,400000,1500000,"[""Node.js"", ""Excel"", ""Python"", ""Django""]",2024-11-01 16:55:00,2025-01-14 16:55:00,1
+162,145,Frontend Developer,Coimbatore,Internship,800000,800000,"[""MongoDB"", ""AWS"", ""Node.js"", ""Git"", ""Tableau""]",2024-05-11 23:24:00,2024-06-08 23:24:00,1
+163,183,Business Analyst,Lucknow,Part-time,500000,1000000,"[""MongoDB"", ""Docker"", ""Node.js"", ""Django""]",2024-06-09 09:55:00,2024-06-29 09:55:00,1
+164,157,ML Engineer,Vadodara,Part-time,800000,2000000,"[""Machine Learning"", ""AWS"", ""Docker""]",2024-10-28 15:51:00,2024-12-01 15:51:00,1
+165,78,Data Analyst,Mumbai,Full-time,300000,1200000,"[""React"", ""Kafka"", ""MongoDB"", ""Excel"", ""Tableau""]",2024-05-31 00:46:00,2024-07-19 00:46:00,1
+166,17,QA Engineer,Bhopal,Part-time,800000,2000000,"[""Django"", ""Node.js"", ""FastAPI"", ""AWS"", ""SQL""]",2024-05-23 11:13:00,2024-08-17 11:13:00,0
+167,124,QA Engineer,Mumbai,Full-time,400000,1200000,"[""Data Analysis"", ""Docker"", ""Machine Learning"", ""FastAPI""]",2024-04-20 07:36:00,2024-06-16 07:36:00,1
+168,250,Mobile Developer,Kolkata,Full-time,400000,1200000,"[""AWS"", ""Git"", ""MongoDB""]",2024-07-23 22:13:00,2024-10-03 22:13:00,0
+169,33,Product Manager,Bhopal,Full-time,600000,1000000,"[""Git"", ""Data Analysis"", ""FastAPI""]",2024-03-03 07:06:00,2024-03-31 07:06:00,1
+170,64,ML Engineer,Bengaluru,Contract,600000,2000000,"[""AWS"", ""Excel"", ""MongoDB"", ""PostgreSQL""]",2024-05-30 18:40:00,2024-07-05 18:40:00,1
+171,119,ML Engineer,Vadodara,Internship,500000,2000000,"[""Java"", ""Git""]",2024-02-05 14:59:00,2024-02-27 14:59:00,1
+172,170,DevOps Engineer,Pune,Part-time,400000,2000000,"[""Tableau"", ""Data Analysis"", ""Spark"", ""FastAPI"", ""Java""]",2024-05-22 17:57:00,2024-06-27 17:57:00,1
+173,73,Business Analyst,Nagpur,Part-time,800000,1200000,"[""MongoDB"", ""Kafka"", ""Docker""]",2024-03-19 00:41:00,2024-06-17 00:41:00,1
+174,71,Software Engineer,Patna,Part-time,500000,800000,"[""Django"", ""React"", ""Node.js"", ""Git"", ""Tableau""]",2024-04-23 12:42:00,2024-07-02 12:42:00,1
+175,141,Full Stack Developer,Bengaluru,Part-time,500000,2000000,"[""Data Analysis"", ""React"", ""SQL""]",2024-07-21 16:21:00,2024-10-15 16:21:00,1
+176,163,Full Stack Developer,Mumbai,Internship,600000,1000000,"[""Spark"", ""Java""]",2024-07-14 20:45:00,2024-10-05 20:45:00,1
+177,126,DevOps Engineer,Ahmedabad,Internship,400000,1200000,"[""Kafka"", ""Docker""]",2024-12-20 21:50:00,2025-01-04 21:50:00,0
+178,219,ML Engineer,Indore,Full-time,400000,800000,"[""Excel"", ""Spark"", ""PostgreSQL"", ""Java"", ""Docker""]",2024-03-15 19:42:00,2024-04-09 19:42:00,1
+179,139,Full Stack Developer,Kolkata,Full-time,300000,1500000,"[""Docker"", ""PostgreSQL"", ""MongoDB"", ""Excel""]",2024-09-18 09:43:00,2024-11-12 09:43:00,0
+180,216,QA Engineer,Bhopal,Full-time,800000,1000000,"[""Django"", ""Excel""]",2024-03-03 20:56:00,2024-04-23 20:56:00,1
+181,222,Frontend Developer,Delhi,Contract,600000,1200000,"[""Spark"", ""Django"", ""Kafka"", ""FastAPI"", ""Python""]",2024-03-30 11:14:00,2024-05-14 11:14:00,1
+182,12,Product Manager,Indore,Part-time,600000,800000,"[""Git"", ""Python"", ""Kafka"", ""MongoDB"", ""SQL""]",2024-01-30 05:52:00,2024-03-27 05:52:00,1
+183,191,ML Engineer,Kolkata,Internship,600000,1200000,"[""Tableau"", ""React"", ""Kafka"", ""Java"", ""SQL""]",2024-01-25 13:32:00,2024-03-31 13:32:00,1
+184,101,Cloud Engineer,Nagpur,Contract,800000,1000000,"[""Django"", ""Java"", ""Python"", ""MongoDB""]",2024-01-08 21:48:00,2024-02-24 21:48:00,0
+185,4,Business Analyst,Kochi,Full-time,600000,1000000,"[""Data Analysis"", ""Node.js""]",2024-10-09 21:43:00,2024-11-11 21:43:00,1
+186,295,Frontend Developer,Visakhapatnam,Full-time,800000,2000000,"[""Node.js"", ""React"", ""FastAPI"", ""Machine Learning"", ""Python""]",2024-10-16 03:32:00,2025-01-13 03:32:00,1
+187,234,DevOps Engineer,Mumbai,Full-time,800000,800000,"[""PostgreSQL"", ""Docker"", ""Node.js"", ""SQL"", ""Data Analysis""]",2024-09-25 02:29:00,2024-11-24 02:29:00,1
+188,266,Cloud Engineer,Ahmedabad,Internship,800000,800000,"[""FastAPI"", ""Docker"", ""SQL"", ""Excel"", ""PostgreSQL""]",2024-11-01 02:21:00,2024-12-01 02:21:00,1
+189,149,Cloud Engineer,Ahmedabad,Full-time,400000,1200000,"[""MongoDB"", ""FastAPI"", ""Machine Learning""]",2024-04-15 02:54:00,2024-06-26 02:54:00,1
+190,252,DevOps Engineer,Bhopal,Full-time,300000,2000000,"[""Docker"", ""FastAPI"", ""Spark""]",2024-06-25 10:39:00,2024-08-09 10:39:00,1
+191,57,Product Manager,Pune,Part-time,300000,1200000,"[""Kafka"", ""Data Analysis"", ""FastAPI"", ""SQL""]",2024-06-21 03:24:00,2024-08-01 03:24:00,1
+192,171,Software Engineer,Kolkata,Internship,500000,1500000,"[""MongoDB"", ""AWS""]",2024-04-09 09:07:00,2024-05-22 09:07:00,0
+193,167,Product Manager,Lucknow,Contract,600000,1200000,"[""Tableau"", ""Node.js"", ""React"", ""Kafka""]",2024-07-31 20:32:00,2024-10-09 20:32:00,0
+194,91,Data Analyst,Chennai,Contract,500000,2000000,"[""MongoDB"", ""Tableau"", ""Java"", ""PostgreSQL"", ""Django""]",2024-09-07 06:39:00,2024-12-01 06:39:00,1
+195,107,Full Stack Developer,Indore,Contract,300000,2000000,"[""Docker"", ""FastAPI"", ""Spark"", ""Git"", ""PostgreSQL""]",2024-04-21 02:21:00,2024-05-13 02:21:00,1
+196,252,Data Analyst,Ahmedabad,Contract,300000,1000000,"[""Excel"", ""Spark"", ""Kafka"", ""Node.js""]",2024-09-08 08:18:00,2024-11-22 08:18:00,0
+197,235,Backend Developer,Vadodara,Part-time,600000,1500000,"[""FastAPI"", ""Machine Learning"", ""Java"", ""PostgreSQL""]",2024-02-14 00:27:00,2024-04-15 00:27:00,1
+198,120,Frontend Developer,Indore,Part-time,600000,1500000,"[""AWS"", ""React"", ""Java"", ""FastAPI""]",2024-09-12 20:03:00,2024-10-26 20:03:00,1
+199,300,Product Manager,Hyderabad,Full-time,800000,1000000,"[""Python"", ""Data Analysis""]",2024-12-16 17:16:00,2025-01-24 17:16:00,1
+200,172,QA Engineer,Coimbatore,Internship,600000,800000,"[""Data Analysis"", ""Node.js"", ""Java"", ""React"", ""MongoDB""]",2024-05-20 01:39:00,2024-07-04 01:39:00,1
+201,224,QA Engineer,Bhopal,Full-time,800000,1200000,"[""Spark"", ""Kafka"", ""MongoDB"", ""Git"", ""Docker""]",2024-08-11 12:25:00,2024-09-30 12:25:00,1
+202,180,Business Analyst,Kochi,Contract,600000,2000000,"[""SQL"", ""React"", ""AWS"", ""FastAPI"", ""MongoDB""]",2024-09-26 17:32:00,2024-11-17 17:32:00,1
+203,28,DevOps Engineer,Patna,Internship,400000,2000000,"[""React"", ""Python"", ""Data Analysis"", ""SQL""]",2024-11-04 09:26:00,2024-11-26 09:26:00,1
+204,267,DevOps Engineer,Visakhapatnam,Contract,400000,800000,"[""Excel"", ""Machine Learning""]",2024-12-09 16:25:00,2025-02-11 16:25:00,0
+205,26,ML Engineer,Chennai,Contract,300000,800000,"[""Machine Learning"", ""Java"", ""PostgreSQL"", ""Data Analysis""]",2024-06-18 01:41:00,2024-07-31 01:41:00,1
+206,92,Cloud Engineer,Lucknow,Contract,600000,1500000,"[""Excel"", ""FastAPI""]",2024-02-18 07:13:00,2024-04-15 07:13:00,0
+207,291,Backend Developer,Patna,Part-time,300000,1200000,"[""Data Analysis"", ""Spark"", ""FastAPI"", ""Tableau""]",2024-02-06 00:34:00,2024-03-25 00:34:00,1
+208,230,DevOps Engineer,Kochi,Part-time,400000,800000,"[""Docker"", ""AWS"", ""Kafka""]",2024-02-05 04:44:00,2024-05-01 04:44:00,1
+209,62,ML Engineer,Kolkata,Internship,500000,2000000,"[""Excel"", ""SQL"", ""Machine Learning"", ""FastAPI""]",2024-02-04 08:46:00,2024-03-18 08:46:00,0
+210,296,Software Engineer,Lucknow,Full-time,300000,1000000,"[""React"", ""PostgreSQL"", ""Java"", ""Kafka""]",2024-01-26 01:33:00,2024-03-22 01:33:00,1
+211,252,QA Engineer,Ahmedabad,Internship,300000,1000000,"[""Node.js"", ""AWS"", ""SQL"", ""Kafka""]",2024-05-08 05:56:00,2024-06-22 05:56:00,0
+212,294,Product Manager,Indore,Internship,300000,1500000,"[""AWS"", ""Node.js"", ""Machine Learning"", ""Java"", ""Python""]",2024-08-13 03:51:00,2024-10-31 03:51:00,0
+213,278,Backend Developer,Bengaluru,Contract,300000,1500000,"[""Python"", ""MongoDB"", ""FastAPI"", ""React""]",2024-09-10 04:31:00,2024-10-28 04:31:00,1
+214,141,Cloud Engineer,Indore,Full-time,800000,1500000,"[""SQL"", ""Django"", ""Spark"", ""Kafka""]",2024-03-14 08:43:00,2024-04-04 08:43:00,1
+215,218,ML Engineer,Visakhapatnam,Part-time,800000,1500000,"[""Data Analysis"", ""PostgreSQL"", ""Git""]",2024-05-21 11:30:00,2024-06-10 11:30:00,1
+216,63,Backend Developer,Bengaluru,Internship,800000,800000,"[""Django"", ""MongoDB"", ""Python"", ""Docker"", ""FastAPI""]",2024-08-17 14:06:00,2024-10-29 14:06:00,1
+217,66,Backend Developer,Surat,Part-time,400000,1200000,"[""Docker"", ""Machine Learning"", ""PostgreSQL"", ""Tableau""]",2024-09-07 20:00:00,2024-09-21 20:00:00,0
+218,113,Cloud Engineer,Visakhapatnam,Part-time,800000,800000,"[""AWS"", ""FastAPI"", ""Docker"", ""Spark"", ""Kafka""]",2024-05-28 06:00:00,2024-06-12 06:00:00,1
+219,213,Business Analyst,Lucknow,Part-time,500000,2000000,"[""Machine Learning"", ""Python"", ""Data Analysis""]",2024-11-01 02:42:00,2025-01-23 02:42:00,1
+220,207,Business Analyst,Kochi,Full-time,400000,1500000,"[""Git"", ""MongoDB"", ""Kafka"", ""Django""]",2024-03-13 05:24:00,2024-06-05 05:24:00,0
+221,167,Frontend Developer,Mumbai,Internship,500000,1500000,"[""Data Analysis"", ""Python"", ""React"", ""MongoDB""]",2024-06-16 15:45:00,2024-08-18 15:45:00,1
+222,10,Full Stack Developer,Bengaluru,Internship,400000,1500000,"[""AWS"", ""Excel"", ""Git"", ""MongoDB"", ""Django""]",2024-03-29 11:29:00,2024-05-29 11:29:00,1
+223,119,Data Analyst,Lucknow,Internship,600000,1500000,"[""Node.js"", ""Tableau"", ""MongoDB""]",2024-05-23 10:23:00,2024-08-01 10:23:00,1
+224,258,Software Engineer,Kochi,Full-time,300000,800000,"[""Tableau"", ""Docker"", ""FastAPI""]",2024-01-02 06:35:00,2024-02-04 06:35:00,1
+225,123,Cloud Engineer,Vadodara,Part-time,800000,1500000,"[""Excel"", ""Data Analysis"", ""Kafka""]",2024-11-18 14:41:00,2025-02-15 14:41:00,1
+226,284,Business Analyst,Kolkata,Part-time,800000,2000000,"[""Git"", ""Spark"", ""React""]",2024-04-10 16:28:00,2024-06-17 16:28:00,0
+227,276,Data Analyst,Indore,Contract,400000,1000000,"[""Docker"", ""Java"", ""MongoDB""]",2024-04-17 17:55:00,2024-06-25 17:55:00,0
+228,246,Business Analyst,Kochi,Internship,500000,1000000,"[""Spark"", ""Python""]",2024-11-21 19:53:00,2025-01-04 19:53:00,1
+229,207,Software Engineer,Kolkata,Internship,500000,1000000,"[""Java"", ""Django"", ""PostgreSQL"", ""SQL""]",2024-09-21 08:59:00,2024-12-20 08:59:00,0
+230,95,Business Analyst,Bengaluru,Full-time,600000,1500000,"[""PostgreSQL"", ""Kafka"", ""FastAPI"", ""Excel"", ""Docker""]",2024-03-19 13:42:00,2024-05-27 13:42:00,1
+231,273,Data Analyst,Vadodara,Full-time,500000,2000000,"[""Tableau"", ""FastAPI"", ""Excel"", ""React"", ""Python""]",2024-12-25 19:30:00,2025-01-17 19:30:00,1
+232,218,Backend Developer,Jaipur,Internship,600000,800000,"[""Excel"", ""Kafka""]",2024-12-20 15:17:00,2025-01-08 15:17:00,1
+233,97,DevOps Engineer,Bhopal,Full-time,800000,2000000,"[""React"", ""FastAPI"", ""Django"", ""Java""]",2024-10-11 22:30:00,2024-12-27 22:30:00,1
+234,122,ML Engineer,Kochi,Internship,500000,1500000,"[""Data Analysis"", ""Git"", ""MongoDB"", ""Django"", ""SQL""]",2024-10-24 09:01:00,2024-12-28 09:01:00,0
+235,18,Software Engineer,Surat,Internship,800000,1200000,"[""Spark"", ""Git"", ""Python""]",2024-12-04 22:33:00,2025-01-28 22:33:00,1
+236,220,DevOps Engineer,Patna,Internship,500000,1200000,"[""Docker"", ""SQL""]",2024-11-14 18:58:00,2025-02-01 18:58:00,0
+237,240,QA Engineer,Ahmedabad,Contract,800000,1500000,"[""Tableau"", ""Excel"", ""AWS"", ""Django""]",2024-11-11 00:19:00,2025-01-28 00:19:00,1
+238,201,Data Analyst,Delhi,Part-time,600000,2000000,"[""PostgreSQL"", ""Node.js"", ""Spark"", ""SQL"", ""Kafka""]",2024-07-14 09:39:00,2024-10-08 09:39:00,1
+239,166,Frontend Developer,Ahmedabad,Full-time,300000,1000000,"[""Python"", ""Node.js"", ""PostgreSQL"", ""Django"", ""Machine Learning""]",2024-06-06 12:46:00,2024-06-30 12:46:00,1
+240,224,QA Engineer,Patna,Internship,800000,800000,"[""React"", ""Tableau"", ""Git"", ""Kafka""]",2024-08-31 13:51:00,2024-11-13 13:51:00,0
+241,60,DevOps Engineer,Coimbatore,Full-time,400000,800000,"[""Docker"", ""Python"", ""Java"", ""Spark"", ""Data Analysis""]",2024-07-12 20:38:00,2024-07-27 20:38:00,1
+242,188,Business Analyst,Bhopal,Internship,800000,1000000,"[""Tableau"", ""Kafka"", ""Docker""]",2024-11-12 21:05:00,2025-01-09 21:05:00,1
+243,93,Backend Developer,Hyderabad,Contract,800000,2000000,"[""Tableau"", ""SQL"", ""Data Analysis"", ""AWS""]",2024-08-11 10:11:00,2024-09-21 10:11:00,0
+244,229,DevOps Engineer,Patna,Internship,400000,800000,"[""Kafka"", ""SQL"", ""Docker""]",2024-10-19 18:23:00,2024-11-12 18:23:00,1
+245,247,Software Engineer,Bhopal,Part-time,800000,1200000,"[""Python"", ""FastAPI""]",2024-06-16 18:58:00,2024-07-05 18:58:00,0
+246,33,Backend Developer,Coimbatore,Part-time,500000,800000,"[""SQL"", ""PostgreSQL""]",2024-04-16 13:57:00,2024-05-14 13:57:00,0
+247,118,Business Analyst,Chennai,Full-time,500000,1200000,"[""Kafka"", ""PostgreSQL"", ""Django""]",2024-01-13 21:24:00,2024-04-09 21:24:00,1
+248,283,Full Stack Developer,Delhi,Contract,400000,800000,"[""Java"", ""Docker"", ""Django"", ""FastAPI""]",2024-10-22 07:00:00,2024-11-28 07:00:00,1
+249,50,Backend Developer,Nagpur,Full-time,500000,2000000,"[""Spark"", ""FastAPI"", ""Docker"", ""Node.js""]",2024-04-07 23:06:00,2024-07-03 23:06:00,1
+250,140,Software Engineer,Vadodara,Internship,800000,1500000,"[""AWS"", ""PostgreSQL"", ""SQL"", ""Kafka""]",2024-10-09 02:35:00,2024-11-26 02:35:00,1
+251,191,Full Stack Developer,Coimbatore,Part-time,500000,2000000,"[""Java"", ""Docker"", ""Django"", ""Data Analysis"", ""SQL""]",2024-09-12 20:54:00,2024-10-02 20:54:00,1
+252,300,Mobile Developer,Lucknow,Contract,600000,800000,"[""Python"", ""React"", ""Node.js"", ""FastAPI""]",2024-01-25 11:25:00,2024-02-08 11:25:00,0
+253,27,DevOps Engineer,Indore,Contract,600000,1500000,"[""Git"", ""Python""]",2024-12-10 23:14:00,2025-02-04 23:14:00,0
+254,185,Mobile Developer,Bhopal,Part-time,600000,1200000,"[""Kafka"", ""Data Analysis"", ""MongoDB"", ""AWS"", ""Git""]",2024-11-12 00:53:00,2025-01-30 00:53:00,0
+255,250,Full Stack Developer,Ahmedabad,Part-time,400000,2000000,"[""Data Analysis"", ""Docker""]",2024-10-25 03:59:00,2024-12-17 03:59:00,0
+256,199,Software Engineer,Patna,Full-time,300000,1000000,"[""FastAPI"", ""Tableau"", ""MongoDB"", ""Java"", ""Django""]",2024-02-12 22:50:00,2024-05-08 22:50:00,1
+257,87,Data Analyst,Hyderabad,Full-time,800000,800000,"[""FastAPI"", ""Kafka"", ""Node.js""]",2024-06-06 05:16:00,2024-07-19 05:16:00,1
+258,56,Frontend Developer,Ahmedabad,Full-time,800000,2000000,"[""React"", ""Tableau"", ""Git""]",2024-08-18 06:40:00,2024-11-10 06:40:00,0
+259,107,Full Stack Developer,Indore,Internship,400000,1000000,"[""Tableau"", ""Node.js"", ""Git"", ""Data Analysis"", ""Machine Learning""]",2024-05-07 15:34:00,2024-05-22 15:34:00,1
+260,18,QA Engineer,Chandigarh,Full-time,300000,800000,"[""Kafka"", ""Git"", ""Data Analysis"", ""Tableau""]",2024-10-09 12:26:00,2024-12-30 12:26:00,1
+261,48,ML Engineer,Jaipur,Internship,800000,1200000,"[""Kafka"", ""React"", ""Java"", ""Excel"", ""PostgreSQL""]",2024-08-28 11:55:00,2024-09-17 11:55:00,1
+262,145,Business Analyst,Coimbatore,Full-time,500000,800000,"[""Tableau"", ""FastAPI"", ""Spark"", ""Java""]",2024-12-30 08:39:00,2025-01-26 08:39:00,0
+263,57,Product Manager,Bengaluru,Full-time,300000,1500000,"[""FastAPI"", ""Node.js"", ""Django"", ""Data Analysis""]",2024-12-02 19:21:00,2025-01-17 19:21:00,1
+264,171,Frontend Developer,Indore,Internship,600000,1500000,"[""FastAPI"", ""Git"", ""Spark"", ""AWS"", ""PostgreSQL""]",2024-10-10 11:18:00,2024-12-03 11:18:00,1
+265,68,Frontend Developer,Visakhapatnam,Full-time,600000,1000000,"[""Django"", ""FastAPI"", ""Tableau""]",2024-12-05 07:17:00,2025-01-24 07:17:00,1
+266,270,Mobile Developer,Indore,Full-time,500000,1500000,"[""Kafka"", ""Spark"", ""Excel""]",2024-06-07 19:41:00,2024-07-04 19:41:00,1
+267,192,Frontend Developer,Kolkata,Full-time,500000,800000,"[""SQL"", ""Data Analysis"", ""Git""]",2024-12-30 10:34:00,2025-01-20 10:34:00,1
+268,84,Product Manager,Coimbatore,Contract,600000,1000000,"[""AWS"", ""PostgreSQL"", ""Data Analysis"", ""Excel""]",2024-02-25 14:57:00,2024-03-10 14:57:00,1
+269,248,DevOps Engineer,Bengaluru,Part-time,800000,1000000,"[""Git"", ""Spark"", ""Docker""]",2024-03-30 07:49:00,2024-04-27 07:49:00,1
+270,62,Frontend Developer,Chandigarh,Part-time,500000,800000,"[""AWS"", ""PostgreSQL"", ""Tableau"", ""Python"", ""FastAPI""]",2024-09-24 08:42:00,2024-11-02 08:42:00,1
+271,215,Data Analyst,Kochi,Contract,600000,1200000,"[""MongoDB"", ""Java"", ""Django"", ""Spark"", ""Tableau""]",2024-11-08 15:09:00,2025-02-03 15:09:00,0
+272,64,Data Analyst,Coimbatore,Full-time,800000,1200000,"[""Docker"", ""Kafka"", ""SQL"", ""AWS""]",2024-05-28 08:09:00,2024-07-23 08:09:00,0
+273,189,Backend Developer,Coimbatore,Part-time,400000,1200000,"[""Python"", ""SQL"", ""FastAPI"", ""MongoDB""]",2024-12-05 04:18:00,2025-01-01 04:18:00,1
+274,129,Cloud Engineer,Hyderabad,Contract,500000,1200000,"[""Excel"", ""MongoDB"", ""Git""]",2024-12-09 14:03:00,2025-02-09 14:03:00,0
+275,196,Cloud Engineer,Hyderabad,Contract,600000,800000,"[""AWS"", ""SQL"", ""Git"", ""PostgreSQL"", ""Excel""]",2024-01-11 03:52:00,2024-03-11 03:52:00,1
+276,139,Software Engineer,Vadodara,Full-time,400000,1200000,"[""MongoDB"", ""Spark""]",2024-08-31 13:57:00,2024-11-19 13:57:00,1
+277,294,ML Engineer,Kochi,Full-time,500000,1200000,"[""AWS"", ""Git""]",2024-11-12 00:31:00,2024-12-10 00:31:00,1
+278,168,Business Analyst,Kolkata,Part-time,400000,1500000,"[""PostgreSQL"", ""Machine Learning""]",2024-10-25 22:41:00,2024-12-23 22:41:00,1
+279,26,Business Analyst,Jaipur,Internship,800000,2000000,"[""Django"", ""AWS""]",2024-08-06 23:04:00,2024-10-25 23:04:00,1
+280,12,Cloud Engineer,Vadodara,Full-time,600000,800000,"[""Django"", ""Tableau"", ""Spark"", ""Machine Learning""]",2024-08-27 22:10:00,2024-10-05 22:10:00,1
+281,2,Full Stack Developer,Bhopal,Full-time,800000,2000000,"[""Spark"", ""SQL""]",2024-01-12 21:00:00,2024-03-14 21:00:00,0
+282,15,Backend Developer,Kochi,Part-time,400000,1000000,"[""Machine Learning"", ""Kafka"", ""Data Analysis"", ""Django"", ""Excel""]",2024-09-02 07:13:00,2024-09-22 07:13:00,1
+283,31,Full Stack Developer,Kolkata,Internship,600000,800000,"[""Java"", ""Tableau"", ""PostgreSQL"", ""React""]",2024-08-06 19:54:00,2024-09-30 19:54:00,1
+284,188,Full Stack Developer,Patna,Internship,300000,1200000,"[""PostgreSQL"", ""Data Analysis"", ""AWS""]",2024-06-16 04:10:00,2024-08-22 04:10:00,0
+285,223,Full Stack Developer,Chennai,Part-time,300000,1500000,"[""Python"", ""PostgreSQL""]",2024-02-19 06:43:00,2024-04-17 06:43:00,1
+286,46,Full Stack Developer,Ahmedabad,Full-time,600000,1200000,"[""SQL"", ""Kafka""]",2024-05-10 00:44:00,2024-07-03 00:44:00,1
+287,26,Mobile Developer,Pune,Contract,500000,1000000,"[""Java"", ""Kafka"", ""FastAPI"", ""SQL"", ""Tableau""]",2024-08-10 11:26:00,2024-10-02 11:26:00,1
+288,97,Business Analyst,Jaipur,Internship,500000,1500000,"[""Kafka"", ""Docker"", ""AWS""]",2024-10-21 21:11:00,2024-11-25 21:11:00,1
+289,167,Data Analyst,Kochi,Contract,600000,1200000,"[""Tableau"", ""PostgreSQL"", ""Spark""]",2024-10-14 18:10:00,2024-11-16 18:10:00,1
+290,264,Business Analyst,Vadodara,Contract,600000,1000000,"[""FastAPI"", ""MongoDB"", ""Kafka""]",2024-07-06 10:06:00,2024-08-09 10:06:00,1
+291,2,Data Analyst,Pune,Internship,300000,1000000,"[""Spark"", ""MongoDB"", ""Git""]",2024-08-20 01:13:00,2024-09-13 01:13:00,1
+292,92,Data Analyst,Lucknow,Contract,800000,1000000,"[""AWS"", ""Docker"", ""PostgreSQL"", ""Node.js""]",2024-11-24 21:50:00,2025-01-10 21:50:00,1
+293,218,Business Analyst,Kolkata,Internship,500000,1000000,"[""AWS"", ""Data Analysis"", ""Java"", ""Kafka""]",2024-09-26 22:40:00,2024-11-08 22:40:00,0
+294,89,Data Analyst,Bhopal,Full-time,600000,1000000,"[""Django"", ""FastAPI"", ""Python"", ""Kafka""]",2024-06-23 22:15:00,2024-08-19 22:15:00,1
+295,78,QA Engineer,Jaipur,Part-time,300000,1200000,"[""Docker"", ""FastAPI"", ""React"", ""Python"", ""Tableau""]",2024-09-29 23:36:00,2024-12-24 23:36:00,1
+296,11,Backend Developer,Pune,Full-time,400000,1000000,"[""Git"", ""React"", ""Machine Learning"", ""Java""]",2024-02-09 01:51:00,2024-03-21 01:51:00,0
+297,70,Frontend Developer,Chennai,Contract,500000,800000,"[""Node.js"", ""Machine Learning"", ""FastAPI"", ""MongoDB""]",2024-08-01 19:32:00,2024-09-12 19:32:00,1
+298,59,Full Stack Developer,Jaipur,Contract,400000,1500000,"[""Docker"", ""Java""]",2024-03-09 13:47:00,2024-04-08 13:47:00,1
+299,279,Product Manager,Kochi,Full-time,300000,800000,"[""React"", ""Data Analysis"", ""Machine Learning"", ""Spark""]",2024-03-04 19:25:00,2024-05-19 19:25:00,1
+300,202,Frontend Developer,Chandigarh,Contract,500000,1500000,"[""Data Analysis"", ""Kafka""]",2024-04-05 06:58:00,2024-05-11 06:58:00,1
+301,18,ML Engineer,Surat,Full-time,800000,1500000,"[""Machine Learning"", ""Data Analysis"", ""React""]",2024-10-15 22:12:00,2024-11-09 22:12:00,1
+302,287,QA Engineer,Kochi,Part-time,400000,1500000,"[""Machine Learning"", ""Data Analysis""]",2024-06-23 10:08:00,2024-09-03 10:08:00,1
+303,120,Software Engineer,Vadodara,Part-time,800000,2000000,"[""Git"", ""Python""]",2024-05-25 00:43:00,2024-08-21 00:43:00,1
+304,201,Cloud Engineer,Patna,Internship,800000,800000,"[""AWS"", ""PostgreSQL""]",2024-10-14 13:31:00,2025-01-08 13:31:00,1
+305,5,Software Engineer,Chennai,Contract,300000,1200000,"[""React"", ""MongoDB"", ""Docker"", ""Tableau""]",2024-03-01 05:15:00,2024-03-25 05:15:00,1
+306,105,Frontend Developer,Pune,Part-time,300000,1000000,"[""FastAPI"", ""Kafka"", ""Spark"", ""Django"", ""Tableau""]",2024-04-21 14:13:00,2024-06-16 14:13:00,1
+307,36,Data Analyst,Indore,Internship,300000,800000,"[""Git"", ""SQL"", ""AWS"", ""Kafka"", ""MongoDB""]",2024-10-03 23:17:00,2024-11-13 23:17:00,1
+308,187,Mobile Developer,Lucknow,Internship,300000,800000,"[""Git"", ""PostgreSQL"", ""MongoDB"", ""Java""]",2024-08-24 06:50:00,2024-10-28 06:50:00,1
+309,237,ML Engineer,Patna,Part-time,300000,2000000,"[""Kafka"", ""Django"", ""PostgreSQL"", ""AWS""]",2024-04-14 21:03:00,2024-05-16 21:03:00,1
+310,131,Backend Developer,Kolkata,Full-time,500000,2000000,"[""Docker"", ""Machine Learning"", ""React"", ""SQL""]",2024-06-18 16:19:00,2024-07-28 16:19:00,1
+311,72,Mobile Developer,Mumbai,Full-time,800000,800000,"[""Java"", ""React"", ""Docker"", ""Kafka""]",2024-10-07 13:02:00,2024-12-14 13:02:00,1
+312,2,ML Engineer,Delhi,Contract,300000,800000,"[""Tableau"", ""MongoDB"", ""Kafka""]",2024-06-03 23:06:00,2024-07-24 23:06:00,1
+313,213,Full Stack Developer,Bengaluru,Internship,400000,1500000,"[""PostgreSQL"", ""Node.js"", ""Docker"", ""Git""]",2024-11-03 22:25:00,2024-12-15 22:25:00,1
+314,147,ML Engineer,Kolkata,Part-time,300000,1200000,"[""Tableau"", ""Python"", ""SQL""]",2024-04-22 22:36:00,2024-05-28 22:36:00,1
+315,189,Mobile Developer,Ahmedabad,Part-time,800000,1200000,"[""PostgreSQL"", ""FastAPI"", ""Machine Learning""]",2024-12-28 20:17:00,2025-01-28 20:17:00,1
+316,53,Backend Developer,Chennai,Contract,600000,1500000,"[""Tableau"", ""Machine Learning""]",2024-02-20 17:41:00,2024-05-14 17:41:00,1
+317,1,Backend Developer,Mumbai,Part-time,800000,800000,"[""Excel"", ""Git"", ""React"", ""FastAPI"", ""PostgreSQL""]",2024-10-01 01:38:00,2024-12-16 01:38:00,1
+318,175,Mobile Developer,Kolkata,Internship,300000,1500000,"[""Node.js"", ""Git""]",2024-11-14 02:04:00,2025-01-27 02:04:00,0
+319,1,Business Analyst,Indore,Full-time,500000,1000000,"[""MongoDB"", ""Git"", ""PostgreSQL"", ""SQL"", ""Django""]",2024-05-02 15:38:00,2024-07-15 15:38:00,1
+320,19,Mobile Developer,Hyderabad,Contract,400000,1000000,"[""Python"", ""Kafka"", ""Data Analysis""]",2024-08-27 02:31:00,2024-09-27 02:31:00,0
+321,213,Full Stack Developer,Surat,Contract,300000,1000000,"[""SQL"", ""React"", ""Git""]",2024-04-05 10:24:00,2024-07-01 10:24:00,1
+322,277,QA Engineer,Lucknow,Internship,400000,1500000,"[""Data Analysis"", ""SQL"", ""Git"", ""Node.js"", ""React""]",2024-07-31 16:14:00,2024-09-20 16:14:00,1
+323,292,Data Analyst,Ahmedabad,Full-time,500000,1500000,"[""Data Analysis"", ""Django"", ""FastAPI"", ""Excel""]",2024-11-10 00:13:00,2025-01-02 00:13:00,1
+324,169,Data Analyst,Lucknow,Contract,400000,1000000,"[""Data Analysis"", ""Node.js"", ""Docker""]",2024-07-24 09:26:00,2024-09-01 09:26:00,1
+325,96,QA Engineer,Vadodara,Part-time,800000,2000000,"[""Tableau"", ""FastAPI"", ""Git""]",2024-06-07 16:42:00,2024-08-01 16:42:00,0
+326,114,ML Engineer,Pune,Full-time,800000,1500000,"[""Django"", ""AWS""]",2024-08-21 10:35:00,2024-10-04 10:35:00,1
+327,101,QA Engineer,Bengaluru,Contract,500000,800000,"[""AWS"", ""Tableau"", ""PostgreSQL""]",2024-08-09 09:05:00,2024-09-10 09:05:00,1
+328,8,Data Analyst,Indore,Internship,400000,1500000,"[""Data Analysis"", ""Tableau""]",2024-01-05 14:56:00,2024-03-01 14:56:00,1
+329,178,Backend Developer,Indore,Part-time,400000,1500000,"[""Machine Learning"", ""PostgreSQL"", ""Node.js"", ""Git""]",2024-05-09 03:55:00,2024-05-25 03:55:00,1
+330,146,Frontend Developer,Indore,Part-time,600000,2000000,"[""FastAPI"", ""MongoDB"", ""AWS"", ""Data Analysis"", ""Excel""]",2024-07-26 08:43:00,2024-09-18 08:43:00,1
+331,210,QA Engineer,Kolkata,Full-time,300000,1000000,"[""Excel"", ""Node.js"", ""MongoDB""]",2024-04-05 12:38:00,2024-06-23 12:38:00,1
+332,70,Data Analyst,Surat,Full-time,400000,1500000,"[""React"", ""Django"", ""SQL"", ""Node.js"", ""FastAPI""]",2024-10-14 23:51:00,2025-01-06 23:51:00,1
+333,181,Data Analyst,Lucknow,Part-time,500000,1500000,"[""FastAPI"", ""Java""]",2024-11-15 03:54:00,2025-02-06 03:54:00,1
+334,77,DevOps Engineer,Mumbai,Part-time,800000,1000000,"[""Spark"", ""PostgreSQL"", ""Docker""]",2024-10-05 09:37:00,2024-11-29 09:37:00,1
+335,6,Cloud Engineer,Indore,Part-time,300000,1200000,"[""Data Analysis"", ""Machine Learning"", ""Docker""]",2024-02-06 09:49:00,2024-03-01 09:49:00,0
+336,281,Business Analyst,Chandigarh,Full-time,600000,2000000,"[""Data Analysis"", ""Java""]",2024-08-19 16:38:00,2024-09-07 16:38:00,0
+337,37,Data Analyst,Pune,Full-time,400000,1500000,"[""Python"", ""Node.js"", ""Excel""]",2024-04-23 09:47:00,2024-07-07 09:47:00,0
+338,170,QA Engineer,Hyderabad,Internship,800000,1000000,"[""PostgreSQL"", ""Node.js""]",2024-11-16 11:40:00,2025-02-11 11:40:00,1
+339,284,Backend Developer,Ahmedabad,Internship,800000,2000000,"[""SQL"", ""React"", ""Spark"", ""MongoDB""]",2024-01-24 06:15:00,2024-03-25 06:15:00,1
+340,125,Business Analyst,Surat,Internship,600000,2000000,"[""Django"", ""PostgreSQL"", ""Machine Learning"", ""React"", ""Data Analysis""]",2024-11-13 18:31:00,2025-01-26 18:31:00,1
+341,67,Cloud Engineer,Indore,Part-time,500000,800000,"[""Tableau"", ""Kafka"", ""Django"", ""Machine Learning""]",2024-10-09 22:18:00,2024-11-15 22:18:00,1
+342,80,Software Engineer,Indore,Full-time,500000,2000000,"[""React"", ""Spark"", ""PostgreSQL"", ""SQL""]",2024-04-11 00:57:00,2024-06-15 00:57:00,1
+343,107,Software Engineer,Mumbai,Contract,400000,1000000,"[""AWS"", ""SQL""]",2024-10-29 16:05:00,2024-11-20 16:05:00,1
+344,225,Cloud Engineer,Nagpur,Internship,400000,800000,"[""Python"", ""PostgreSQL"", ""Tableau"", ""AWS""]",2024-10-08 03:48:00,2024-10-31 03:48:00,0
+345,88,Product Manager,Hyderabad,Internship,800000,2000000,"[""Node.js"", ""Spark""]",2024-01-28 09:18:00,2024-03-12 09:18:00,1
+346,210,Data Analyst,Indore,Internship,600000,1000000,"[""Java"", ""Spark"", ""Docker"", ""FastAPI""]",2024-11-28 08:48:00,2024-12-26 08:48:00,1
+347,68,Frontend Developer,Coimbatore,Full-time,400000,1500000,"[""Docker"", ""MongoDB""]",2024-12-01 20:27:00,2025-01-13 20:27:00,1
+348,244,DevOps Engineer,Pune,Internship,600000,1200000,"[""React"", ""Docker"", ""Node.js"", ""Machine Learning""]",2024-05-30 02:02:00,2024-07-14 02:02:00,0
+349,43,DevOps Engineer,Ahmedabad,Contract,600000,2000000,"[""React"", ""FastAPI""]",2024-09-30 06:33:00,2024-11-27 06:33:00,1
+350,257,Full Stack Developer,Kochi,Full-time,400000,1000000,"[""React"", ""Java""]",2024-05-22 22:27:00,2024-07-27 22:27:00,0
+351,267,Mobile Developer,Chandigarh,Full-time,300000,2000000,"[""Spark"", ""SQL"", ""React"", ""FastAPI""]",2024-11-05 20:06:00,2025-01-01 20:06:00,0
+352,68,Frontend Developer,Bhopal,Internship,500000,2000000,"[""Spark"", ""Machine Learning"", ""Python"", ""Java"", ""Django""]",2024-02-18 09:24:00,2024-03-08 09:24:00,1
+353,125,ML Engineer,Nagpur,Internship,300000,1500000,"[""Django"", ""Kafka"", ""Java"", ""SQL"", ""Excel""]",2024-01-25 17:07:00,2024-02-25 17:07:00,1
+354,271,Mobile Developer,Visakhapatnam,Contract,600000,2000000,"[""SQL"", ""Kafka"", ""Data Analysis"", ""FastAPI"", ""Tableau""]",2024-10-14 18:11:00,2024-12-26 18:11:00,1
+355,24,ML Engineer,Bengaluru,Full-time,500000,1500000,"[""Python"", ""Kafka"", ""Machine Learning""]",2024-09-12 21:57:00,2024-11-21 21:57:00,0
+356,41,QA Engineer,Lucknow,Internship,500000,800000,"[""Excel"", ""Python"", ""Tableau"", ""Django""]",2024-03-25 03:13:00,2024-04-22 03:13:00,1
+357,152,Backend Developer,Chandigarh,Part-time,400000,1200000,"[""Python"", ""SQL""]",2024-07-14 18:29:00,2024-10-04 18:29:00,1
+358,127,Full Stack Developer,Bhopal,Full-time,300000,1200000,"[""Git"", ""SQL""]",2024-08-02 16:46:00,2024-09-13 16:46:00,1
+359,14,Product Manager,Indore,Part-time,300000,1500000,"[""Django"", ""React""]",2024-04-11 20:02:00,2024-05-22 20:02:00,1
+360,212,Full Stack Developer,Visakhapatnam,Internship,300000,2000000,"[""Node.js"", ""Spark"", ""AWS"", ""Django"", ""Tableau""]",2024-07-24 17:46:00,2024-09-10 17:46:00,0
+361,200,Cloud Engineer,Indore,Internship,400000,1200000,"[""Tableau"", ""Java"", ""Docker"", ""Machine Learning""]",2024-02-06 16:06:00,2024-04-28 16:06:00,1
+362,88,Data Analyst,Ahmedabad,Part-time,400000,1500000,"[""Python"", ""SQL"", ""FastAPI""]",2024-06-07 15:48:00,2024-08-19 15:48:00,1
+363,57,Product Manager,Pune,Internship,300000,2000000,"[""SQL"", ""PostgreSQL""]",2024-12-04 08:37:00,2025-01-24 08:37:00,1
+364,193,Frontend Developer,Surat,Internship,300000,2000000,"[""Kafka"", ""Data Analysis"", ""Git"", ""Tableau""]",2024-07-18 13:52:00,2024-10-07 13:52:00,0
+365,247,Software Engineer,Bhopal,Part-time,300000,1000000,"[""Docker"", ""Django"", ""Git"", ""Data Analysis"", ""FastAPI""]",2024-12-01 01:51:00,2025-01-23 01:51:00,0
+366,162,DevOps Engineer,Indore,Part-time,600000,800000,"[""PostgreSQL"", ""React"", ""SQL"", ""FastAPI""]",2024-05-22 03:43:00,2024-07-29 03:43:00,1
+367,268,QA Engineer,Mumbai,Contract,800000,2000000,"[""Git"", ""FastAPI"", ""MongoDB""]",2024-01-20 15:01:00,2024-02-16 15:01:00,1
+368,174,Backend Developer,Bhopal,Part-time,600000,800000,"[""Python"", ""Excel"", ""Data Analysis"", ""Machine Learning""]",2024-04-05 13:11:00,2024-06-04 13:11:00,0
+369,275,Software Engineer,Coimbatore,Part-time,300000,2000000,"[""Spark"", ""Data Analysis"", ""Python"", ""FastAPI"", ""Node.js""]",2024-11-06 20:32:00,2024-12-23 20:32:00,1
+370,277,ML Engineer,Kolkata,Internship,300000,800000,"[""Excel"", ""Kafka""]",2024-03-15 05:37:00,2024-05-31 05:37:00,0
+371,5,Cloud Engineer,Mumbai,Contract,300000,800000,"[""MongoDB"", ""FastAPI"", ""Git""]",2024-10-05 18:52:00,2024-11-15 18:52:00,1
+372,55,Full Stack Developer,Delhi,Contract,600000,1200000,"[""Node.js"", ""Git""]",2024-12-02 18:42:00,2024-12-18 18:42:00,1
+373,24,Cloud Engineer,Chandigarh,Full-time,400000,1500000,"[""Tableau"", ""Django""]",2024-09-07 01:43:00,2024-12-06 01:43:00,1
+374,295,Data Analyst,Coimbatore,Internship,800000,1500000,"[""Spark"", ""Data Analysis"", ""Django"", ""SQL""]",2024-11-05 02:49:00,2025-02-03 02:49:00,1
+375,200,Product Manager,Kochi,Full-time,600000,1500000,"[""Machine Learning"", ""FastAPI"", ""AWS"", ""PostgreSQL""]",2024-07-31 02:26:00,2024-09-07 02:26:00,1
+376,184,Full Stack Developer,Visakhapatnam,Part-time,800000,2000000,"[""Tableau"", ""React""]",2024-04-02 22:24:00,2024-04-28 22:24:00,1
+377,228,Product Manager,Delhi,Contract,300000,2000000,"[""Docker"", ""Kafka"", ""Java"", ""Machine Learning"", ""Data Analysis""]",2024-05-12 10:53:00,2024-06-15 10:53:00,1
+378,275,Business Analyst,Indore,Part-time,800000,2000000,"[""Python"", ""React"", ""Excel"", ""PostgreSQL""]",2024-05-31 17:05:00,2024-08-22 17:05:00,1
+379,32,Product Manager,Jaipur,Full-time,500000,1000000,"[""React"", ""Excel""]",2024-10-22 06:33:00,2025-01-03 06:33:00,1
+380,159,Frontend Developer,Visakhapatnam,Internship,800000,800000,"[""Python"", ""AWS"", ""Django"", ""SQL""]",2024-11-15 21:50:00,2025-02-05 21:50:00,1
+381,184,Product Manager,Pune,Internship,600000,1000000,"[""Excel"", ""Kafka"", ""Java"", ""Tableau"", ""Docker""]",2024-09-29 13:43:00,2024-11-07 13:43:00,1
+382,159,DevOps Engineer,Coimbatore,Contract,400000,1000000,"[""Java"", ""Docker""]",2024-05-03 09:20:00,2024-06-23 09:20:00,1
+383,53,Product Manager,Surat,Internship,300000,1500000,"[""SQL"", ""Spark""]",2024-11-03 12:35:00,2025-01-09 12:35:00,0
+384,35,Product Manager,Mumbai,Contract,300000,800000,"[""Data Analysis"", ""Git""]",2024-05-22 12:28:00,2024-07-28 12:28:00,1
+385,69,Data Analyst,Delhi,Full-time,400000,2000000,"[""Git"", ""PostgreSQL""]",2024-03-24 10:30:00,2024-05-27 10:30:00,1
+386,12,Software Engineer,Delhi,Contract,500000,1200000,"[""Git"", ""FastAPI""]",2024-10-29 22:21:00,2024-12-29 22:21:00,0
+387,192,QA Engineer,Surat,Internship,600000,1200000,"[""Node.js"", ""Machine Learning"", ""Python"", ""SQL"", ""Java""]",2024-07-14 21:15:00,2024-08-02 21:15:00,1
+388,109,Cloud Engineer,Mumbai,Contract,400000,1500000,"[""React"", ""Excel""]",2024-10-03 18:11:00,2024-12-27 18:11:00,1
+389,234,Backend Developer,Mumbai,Internship,400000,1200000,"[""Node.js"", ""Excel"", ""PostgreSQL""]",2024-12-28 12:44:00,2025-01-14 12:44:00,0
+390,244,Cloud Engineer,Jaipur,Part-time,600000,2000000,"[""Data Analysis"", ""Machine Learning"", ""Tableau"", ""Java""]",2024-09-03 11:26:00,2024-11-18 11:26:00,0
+391,215,Mobile Developer,Visakhapatnam,Full-time,600000,1500000,"[""MongoDB"", ""AWS"", ""FastAPI"", ""Django""]",2024-05-30 16:18:00,2024-07-02 16:18:00,1
+392,282,ML Engineer,Indore,Contract,500000,800000,"[""Tableau"", ""Node.js"", ""PostgreSQL""]",2024-06-22 21:47:00,2024-08-31 21:47:00,1
+393,287,ML Engineer,Bengaluru,Part-time,500000,1000000,"[""Spark"", ""MongoDB"", ""Data Analysis""]",2024-05-15 12:34:00,2024-06-14 12:34:00,1
+394,272,DevOps Engineer,Ahmedabad,Contract,300000,1200000,"[""Kafka"", ""MongoDB"", ""Spark"", ""Excel""]",2024-02-14 17:29:00,2024-04-29 17:29:00,1
+395,40,Software Engineer,Kolkata,Full-time,800000,2000000,"[""Machine Learning"", ""MongoDB"", ""Spark"", ""FastAPI"", ""AWS""]",2024-07-27 06:37:00,2024-10-06 06:37:00,0
+396,259,Business Analyst,Indore,Part-time,500000,1000000,"[""Docker"", ""Python""]",2024-01-29 13:42:00,2024-04-21 13:42:00,1
+397,207,Backend Developer,Chennai,Full-time,600000,1000000,"[""FastAPI"", ""Docker"", ""SQL"", ""Tableau""]",2024-06-15 15:34:00,2024-08-05 15:34:00,1
+398,44,Backend Developer,Bengaluru,Contract,300000,1000000,"[""Spark"", ""MongoDB"", ""Java""]",2024-06-11 03:22:00,2024-07-24 03:22:00,1
+399,162,Data Analyst,Jaipur,Part-time,600000,800000,"[""MongoDB"", ""Python""]",2024-08-08 21:32:00,2024-10-15 21:32:00,1
+400,238,Software Engineer,Hyderabad,Contract,500000,1000000,"[""Django"", ""AWS"", ""SQL""]",2024-06-28 18:15:00,2024-09-03 18:15:00,1
+401,172,Backend Developer,Vadodara,Contract,600000,2000000,"[""Data Analysis"", ""Docker"", ""React"", ""Kafka"", ""Tableau""]",2024-05-14 12:57:00,2024-07-14 12:57:00,1
+402,64,Data Analyst,Kolkata,Full-time,800000,800000,"[""Node.js"", ""SQL""]",2024-01-03 05:10:00,2024-03-16 05:10:00,1
+403,274,Full Stack Developer,Surat,Contract,500000,1200000,"[""MongoDB"", ""Excel"", ""AWS"", ""Docker"", ""PostgreSQL""]",2024-11-03 16:03:00,2024-11-21 16:03:00,1
+404,97,Backend Developer,Bengaluru,Internship,600000,1500000,"[""Spark"", ""Excel"", ""Git"", ""AWS""]",2024-10-13 05:14:00,2024-11-04 05:14:00,1
+405,265,Product Manager,Kolkata,Internship,800000,1500000,"[""Spark"", ""Tableau"", ""Docker"", ""Data Analysis""]",2024-01-06 16:17:00,2024-03-09 16:17:00,1
+406,28,Mobile Developer,Chennai,Contract,500000,1500000,"[""Git"", ""Python"", ""Java"", ""Data Analysis""]",2024-02-24 20:12:00,2024-05-07 20:12:00,1
+407,269,Frontend Developer,Delhi,Part-time,400000,1500000,"[""Django"", ""Docker"", ""MongoDB"", ""SQL""]",2024-01-15 18:19:00,2024-03-28 18:19:00,0
+408,43,Backend Developer,Coimbatore,Contract,400000,800000,"[""PostgreSQL"", ""AWS"", ""Excel""]",2024-05-17 09:24:00,2024-07-01 09:24:00,1
+409,41,Backend Developer,Chennai,Full-time,400000,800000,"[""React"", ""Node.js"", ""Git"", ""Java""]",2024-01-23 18:33:00,2024-02-17 18:33:00,1
+410,149,Data Analyst,Indore,Contract,400000,1000000,"[""Python"", ""Kafka"", ""PostgreSQL"", ""Excel"", ""MongoDB""]",2024-09-17 08:02:00,2024-11-11 08:02:00,1
+411,106,Backend Developer,Pune,Part-time,300000,1500000,"[""AWS"", ""PostgreSQL"", ""Kafka""]",2024-11-10 01:48:00,2024-11-29 01:48:00,1
+412,159,DevOps Engineer,Jaipur,Internship,300000,800000,"[""Node.js"", ""Data Analysis"", ""Excel""]",2024-08-06 14:16:00,2024-10-27 14:16:00,1
+413,125,Product Manager,Nagpur,Part-time,400000,800000,"[""Kafka"", ""Docker"", ""Machine Learning"", ""Java""]",2024-12-05 11:51:00,2025-01-20 11:51:00,1
+414,280,Backend Developer,Chennai,Contract,400000,800000,"[""SQL"", ""Node.js"", ""Git""]",2024-05-22 10:38:00,2024-07-28 10:38:00,0
+415,101,QA Engineer,Vadodara,Internship,400000,800000,"[""Kafka"", ""React"", ""Tableau"", ""Java"", ""SQL""]",2024-07-06 16:32:00,2024-09-24 16:32:00,0
+416,231,Software Engineer,Surat,Part-time,800000,1000000,"[""Tableau"", ""Docker"", ""AWS"", ""Git""]",2024-06-17 14:01:00,2024-08-22 14:01:00,0
+417,36,Data Analyst,Ahmedabad,Full-time,500000,1500000,"[""Data Analysis"", ""React"", ""Java"", ""SQL"", ""Node.js""]",2024-08-28 10:41:00,2024-11-06 10:41:00,1
+418,119,Cloud Engineer,Jaipur,Part-time,800000,1200000,"[""Spark"", ""Data Analysis"", ""React"", ""Django""]",2024-05-31 10:38:00,2024-08-07 10:38:00,1
+419,285,Mobile Developer,Bhopal,Part-time,400000,1500000,"[""Machine Learning"", ""MongoDB"", ""Git""]",2024-10-20 00:12:00,2024-12-17 00:12:00,1
+420,80,DevOps Engineer,Lucknow,Internship,300000,800000,"[""Excel"", ""PostgreSQL"", ""Machine Learning""]",2024-04-05 15:40:00,2024-04-28 15:40:00,0
+421,128,DevOps Engineer,Nagpur,Contract,800000,1500000,"[""Django"", ""Docker""]",2024-09-21 17:01:00,2024-12-06 17:01:00,1
+422,289,DevOps Engineer,Jaipur,Internship,400000,1200000,"[""Node.js"", ""Data Analysis"", ""Docker"", ""Django"", ""Python""]",2024-11-13 00:46:00,2024-12-11 00:46:00,1
+423,242,Software Engineer,Delhi,Full-time,300000,2000000,"[""Machine Learning"", ""Node.js"", ""Java""]",2024-02-09 03:56:00,2024-04-28 03:56:00,1
+424,278,Cloud Engineer,Ahmedabad,Contract,600000,800000,"[""AWS"", ""FastAPI""]",2024-03-08 23:10:00,2024-03-27 23:10:00,1
+425,48,Full Stack Developer,Kochi,Internship,500000,1500000,"[""React"", ""Kafka"", ""MongoDB"", ""Spark""]",2024-08-16 03:53:00,2024-08-31 03:53:00,1
+426,207,Business Analyst,Coimbatore,Contract,600000,1500000,"[""Machine Learning"", ""PostgreSQL""]",2024-07-19 13:20:00,2024-08-09 13:20:00,0
+427,123,ML Engineer,Delhi,Internship,500000,1200000,"[""Django"", ""Data Analysis""]",2024-04-10 03:27:00,2024-04-26 03:27:00,1
+428,80,Full Stack Developer,Bengaluru,Part-time,800000,1200000,"[""FastAPI"", ""AWS"", ""Django"", ""Tableau""]",2024-08-25 01:59:00,2024-10-22 01:59:00,1
+429,211,Cloud Engineer,Hyderabad,Contract,400000,2000000,"[""Python"", ""Kafka"", ""Spark"", ""PostgreSQL""]",2024-08-27 12:49:00,2024-10-12 12:49:00,0
+430,228,Full Stack Developer,Kolkata,Part-time,800000,1200000,"[""React"", ""Python"", ""MongoDB"", ""Kafka"", ""Tableau""]",2024-01-07 22:07:00,2024-02-17 22:07:00,0
+431,278,QA Engineer,Ahmedabad,Internship,600000,1500000,"[""Node.js"", ""Data Analysis"", ""Excel""]",2024-04-07 05:09:00,2024-06-01 05:09:00,1
+432,61,Product Manager,Kochi,Part-time,500000,1500000,"[""FastAPI"", ""SQL"", ""Java"", ""Git"", ""Docker""]",2024-01-23 03:21:00,2024-03-12 03:21:00,1
+433,63,Business Analyst,Indore,Internship,500000,1500000,"[""Data Analysis"", ""Kafka"", ""AWS""]",2024-01-10 11:38:00,2024-02-04 11:38:00,1
+434,66,DevOps Engineer,Patna,Part-time,400000,800000,"[""Git"", ""Kafka"", ""Java"", ""Docker""]",2024-10-22 02:18:00,2024-11-12 02:18:00,1
+435,236,ML Engineer,Hyderabad,Internship,300000,2000000,"[""Kafka"", ""Node.js"", ""Data Analysis""]",2024-09-03 11:31:00,2024-10-30 11:31:00,1
+436,141,Full Stack Developer,Indore,Contract,300000,800000,"[""Kafka"", ""SQL"", ""Excel""]",2024-12-06 23:34:00,2025-01-24 23:34:00,1
+437,282,Full Stack Developer,Pune,Internship,400000,1500000,"[""Docker"", ""PostgreSQL"", ""Java"", ""MongoDB""]",2024-12-12 09:54:00,2025-01-08 09:54:00,1
+438,20,Data Analyst,Delhi,Part-time,500000,1000000,"[""Java"", ""Git"", ""AWS"", ""Django"", ""Spark""]",2024-08-17 07:14:00,2024-11-01 07:14:00,0
+439,296,Frontend Developer,Bengaluru,Full-time,800000,1000000,"[""Machine Learning"", ""MongoDB"", ""PostgreSQL"", ""Kafka"", ""Data Analysis""]",2024-09-06 02:11:00,2024-11-19 02:11:00,0
+440,223,QA Engineer,Mumbai,Contract,300000,2000000,"[""Django"", ""Python"", ""Git"", ""Data Analysis"", ""PostgreSQL""]",2024-11-02 19:45:00,2024-11-16 19:45:00,0
+441,96,Business Analyst,Patna,Internship,300000,800000,"[""Docker"", ""Spark"", ""FastAPI"", ""Node.js"", ""React""]",2024-02-21 02:52:00,2024-05-16 02:52:00,1
+442,165,Frontend Developer,Kolkata,Part-time,400000,800000,"[""Node.js"", ""Spark"", ""FastAPI"", ""AWS""]",2024-05-01 00:37:00,2024-07-17 00:37:00,1
+443,164,Mobile Developer,Indore,Part-time,400000,1200000,"[""Tableau"", ""Django"", ""Kafka"", ""Docker""]",2024-12-17 12:07:00,2025-03-01 12:07:00,1
+444,294,Mobile Developer,Chennai,Contract,500000,2000000,"[""Java"", ""Python"", ""Data Analysis""]",2024-03-29 00:26:00,2024-06-23 00:26:00,1
+445,236,ML Engineer,Indore,Internship,500000,1200000,"[""Java"", ""Spark""]",2024-06-28 17:03:00,2024-09-20 17:03:00,1
+446,123,Data Analyst,Vadodara,Internship,600000,1000000,"[""PostgreSQL"", ""Spark"", ""Data Analysis"", ""Node.js"", ""Python""]",2024-04-29 09:35:00,2024-07-21 09:35:00,1
+447,71,Business Analyst,Bengaluru,Full-time,600000,1500000,"[""MongoDB"", ""PostgreSQL""]",2024-12-17 20:51:00,2025-01-24 20:51:00,1
+448,23,Backend Developer,Delhi,Part-time,400000,1500000,"[""MongoDB"", ""AWS""]",2024-03-02 00:14:00,2024-04-21 00:14:00,1
+449,258,Full Stack Developer,Coimbatore,Full-time,300000,800000,"[""Python"", ""SQL""]",2024-05-13 03:30:00,2024-06-04 03:30:00,1
+450,61,Full Stack Developer,Visakhapatnam,Full-time,500000,800000,"[""SQL"", ""Excel""]",2024-01-31 21:40:00,2024-03-06 21:40:00,0
+451,182,Mobile Developer,Visakhapatnam,Full-time,800000,1000000,"[""MongoDB"", ""Node.js"", ""Tableau"", ""Spark"", ""React""]",2024-11-24 18:10:00,2024-12-21 18:10:00,1
+452,194,Data Analyst,Coimbatore,Contract,600000,2000000,"[""Git"", ""Data Analysis""]",2024-12-29 13:18:00,2025-02-22 13:18:00,1
+453,159,Product Manager,Delhi,Full-time,500000,2000000,"[""React"", ""Machine Learning"", ""Python"", ""FastAPI"", ""Tableau""]",2024-07-22 10:39:00,2024-09-30 10:39:00,1
+454,193,ML Engineer,Nagpur,Full-time,800000,1500000,"[""Kafka"", ""SQL"", ""Node.js"", ""Data Analysis"", ""PostgreSQL""]",2024-04-24 16:56:00,2024-05-24 16:56:00,1
+455,294,Cloud Engineer,Pune,Part-time,600000,800000,"[""Django"", ""Git"", ""PostgreSQL"", ""MongoDB"", ""Kafka""]",2024-11-11 18:07:00,2025-01-13 18:07:00,1
+456,231,Product Manager,Chandigarh,Part-time,600000,1500000,"[""Data Analysis"", ""Spark"", ""Python"", ""MongoDB"", ""Excel""]",2024-10-02 23:27:00,2024-12-02 23:27:00,1
+457,128,Product Manager,Ahmedabad,Internship,800000,1000000,"[""PostgreSQL"", ""AWS"", ""SQL"", ""Kafka""]",2024-07-29 16:08:00,2024-09-05 16:08:00,1
+458,257,DevOps Engineer,Chandigarh,Part-time,300000,1500000,"[""Kafka"", ""Git"", ""Tableau""]",2024-03-30 13:31:00,2024-06-23 13:31:00,0
+459,80,Data Analyst,Surat,Internship,400000,800000,"[""Data Analysis"", ""Python"", ""Docker""]",2024-01-02 23:47:00,2024-03-02 23:47:00,1
+460,86,Mobile Developer,Coimbatore,Full-time,400000,1000000,"[""Docker"", ""MongoDB"", ""Django"", ""AWS""]",2024-08-12 21:35:00,2024-11-08 21:35:00,1
+461,111,Product Manager,Delhi,Part-time,800000,2000000,"[""Python"", ""FastAPI""]",2024-01-29 16:33:00,2024-04-20 16:33:00,1
+462,178,QA Engineer,Lucknow,Internship,500000,1200000,"[""MongoDB"", ""AWS""]",2024-12-16 21:41:00,2025-01-09 21:41:00,0
+463,147,Business Analyst,Indore,Part-time,300000,800000,"[""Machine Learning"", ""AWS"", ""Docker"", ""FastAPI"", ""Spark""]",2024-08-20 00:40:00,2024-11-11 00:40:00,1
+464,25,Cloud Engineer,Jaipur,Full-time,600000,1000000,"[""PostgreSQL"", ""Machine Learning"", ""Tableau"", ""Python"", ""MongoDB""]",2024-05-11 06:27:00,2024-07-11 06:27:00,1
+465,30,Data Analyst,Ahmedabad,Internship,300000,1200000,"[""FastAPI"", ""PostgreSQL"", ""Java"", ""MongoDB"", ""Docker""]",2024-03-24 17:42:00,2024-06-09 17:42:00,0
+466,238,Data Analyst,Mumbai,Contract,500000,2000000,"[""Java"", ""MongoDB"", ""SQL""]",2024-02-09 16:29:00,2024-03-09 16:29:00,0
+467,77,Backend Developer,Bengaluru,Internship,300000,2000000,"[""Java"", ""Docker"", ""Kafka"", ""React"", ""Node.js""]",2024-11-07 17:59:00,2024-11-23 17:59:00,1
+468,152,Data Analyst,Kochi,Contract,300000,1200000,"[""Git"", ""Kafka"", ""AWS"", ""Machine Learning"", ""Java""]",2024-11-20 02:30:00,2025-01-03 02:30:00,0
+469,175,ML Engineer,Patna,Full-time,600000,1200000,"[""Git"", ""FastAPI""]",2024-04-03 07:55:00,2024-05-13 07:55:00,1
+470,103,Frontend Developer,Coimbatore,Part-time,500000,2000000,"[""Docker"", ""Python"", ""Java"", ""Excel"", ""Node.js""]",2024-01-13 22:12:00,2024-03-15 22:12:00,1
+471,1,Data Analyst,Patna,Full-time,600000,1200000,"[""Django"", ""Tableau"", ""PostgreSQL""]",2024-06-15 05:57:00,2024-08-08 05:57:00,1
+472,246,Product Manager,Coimbatore,Full-time,400000,1200000,"[""AWS"", ""Docker""]",2024-07-20 20:27:00,2024-09-26 20:27:00,1
+473,141,Cloud Engineer,Bengaluru,Contract,400000,1200000,"[""Python"", ""Tableau""]",2024-05-21 17:59:00,2024-07-29 17:59:00,1
+474,267,Full Stack Developer,Delhi,Part-time,400000,2000000,"[""Tableau"", ""Django"", ""Git""]",2024-06-28 23:48:00,2024-07-21 23:48:00,1
+475,44,Software Engineer,Delhi,Contract,800000,2000000,"[""Machine Learning"", ""FastAPI""]",2024-04-14 04:58:00,2024-06-25 04:58:00,1
+476,242,QA Engineer,Mumbai,Full-time,800000,1000000,"[""Git"", ""Java""]",2024-05-23 07:33:00,2024-07-09 07:33:00,0
+477,123,Cloud Engineer,Chennai,Internship,600000,1000000,"[""Excel"", ""Node.js"", ""FastAPI"", ""Machine Learning""]",2024-02-18 12:54:00,2024-03-30 12:54:00,1
+478,151,Cloud Engineer,Hyderabad,Internship,800000,1000000,"[""Python"", ""FastAPI""]",2024-03-02 03:44:00,2024-04-06 03:44:00,1
+479,109,Mobile Developer,Vadodara,Internship,500000,1200000,"[""FastAPI"", ""MongoDB""]",2024-05-02 17:07:00,2024-07-20 17:07:00,1
+480,294,DevOps Engineer,Mumbai,Part-time,800000,800000,"[""MongoDB"", ""Node.js""]",2024-09-09 14:25:00,2024-10-08 14:25:00,1
+481,290,Data Analyst,Ahmedabad,Internship,500000,1000000,"[""Git"", ""Excel""]",2024-03-17 07:14:00,2024-05-11 07:14:00,1
+482,236,QA Engineer,Chennai,Contract,500000,800000,"[""Python"", ""Tableau"", ""React"", ""Node.js""]",2024-03-26 22:48:00,2024-06-17 22:48:00,1
+483,282,Backend Developer,Visakhapatnam,Internship,300000,2000000,"[""AWS"", ""Kafka"", ""Django""]",2024-12-06 15:05:00,2025-02-12 15:05:00,1
+484,67,Cloud Engineer,Kochi,Full-time,400000,2000000,"[""AWS"", ""PostgreSQL"", ""Excel"", ""SQL"", ""Git""]",2024-02-19 12:12:00,2024-04-21 12:12:00,1
+485,222,Frontend Developer,Surat,Internship,600000,2000000,"[""Machine Learning"", ""Docker""]",2024-03-12 04:16:00,2024-04-15 04:16:00,1
+486,249,Business Analyst,Jaipur,Part-time,500000,2000000,"[""Tableau"", ""Kafka""]",2024-05-30 10:08:00,2024-08-18 10:08:00,1
+487,160,Frontend Developer,Jaipur,Contract,300000,800000,"[""PostgreSQL"", ""AWS"", ""Java"", ""Data Analysis""]",2024-12-22 02:28:00,2025-02-28 02:28:00,1
+488,297,Frontend Developer,Chennai,Contract,500000,1200000,"[""Tableau"", ""Git"", ""React""]",2024-04-03 11:13:00,2024-05-09 11:13:00,1
+489,282,Mobile Developer,Vadodara,Part-time,600000,1200000,"[""MongoDB"", ""Node.js"", ""React"", ""Git""]",2024-10-27 11:20:00,2024-11-10 11:20:00,1
+490,217,Backend Developer,Bhopal,Full-time,300000,1500000,"[""Machine Learning"", ""Python"", ""AWS""]",2024-08-18 00:58:00,2024-10-25 00:58:00,1
+491,147,Business Analyst,Kochi,Internship,500000,2000000,"[""Node.js"", ""FastAPI"", ""React"", ""Machine Learning""]",2024-08-17 14:07:00,2024-10-03 14:07:00,1
+492,3,ML Engineer,Nagpur,Internship,300000,2000000,"[""Spark"", ""Machine Learning""]",2024-09-22 21:43:00,2024-11-05 21:43:00,1
+493,257,Business Analyst,Pune,Internship,300000,2000000,"[""Git"", ""Machine Learning"", ""React""]",2024-08-30 20:32:00,2024-09-13 20:32:00,1
+494,101,Mobile Developer,Bhopal,Contract,600000,2000000,"[""Data Analysis"", ""Java""]",2024-12-26 18:17:00,2025-01-27 18:17:00,1
+495,298,Software Engineer,Pune,Contract,300000,800000,"[""Machine Learning"", ""Kafka""]",2024-09-07 18:08:00,2024-12-05 18:08:00,1
+496,238,Cloud Engineer,Patna,Internship,500000,2000000,"[""Data Analysis"", ""Machine Learning"", ""FastAPI"", ""Django""]",2024-10-14 04:54:00,2024-12-13 04:54:00,1
+497,283,Software Engineer,Surat,Part-time,300000,800000,"[""MongoDB"", ""React"", ""Kafka""]",2024-04-01 05:19:00,2024-04-21 05:19:00,1
+498,278,ML Engineer,Chennai,Contract,600000,800000,"[""Machine Learning"", ""Java"", ""Docker"", ""Spark""]",2024-06-26 01:57:00,2024-08-27 01:57:00,0
+499,214,DevOps Engineer,Delhi,Full-time,800000,2000000,"[""AWS"", ""Tableau"", ""React"", ""Java"", ""Django""]",2024-02-13 05:08:00,2024-05-02 05:08:00,1
+500,121,DevOps Engineer,Lucknow,Part-time,400000,1500000,"[""Git"", ""Python"", ""React""]",2024-07-10 18:57:00,2024-07-31 18:57:00,1
+501,143,Business Analyst,Kolkata,Contract,400000,1000000,"[""Kafka"", ""FastAPI"", ""MongoDB"", ""Java"", ""Machine Learning""]",2024-11-04 18:27:00,2025-01-21 18:27:00,1
+502,174,Mobile Developer,Vadodara,Contract,600000,800000,"[""PostgreSQL"", ""MongoDB"", ""Java"", ""Python""]",2024-12-02 05:51:00,2025-02-26 05:51:00,1
+503,25,Frontend Developer,Bhopal,Internship,400000,1500000,"[""Git"", ""Node.js"", ""React""]",2024-02-15 19:51:00,2024-03-10 19:51:00,1
+504,6,ML Engineer,Bengaluru,Contract,500000,2000000,"[""FastAPI"", ""Excel"", ""React"", ""Docker"", ""PostgreSQL""]",2024-08-28 05:12:00,2024-10-15 05:12:00,1
+505,193,Data Analyst,Bengaluru,Contract,500000,1000000,"[""React"", ""Spark""]",2024-04-23 17:29:00,2024-05-14 17:29:00,1
+506,59,Cloud Engineer,Chennai,Part-time,500000,2000000,"[""React"", ""MongoDB"", ""Data Analysis"", ""Kafka""]",2024-11-13 10:39:00,2024-12-29 10:39:00,1
+507,62,Full Stack Developer,Ahmedabad,Full-time,400000,1500000,"[""Python"", ""Kafka"", ""SQL"", ""AWS""]",2024-07-18 13:19:00,2024-10-10 13:19:00,1
+508,127,Business Analyst,Pune,Internship,500000,1200000,"[""Machine Learning"", ""Django"", ""Git""]",2024-02-29 03:00:00,2024-05-05 03:00:00,1
+509,264,Cloud Engineer,Coimbatore,Full-time,800000,1500000,"[""Docker"", ""SQL"", ""PostgreSQL"", ""AWS""]",2024-10-18 23:20:00,2024-11-11 23:20:00,1
+510,286,Software Engineer,Kolkata,Contract,500000,2000000,"[""Kafka"", ""Data Analysis"", ""Python"", ""Node.js""]",2024-05-25 07:25:00,2024-08-21 07:25:00,1
+511,18,Software Engineer,Nagpur,Contract,600000,2000000,"[""Kafka"", ""Data Analysis""]",2024-01-26 16:02:00,2024-02-17 16:02:00,1
+512,87,DevOps Engineer,Indore,Contract,300000,1000000,"[""PostgreSQL"", ""Git""]",2024-04-07 02:25:00,2024-06-20 02:25:00,1
+513,221,Full Stack Developer,Mumbai,Full-time,300000,1500000,"[""React"", ""Java"", ""Kafka"", ""Excel"", ""AWS""]",2024-10-15 18:36:00,2024-11-01 18:36:00,1
+514,84,Software Engineer,Visakhapatnam,Part-time,500000,1000000,"[""AWS"", ""Tableau"", ""Git"", ""MongoDB"", ""Machine Learning""]",2024-02-20 00:51:00,2024-04-15 00:51:00,1
+515,269,ML Engineer,Nagpur,Part-time,500000,1200000,"[""Tableau"", ""PostgreSQL"", ""React""]",2024-04-10 19:12:00,2024-05-04 19:12:00,1
+516,64,Software Engineer,Kochi,Part-time,400000,1000000,"[""SQL"", ""PostgreSQL""]",2024-07-29 16:35:00,2024-10-16 16:35:00,1
+517,62,Product Manager,Nagpur,Internship,400000,1000000,"[""Docker"", ""Spark"", ""React"", ""Java""]",2024-04-21 00:31:00,2024-07-11 00:31:00,1
+518,226,Product Manager,Nagpur,Full-time,500000,800000,"[""PostgreSQL"", ""Spark""]",2024-11-14 20:07:00,2024-12-19 20:07:00,0
+519,240,DevOps Engineer,Mumbai,Full-time,500000,1000000,"[""PostgreSQL"", ""FastAPI"", ""Docker"", ""Excel""]",2024-06-08 04:16:00,2024-08-10 04:16:00,1
+520,280,Full Stack Developer,Surat,Contract,300000,2000000,"[""SQL"", ""Tableau"", ""Python"", ""FastAPI"", ""Java""]",2024-06-22 08:19:00,2024-08-19 08:19:00,0
+521,11,ML Engineer,Lucknow,Contract,500000,2000000,"[""Machine Learning"", ""Git"", ""Node.js"", ""FastAPI"", ""Java""]",2024-12-03 22:16:00,2024-12-20 22:16:00,1
+522,112,Cloud Engineer,Delhi,Part-time,600000,1500000,"[""MongoDB"", ""Git"", ""Node.js"", ""FastAPI"", ""Kafka""]",2024-05-06 17:57:00,2024-07-17 17:57:00,1
+523,54,ML Engineer,Kochi,Part-time,300000,1500000,"[""Kafka"", ""SQL"", ""React"", ""Spark""]",2024-04-03 00:53:00,2024-05-17 00:53:00,1
+524,120,DevOps Engineer,Ahmedabad,Contract,300000,2000000,"[""Spark"", ""Java"", ""React"", ""AWS"", ""SQL""]",2024-01-30 15:28:00,2024-04-23 15:28:00,0
+525,213,Backend Developer,Kolkata,Internship,500000,1000000,"[""Python"", ""SQL"", ""PostgreSQL"", ""Docker"", ""Excel""]",2024-08-23 03:48:00,2024-10-29 03:48:00,1
+526,35,Frontend Developer,Chennai,Part-time,300000,1000000,"[""Tableau"", ""Node.js"", ""PostgreSQL"", ""MongoDB""]",2024-08-01 10:21:00,2024-10-18 10:21:00,0
+527,66,Frontend Developer,Kolkata,Internship,300000,800000,"[""Docker"", ""Excel"", ""Java""]",2024-01-03 02:42:00,2024-03-27 02:42:00,1
+528,9,Product Manager,Hyderabad,Contract,400000,1000000,"[""SQL"", ""Docker""]",2024-07-23 15:46:00,2024-09-14 15:46:00,1
+529,213,Backend Developer,Visakhapatnam,Part-time,500000,1000000,"[""Spark"", ""Tableau""]",2024-12-22 16:14:00,2025-02-15 16:14:00,1
+530,289,Backend Developer,Hyderabad,Contract,400000,2000000,"[""Tableau"", ""Git"", ""PostgreSQL"", ""Django"", ""Java""]",2024-05-01 07:24:00,2024-06-20 07:24:00,1
+531,25,Frontend Developer,Chennai,Internship,300000,1500000,"[""PostgreSQL"", ""Python""]",2024-04-09 20:39:00,2024-05-19 20:39:00,1
+532,173,Product Manager,Jaipur,Full-time,400000,1200000,"[""Machine Learning"", ""React""]",2024-03-20 02:53:00,2024-05-15 02:53:00,1
+533,8,Mobile Developer,Bengaluru,Part-time,800000,800000,"[""Tableau"", ""Docker"", ""Git"", ""PostgreSQL""]",2024-04-07 22:12:00,2024-05-28 22:12:00,1
+534,193,Backend Developer,Bhopal,Internship,600000,1500000,"[""React"", ""MongoDB""]",2024-08-11 23:24:00,2024-11-07 23:24:00,1
+535,188,QA Engineer,Kochi,Contract,300000,1500000,"[""Django"", ""Git"", ""Machine Learning"", ""React""]",2024-03-10 01:14:00,2024-05-02 01:14:00,0
+536,92,Backend Developer,Ahmedabad,Part-time,300000,1500000,"[""AWS"", ""Excel"", ""Data Analysis"", ""Docker"", ""Git""]",2024-01-25 04:11:00,2024-03-16 04:11:00,1
+537,232,Mobile Developer,Pune,Full-time,300000,800000,"[""Node.js"", ""Machine Learning"", ""PostgreSQL"", ""Django""]",2024-12-21 11:58:00,2025-01-14 11:58:00,0
+538,29,DevOps Engineer,Kochi,Part-time,500000,1000000,"[""React"", ""SQL""]",2024-11-11 21:37:00,2024-12-22 21:37:00,1
+539,40,Software Engineer,Vadodara,Full-time,300000,1200000,"[""Java"", ""Kafka"", ""Docker"", ""SQL"", ""MongoDB""]",2024-12-21 07:04:00,2025-01-09 07:04:00,0
+540,214,Business Analyst,Indore,Contract,300000,800000,"[""Kafka"", ""Git"", ""Data Analysis""]",2024-06-08 18:21:00,2024-08-10 18:21:00,1
+541,272,Frontend Developer,Patna,Internship,800000,800000,"[""Docker"", ""Data Analysis"", ""Machine Learning""]",2024-11-20 05:08:00,2025-01-31 05:08:00,1
+542,252,DevOps Engineer,Vadodara,Part-time,500000,1500000,"[""Django"", ""Docker"", ""AWS"", ""React"", ""MongoDB""]",2024-09-27 17:34:00,2024-10-13 17:34:00,1
+543,52,Full Stack Developer,Nagpur,Internship,300000,1000000,"[""Docker"", ""Excel"", ""Tableau"", ""Spark""]",2024-11-01 05:35:00,2025-01-26 05:35:00,1
+544,40,DevOps Engineer,Delhi,Contract,600000,2000000,"[""Kafka"", ""Machine Learning""]",2024-12-26 21:55:00,2025-01-17 21:55:00,1
+545,139,Mobile Developer,Patna,Contract,500000,1500000,"[""Kafka"", ""AWS"", ""Git"", ""Django""]",2024-04-19 20:45:00,2024-06-06 20:45:00,1
+546,169,Data Analyst,Jaipur,Internship,300000,1200000,"[""Node.js"", ""SQL"", ""Tableau"", ""Spark"", ""Data Analysis""]",2024-11-13 23:19:00,2025-01-04 23:19:00,1
+547,297,Data Analyst,Jaipur,Internship,800000,1000000,"[""Django"", ""AWS"", ""Kafka"", ""Java"", ""MongoDB""]",2024-09-02 02:14:00,2024-10-11 02:14:00,1
+548,188,QA Engineer,Chennai,Contract,800000,800000,"[""PostgreSQL"", ""Machine Learning"", ""Python""]",2024-11-03 11:20:00,2024-12-20 11:20:00,0
+549,31,Cloud Engineer,Surat,Full-time,400000,2000000,"[""Tableau"", ""Django"", ""Spark""]",2024-08-27 14:40:00,2024-10-07 14:40:00,1
+550,289,Data Analyst,Vadodara,Full-time,800000,1000000,"[""Spark"", ""SQL"", ""Data Analysis""]",2024-12-31 15:21:00,2025-02-10 15:21:00,0
+551,257,Full Stack Developer,Visakhapatnam,Contract,500000,800000,"[""Java"", ""Django"", ""React"", ""Machine Learning""]",2024-06-13 00:28:00,2024-07-27 00:28:00,1
+552,236,Business Analyst,Chandigarh,Part-time,600000,1000000,"[""MongoDB"", ""Django""]",2024-02-14 08:26:00,2024-03-16 08:26:00,0
+553,159,Frontend Developer,Coimbatore,Full-time,500000,1200000,"[""FastAPI"", ""Git"", ""SQL"", ""Spark""]",2024-12-11 14:56:00,2025-01-16 14:56:00,0
+554,176,Frontend Developer,Delhi,Full-time,500000,1200000,"[""Data Analysis"", ""Excel"", ""Tableau"", ""Machine Learning"", ""PostgreSQL""]",2024-05-17 18:38:00,2024-07-27 18:38:00,1
+555,72,Data Analyst,Vadodara,Contract,800000,800000,"[""SQL"", ""Node.js"", ""Java""]",2024-01-02 02:08:00,2024-02-03 02:08:00,0
+556,294,Business Analyst,Vadodara,Internship,300000,2000000,"[""Machine Learning"", ""Node.js"", ""Java""]",2024-11-06 07:03:00,2025-01-29 07:03:00,1
+557,219,DevOps Engineer,Patna,Part-time,300000,1500000,"[""Kafka"", ""Machine Learning"", ""Spark""]",2024-06-07 02:51:00,2024-08-23 02:51:00,1
+558,10,Mobile Developer,Mumbai,Part-time,600000,1000000,"[""AWS"", ""FastAPI"", ""Machine Learning"", ""MongoDB""]",2024-07-28 14:18:00,2024-08-18 14:18:00,1
+559,60,Backend Developer,Bengaluru,Internship,500000,1200000,"[""Java"", ""React"", ""Machine Learning""]",2024-11-02 11:37:00,2024-11-18 11:37:00,1
+560,133,DevOps Engineer,Nagpur,Internship,600000,800000,"[""MongoDB"", ""Docker"", ""FastAPI"", ""Node.js"", ""PostgreSQL""]",2024-05-09 21:12:00,2024-07-17 21:12:00,1
+561,90,Backend Developer,Hyderabad,Full-time,800000,1200000,"[""MongoDB"", ""Machine Learning"", ""Python"", ""PostgreSQL""]",2024-11-18 02:17:00,2025-02-05 02:17:00,0
+562,52,DevOps Engineer,Visakhapatnam,Contract,500000,1200000,"[""Node.js"", ""Django""]",2024-07-10 10:14:00,2024-08-13 10:14:00,0
+563,8,ML Engineer,Coimbatore,Internship,600000,800000,"[""Machine Learning"", ""Node.js"", ""AWS"", ""Django"", ""MongoDB""]",2024-11-01 09:51:00,2025-01-01 09:51:00,1
+564,287,QA Engineer,Nagpur,Part-time,800000,2000000,"[""React"", ""Python""]",2024-10-23 04:50:00,2025-01-13 04:50:00,1
+565,272,ML Engineer,Lucknow,Contract,400000,800000,"[""Machine Learning"", ""Data Analysis"", ""FastAPI"", ""Java""]",2024-12-13 10:49:00,2025-01-19 10:49:00,0
+566,228,Software Engineer,Surat,Internship,600000,1200000,"[""Python"", ""Java"", ""Git""]",2024-02-18 13:53:00,2024-04-01 13:53:00,1
+567,227,Cloud Engineer,Vadodara,Internship,800000,1500000,"[""Kafka"", ""Spark"", ""SQL"", ""Python"", ""Node.js""]",2024-11-28 19:18:00,2024-12-12 19:18:00,1
+568,13,QA Engineer,Bhopal,Contract,400000,1200000,"[""Spark"", ""AWS"", ""Java"", ""Node.js"", ""MongoDB""]",2024-10-26 03:22:00,2025-01-24 03:22:00,1
+569,263,Business Analyst,Surat,Part-time,800000,1200000,"[""Docker"", ""Django""]",2024-09-12 03:16:00,2024-09-26 03:16:00,1
+570,103,Product Manager,Patna,Full-time,300000,1500000,"[""Python"", ""AWS"", ""MongoDB"", ""FastAPI""]",2024-03-23 04:37:00,2024-04-20 04:37:00,1
+571,159,Product Manager,Vadodara,Full-time,500000,800000,"[""Machine Learning"", ""Spark"", ""AWS"", ""SQL""]",2024-04-30 07:00:00,2024-07-27 07:00:00,1
+572,143,Data Analyst,Nagpur,Contract,400000,1500000,"[""FastAPI"", ""Django"", ""PostgreSQL"", ""Tableau""]",2024-07-13 15:52:00,2024-09-23 15:52:00,1
+573,52,DevOps Engineer,Lucknow,Internship,600000,800000,"[""React"", ""Django""]",2024-08-02 06:43:00,2024-10-11 06:43:00,0
+574,71,Full Stack Developer,Bengaluru,Part-time,300000,1500000,"[""AWS"", ""MongoDB"", ""Machine Learning"", ""Spark"", ""Data Analysis""]",2024-07-07 18:51:00,2024-09-06 18:51:00,1
+575,89,ML Engineer,Bengaluru,Full-time,300000,800000,"[""Machine Learning"", ""Spark""]",2024-05-19 23:47:00,2024-06-28 23:47:00,1
+576,139,Data Analyst,Delhi,Full-time,300000,1000000,"[""SQL"", ""PostgreSQL""]",2024-03-01 08:36:00,2024-03-23 08:36:00,0
+577,48,ML Engineer,Kochi,Part-time,300000,2000000,"[""Node.js"", ""Data Analysis"", ""Java"", ""SQL""]",2024-08-27 08:44:00,2024-11-20 08:44:00,1
+578,79,Full Stack Developer,Kochi,Full-time,800000,800000,"[""Java"", ""Machine Learning"", ""PostgreSQL"", ""Tableau"", ""Docker""]",2024-03-29 08:20:00,2024-06-19 08:20:00,1
+579,210,QA Engineer,Lucknow,Internship,500000,1200000,"[""AWS"", ""PostgreSQL"", ""Java""]",2024-08-17 08:46:00,2024-09-24 08:46:00,0
+580,164,Mobile Developer,Lucknow,Part-time,600000,1500000,"[""Python"", ""MongoDB"", ""Machine Learning""]",2024-07-16 19:56:00,2024-08-12 19:56:00,1
+581,60,QA Engineer,Coimbatore,Part-time,300000,2000000,"[""Excel"", ""Data Analysis"", ""AWS"", ""Django"", ""Git""]",2024-03-17 04:50:00,2024-04-30 04:50:00,1
+582,24,Business Analyst,Pune,Full-time,400000,2000000,"[""Django"", ""Spark"", ""Java"", ""SQL""]",2024-04-28 18:28:00,2024-06-27 18:28:00,1
+583,231,Business Analyst,Kolkata,Part-time,400000,1500000,"[""AWS"", ""React"", ""Kafka"", ""Django""]",2024-05-22 00:59:00,2024-06-24 00:59:00,0
+584,234,ML Engineer,Bengaluru,Contract,400000,1500000,"[""Django"", ""Python"", ""FastAPI""]",2024-11-02 01:16:00,2024-12-22 01:16:00,1
+585,76,Software Engineer,Mumbai,Full-time,400000,2000000,"[""Kafka"", ""Python"", ""FastAPI"", ""Docker"", ""Excel""]",2024-10-03 04:15:00,2024-12-22 04:15:00,1
+586,217,ML Engineer,Chandigarh,Internship,300000,2000000,"[""Node.js"", ""Machine Learning"", ""Spark""]",2024-10-09 04:40:00,2024-11-26 04:40:00,1
+587,11,Frontend Developer,Chandigarh,Internship,400000,1000000,"[""Machine Learning"", ""MongoDB"", ""Node.js""]",2024-09-20 17:06:00,2024-11-24 17:06:00,1
+588,201,Software Engineer,Coimbatore,Internship,800000,2000000,"[""Tableau"", ""Kafka""]",2024-05-12 04:17:00,2024-06-04 04:17:00,1
+589,110,Mobile Developer,Kolkata,Internship,400000,2000000,"[""FastAPI"", ""Django"", ""React"", ""AWS""]",2024-12-08 05:42:00,2025-01-12 05:42:00,1
+590,49,Business Analyst,Indore,Internship,400000,800000,"[""Excel"", ""PostgreSQL"", ""Docker""]",2024-08-15 02:02:00,2024-11-02 02:02:00,1
+591,177,Mobile Developer,Bhopal,Contract,500000,1500000,"[""Node.js"", ""MongoDB"", ""Python""]",2024-12-14 05:05:00,2025-01-30 05:05:00,1
+592,135,Full Stack Developer,Pune,Internship,500000,2000000,"[""Data Analysis"", ""Java"", ""Kafka"", ""Excel"", ""Node.js""]",2024-05-15 16:58:00,2024-07-31 16:58:00,1
+593,109,Product Manager,Jaipur,Internship,400000,800000,"[""Django"", ""Python""]",2024-07-05 20:03:00,2024-09-24 20:03:00,0
+594,250,Frontend Developer,Nagpur,Part-time,600000,1200000,"[""Spark"", ""PostgreSQL"", ""MongoDB"", ""Java""]",2024-10-08 07:00:00,2024-12-19 07:00:00,1
+595,116,Frontend Developer,Chandigarh,Internship,800000,1000000,"[""Java"", ""Machine Learning"", ""Excel"", ""Tableau"", ""Git""]",2024-06-11 14:53:00,2024-07-24 14:53:00,0
+596,168,DevOps Engineer,Vadodara,Contract,600000,1500000,"[""Machine Learning"", ""PostgreSQL""]",2024-10-30 09:50:00,2024-11-20 09:50:00,0
+597,237,Cloud Engineer,Indore,Internship,500000,2000000,"[""Git"", ""Machine Learning""]",2024-09-25 03:09:00,2024-10-14 03:09:00,1
+598,168,DevOps Engineer,Hyderabad,Part-time,400000,1500000,"[""Java"", ""SQL"", ""MongoDB""]",2024-12-02 04:48:00,2025-02-12 04:48:00,0
+599,229,ML Engineer,Chandigarh,Contract,600000,1500000,"[""AWS"", ""MongoDB"", ""Excel"", ""Machine Learning"", ""Java""]",2024-12-20 00:04:00,2025-01-17 00:04:00,1
+600,153,Full Stack Developer,Vadodara,Full-time,600000,800000,"[""MongoDB"", ""Kafka"", ""Java"", ""React"", ""Python""]",2024-08-02 14:45:00,2024-09-23 14:45:00,0
+601,113,Mobile Developer,Mumbai,Full-time,800000,1000000,"[""AWS"", ""React"", ""MongoDB""]",2024-05-26 18:54:00,2024-06-26 18:54:00,0
+602,10,Frontend Developer,Vadodara,Internship,300000,1000000,"[""Data Analysis"", ""Git""]",2024-03-02 10:45:00,2024-04-25 10:45:00,1
+603,56,Backend Developer,Patna,Contract,300000,1200000,"[""Kafka"", ""MongoDB""]",2024-02-23 07:28:00,2024-04-05 07:28:00,1
+604,71,QA Engineer,Pune,Internship,600000,2000000,"[""Node.js"", ""Spark""]",2024-10-16 18:29:00,2024-11-28 18:29:00,1
+605,203,Frontend Developer,Patna,Full-time,300000,1500000,"[""Python"", ""Tableau"", ""FastAPI""]",2024-12-24 21:36:00,2025-03-17 21:36:00,0
+606,21,Frontend Developer,Visakhapatnam,Full-time,600000,2000000,"[""Tableau"", ""Django""]",2024-10-14 13:58:00,2024-11-22 13:58:00,1
+607,209,Full Stack Developer,Jaipur,Contract,800000,800000,"[""Kafka"", ""Git""]",2024-08-27 20:24:00,2024-11-17 20:24:00,1
+608,226,Backend Developer,Chandigarh,Contract,600000,1000000,"[""React"", ""Spark""]",2024-02-24 10:16:00,2024-03-30 10:16:00,1
+609,258,Full Stack Developer,Pune,Internship,300000,1000000,"[""MongoDB"", ""Machine Learning"", ""Kafka""]",2024-09-26 15:08:00,2024-11-22 15:08:00,1
+610,87,Product Manager,Chennai,Internship,300000,800000,"[""Excel"", ""AWS"", ""SQL"", ""Git""]",2024-07-09 05:07:00,2024-09-05 05:07:00,1
+611,237,Product Manager,Bhopal,Part-time,400000,1500000,"[""PostgreSQL"", ""React"", ""Tableau"", ""Data Analysis"", ""Python""]",2024-04-29 17:10:00,2024-07-05 17:10:00,1
+612,226,Full Stack Developer,Delhi,Part-time,800000,1000000,"[""Kafka"", ""FastAPI"", ""MongoDB"", ""Java""]",2024-12-25 09:25:00,2025-02-19 09:25:00,1
+613,65,Cloud Engineer,Bengaluru,Part-time,600000,1000000,"[""Python"", ""Docker"", ""Excel"", ""Django"", ""FastAPI""]",2024-05-28 12:50:00,2024-07-01 12:50:00,1
+614,12,Software Engineer,Kochi,Part-time,800000,1000000,"[""Spark"", ""Machine Learning""]",2024-10-05 02:05:00,2024-10-20 02:05:00,1
+615,37,Cloud Engineer,Visakhapatnam,Part-time,300000,1000000,"[""Machine Learning"", ""Docker"", ""Java""]",2024-04-14 15:40:00,2024-05-30 15:40:00,1
+616,77,Backend Developer,Kochi,Contract,500000,1200000,"[""Git"", ""AWS"", ""Spark"", ""PostgreSQL""]",2024-02-15 19:12:00,2024-03-29 19:12:00,1
+617,90,Full Stack Developer,Lucknow,Part-time,600000,800000,"[""AWS"", ""Python"", ""FastAPI"", ""PostgreSQL"", ""Data Analysis""]",2024-03-23 14:33:00,2024-06-08 14:33:00,1
+618,134,Backend Developer,Mumbai,Part-time,300000,1000000,"[""FastAPI"", ""Machine Learning"", ""Data Analysis"", ""Excel"", ""MongoDB""]",2024-08-18 18:49:00,2024-11-13 18:49:00,1
+619,16,Business Analyst,Kochi,Part-time,800000,800000,"[""Machine Learning"", ""Spark""]",2024-10-14 04:20:00,2024-11-23 04:20:00,0
+620,112,ML Engineer,Visakhapatnam,Full-time,500000,1500000,"[""SQL"", ""Java"", ""Machine Learning"", ""PostgreSQL"", ""Data Analysis""]",2024-03-31 02:10:00,2024-06-04 02:10:00,1
+621,103,Frontend Developer,Chandigarh,Part-time,400000,2000000,"[""AWS"", ""Excel"", ""MongoDB"", ""Docker""]",2024-12-29 10:48:00,2025-01-25 10:48:00,1
+622,131,Software Engineer,Hyderabad,Internship,500000,1000000,"[""Java"", ""Tableau""]",2024-10-04 05:56:00,2024-12-21 05:56:00,1
+623,81,Business Analyst,Hyderabad,Internship,500000,1500000,"[""FastAPI"", ""Kafka"", ""PostgreSQL"", ""Tableau"", ""React""]",2024-01-24 18:04:00,2024-04-16 18:04:00,1
+624,137,Software Engineer,Vadodara,Internship,600000,1200000,"[""Data Analysis"", ""MongoDB""]",2024-02-19 15:10:00,2024-05-19 15:10:00,1
+625,272,Data Analyst,Lucknow,Full-time,800000,1500000,"[""React"", ""AWS"", ""Docker"", ""Java"", ""Spark""]",2024-12-15 17:51:00,2025-01-31 17:51:00,1
+626,180,Frontend Developer,Coimbatore,Contract,300000,2000000,"[""Java"", ""Git"", ""Django"", ""Tableau""]",2024-09-17 23:17:00,2024-11-24 23:17:00,1
+627,110,QA Engineer,Jaipur,Full-time,300000,800000,"[""Git"", ""Machine Learning"", ""PostgreSQL"", ""Kafka"", ""FastAPI""]",2024-12-15 11:40:00,2025-03-13 11:40:00,0
+628,174,Product Manager,Chandigarh,Full-time,400000,1000000,"[""Excel"", ""React"", ""Machine Learning"", ""PostgreSQL""]",2024-11-12 15:10:00,2024-12-13 15:10:00,1
+629,147,Mobile Developer,Patna,Contract,500000,800000,"[""Python"", ""PostgreSQL"", ""Docker""]",2024-08-31 05:23:00,2024-10-18 05:23:00,1
+630,241,Product Manager,Chennai,Internship,800000,1500000,"[""MongoDB"", ""Spark"", ""Data Analysis"", ""AWS"", ""Python""]",2024-06-18 08:50:00,2024-08-25 08:50:00,0
+631,279,Software Engineer,Indore,Part-time,400000,1500000,"[""AWS"", ""Python"", ""Java"", ""Excel"", ""React""]",2024-06-12 02:26:00,2024-07-21 02:26:00,1
+632,256,DevOps Engineer,Jaipur,Full-time,400000,1500000,"[""AWS"", ""Git""]",2024-03-10 05:39:00,2024-04-07 05:39:00,1
+633,41,Cloud Engineer,Bhopal,Part-time,500000,800000,"[""Spark"", ""Tableau"", ""AWS"", ""Java""]",2024-01-13 21:45:00,2024-02-19 21:45:00,0
+634,276,Frontend Developer,Chandigarh,Part-time,300000,1000000,"[""Excel"", ""Git"", ""SQL""]",2024-05-18 18:11:00,2024-06-17 18:11:00,1
+635,208,Frontend Developer,Nagpur,Internship,800000,800000,"[""Kafka"", ""Tableau"", ""Django"", ""Python""]",2024-09-06 09:56:00,2024-11-24 09:56:00,1
+636,54,Product Manager,Bhopal,Internship,300000,1500000,"[""FastAPI"", ""SQL"", ""Java""]",2024-12-04 08:14:00,2025-01-30 08:14:00,1
+637,40,Full Stack Developer,Surat,Part-time,300000,1000000,"[""Docker"", ""Java"", ""MongoDB"", ""Machine Learning"", ""PostgreSQL""]",2024-05-14 10:25:00,2024-06-22 10:25:00,1
+638,245,Business Analyst,Coimbatore,Full-time,600000,1500000,"[""Django"", ""Docker""]",2024-06-12 06:56:00,2024-08-25 06:56:00,1
+639,284,Product Manager,Lucknow,Contract,600000,1000000,"[""SQL"", ""MongoDB"", ""PostgreSQL""]",2024-10-21 17:48:00,2025-01-07 17:48:00,0
+640,147,Product Manager,Surat,Full-time,600000,800000,"[""Docker"", ""Spark"", ""Data Analysis"", ""Node.js""]",2024-06-14 09:20:00,2024-08-26 09:20:00,1
+641,86,Product Manager,Bhopal,Contract,300000,800000,"[""FastAPI"", ""Git"", ""Node.js"", ""Excel""]",2024-07-10 13:18:00,2024-08-22 13:18:00,1
+642,83,DevOps Engineer,Indore,Full-time,800000,800000,"[""Node.js"", ""PostgreSQL"", ""Kafka"", ""Python""]",2024-02-13 20:22:00,2024-04-16 20:22:00,1
+643,53,DevOps Engineer,Jaipur,Part-time,300000,1500000,"[""AWS"", ""Data Analysis"", ""Machine Learning"", ""React"", ""Excel""]",2024-06-15 08:25:00,2024-07-29 08:25:00,1
+644,267,Frontend Developer,Ahmedabad,Internship,300000,1200000,"[""Node.js"", ""Git"", ""AWS""]",2024-12-21 17:13:00,2025-03-10 17:13:00,1
+645,90,QA Engineer,Mumbai,Part-time,600000,1500000,"[""Data Analysis"", ""Tableau"", ""MongoDB"", ""AWS""]",2024-10-22 21:10:00,2025-01-08 21:10:00,1
+646,11,Software Engineer,Chennai,Full-time,300000,800000,"[""Data Analysis"", ""Machine Learning""]",2024-12-23 02:02:00,2025-03-19 02:02:00,1
+647,239,Business Analyst,Mumbai,Part-time,500000,1200000,"[""Django"", ""Node.js""]",2024-07-23 13:54:00,2024-08-17 13:54:00,0
+648,177,Software Engineer,Chennai,Contract,400000,1200000,"[""SQL"", ""Node.js""]",2024-12-21 15:49:00,2025-02-25 15:49:00,1
+649,189,Frontend Developer,Surat,Contract,800000,1000000,"[""SQL"", ""PostgreSQL"", ""Django"", ""Git"", ""Data Analysis""]",2024-10-20 03:23:00,2024-11-28 03:23:00,0
+650,98,Frontend Developer,Coimbatore,Full-time,300000,800000,"[""Java"", ""React"", ""PostgreSQL"", ""Excel"", ""Django""]",2024-07-11 05:18:00,2024-08-11 05:18:00,0
+651,277,Frontend Developer,Lucknow,Part-time,500000,2000000,"[""MongoDB"", ""Docker""]",2024-05-30 09:25:00,2024-06-15 09:25:00,1
+652,105,Frontend Developer,Hyderabad,Contract,400000,1200000,"[""Django"", ""Machine Learning"", ""React"", ""FastAPI"", ""Excel""]",2024-10-07 06:06:00,2024-11-06 06:06:00,1
+653,232,ML Engineer,Hyderabad,Contract,300000,1500000,"[""Kafka"", ""FastAPI"", ""Django"", ""Tableau""]",2024-11-22 00:53:00,2025-01-03 00:53:00,1
+654,233,Mobile Developer,Kolkata,Internship,600000,2000000,"[""Java"", ""Machine Learning"", ""AWS"", ""Git"", ""MongoDB""]",2024-10-13 05:58:00,2024-11-20 05:58:00,0
+655,188,ML Engineer,Mumbai,Full-time,400000,800000,"[""Tableau"", ""Git""]",2024-07-30 06:56:00,2024-09-28 06:56:00,1
+656,122,Software Engineer,Bengaluru,Part-time,500000,1200000,"[""Java"", ""Docker"", ""AWS"", ""Node.js"", ""Machine Learning""]",2024-04-07 10:36:00,2024-06-06 10:36:00,1
+657,161,Backend Developer,Bengaluru,Full-time,400000,800000,"[""Spark"", ""MongoDB"", ""Python""]",2024-10-27 18:06:00,2024-12-13 18:06:00,1
+658,12,Full Stack Developer,Chennai,Full-time,400000,800000,"[""Java"", ""AWS""]",2024-02-07 07:53:00,2024-04-15 07:53:00,1
+659,74,Data Analyst,Delhi,Full-time,800000,1200000,"[""Docker"", ""AWS"", ""Machine Learning"", ""MongoDB"", ""Kafka""]",2024-09-05 19:30:00,2024-11-03 19:30:00,0
+660,197,Backend Developer,Pune,Internship,800000,800000,"[""Tableau"", ""AWS"", ""React"", ""Excel""]",2024-12-28 13:45:00,2025-03-18 13:45:00,1
+661,74,Cloud Engineer,Kolkata,Part-time,800000,800000,"[""Python"", ""Django"", ""Tableau"", ""Docker"", ""MongoDB""]",2024-06-26 12:31:00,2024-08-06 12:31:00,1
+662,269,QA Engineer,Kolkata,Contract,300000,1500000,"[""Node.js"", ""Java"", ""AWS"", ""Excel""]",2024-03-13 22:15:00,2024-05-08 22:15:00,1
+663,4,Mobile Developer,Surat,Part-time,400000,1500000,"[""Machine Learning"", ""Git"", ""Docker""]",2024-01-21 09:33:00,2024-02-29 09:33:00,1
+664,111,Business Analyst,Ahmedabad,Internship,600000,1000000,"[""Docker"", ""Java"", ""FastAPI""]",2024-03-21 14:53:00,2024-05-13 14:53:00,0
+665,234,Frontend Developer,Chennai,Internship,300000,800000,"[""FastAPI"", ""Tableau"", ""Kafka"", ""Excel""]",2024-04-16 09:33:00,2024-05-26 09:33:00,1
+666,168,QA Engineer,Lucknow,Full-time,800000,1200000,"[""Java"", ""Data Analysis"", ""MongoDB""]",2024-01-16 07:33:00,2024-02-06 07:33:00,1
+667,142,Full Stack Developer,Kolkata,Internship,300000,1200000,"[""Kafka"", ""Java""]",2024-01-23 03:44:00,2024-02-08 03:44:00,0
+668,22,Mobile Developer,Patna,Part-time,300000,800000,"[""Django"", ""Spark"", ""AWS"", ""Docker"", ""Tableau""]",2024-10-27 07:52:00,2024-12-12 07:52:00,1
+669,80,Backend Developer,Bhopal,Internship,600000,1500000,"[""Spark"", ""Git"", ""PostgreSQL"", ""Machine Learning"", ""MongoDB""]",2024-06-16 16:42:00,2024-08-07 16:42:00,1
+670,90,Product Manager,Kochi,Contract,300000,800000,"[""Node.js"", ""Git"", ""Kafka""]",2024-05-30 09:09:00,2024-08-26 09:09:00,1
+671,71,Backend Developer,Pune,Full-time,600000,1500000,"[""Git"", ""Machine Learning""]",2024-08-13 09:39:00,2024-10-01 09:39:00,1
+672,231,Data Analyst,Lucknow,Internship,300000,1000000,"[""PostgreSQL"", ""MongoDB"", ""Kafka"", ""AWS""]",2024-02-22 08:38:00,2024-05-16 08:38:00,1
+673,126,Business Analyst,Indore,Internship,600000,1000000,"[""SQL"", ""MongoDB"", ""Docker""]",2024-03-31 08:03:00,2024-05-21 08:03:00,1
+674,103,Mobile Developer,Lucknow,Part-time,600000,1500000,"[""Java"", ""FastAPI"", ""Docker""]",2024-04-14 06:46:00,2024-06-26 06:46:00,0
+675,221,ML Engineer,Lucknow,Part-time,800000,2000000,"[""Git"", ""MongoDB""]",2024-07-01 16:09:00,2024-09-11 16:09:00,1
+676,262,ML Engineer,Coimbatore,Full-time,500000,1200000,"[""Spark"", ""Data Analysis"", ""FastAPI""]",2024-01-15 20:15:00,2024-03-31 20:15:00,1
+677,236,ML Engineer,Mumbai,Contract,600000,800000,"[""Git"", ""Kafka""]",2024-07-28 03:39:00,2024-08-13 03:39:00,1
+678,280,Data Analyst,Visakhapatnam,Part-time,800000,1500000,"[""SQL"", ""Git""]",2024-02-19 01:31:00,2024-04-11 01:31:00,1
+679,37,QA Engineer,Coimbatore,Part-time,400000,2000000,"[""Python"", ""SQL"", ""Machine Learning"", ""PostgreSQL"", ""Data Analysis""]",2024-11-07 00:04:00,2025-01-22 00:04:00,1
+680,87,Mobile Developer,Jaipur,Internship,300000,1500000,"[""Git"", ""SQL""]",2024-11-24 03:22:00,2025-01-28 03:22:00,1
+681,214,Cloud Engineer,Mumbai,Contract,500000,1000000,"[""Node.js"", ""Django"", ""Kafka"", ""Git""]",2024-07-25 19:49:00,2024-10-08 19:49:00,0
+682,230,Data Analyst,Patna,Full-time,400000,1000000,"[""MongoDB"", ""React"", ""Java""]",2024-02-04 19:52:00,2024-03-27 19:52:00,0
+683,65,ML Engineer,Surat,Contract,800000,1000000,"[""Machine Learning"", ""Excel""]",2024-12-22 15:50:00,2025-02-05 15:50:00,0
+684,32,ML Engineer,Nagpur,Contract,400000,800000,"[""Node.js"", ""SQL"", ""Java"", ""Docker"", ""PostgreSQL""]",2024-04-13 09:32:00,2024-07-08 09:32:00,1
+685,37,Business Analyst,Indore,Part-time,300000,800000,"[""Kafka"", ""Data Analysis"", ""Git"", ""Python"", ""Docker""]",2024-07-21 06:49:00,2024-08-12 06:49:00,1
+686,56,Business Analyst,Hyderabad,Internship,300000,1000000,"[""AWS"", ""PostgreSQL"", ""Python"", ""Spark""]",2024-05-31 11:39:00,2024-07-08 11:39:00,1
+687,121,ML Engineer,Mumbai,Contract,500000,800000,"[""FastAPI"", ""Tableau"", ""MongoDB"", ""Java"", ""Docker""]",2024-09-12 06:16:00,2024-10-09 06:16:00,1
+688,139,Frontend Developer,Nagpur,Full-time,400000,800000,"[""Docker"", ""Excel"", ""AWS"", ""Tableau""]",2024-12-15 12:44:00,2025-01-14 12:44:00,1
+689,226,Business Analyst,Jaipur,Contract,800000,1200000,"[""Kafka"", ""AWS"", ""Java"", ""SQL""]",2024-08-27 04:49:00,2024-09-12 04:49:00,1
+690,3,Backend Developer,Hyderabad,Full-time,600000,1500000,"[""Node.js"", ""Docker"", ""Machine Learning"", ""Excel"", ""AWS""]",2024-08-15 23:30:00,2024-10-16 23:30:00,1
+691,180,Data Analyst,Patna,Full-time,600000,1500000,"[""AWS"", ""Node.js"", ""SQL"", ""Git"", ""FastAPI""]",2024-05-25 08:57:00,2024-07-12 08:57:00,1
+692,107,QA Engineer,Jaipur,Contract,400000,1500000,"[""Python"", ""Spark""]",2024-10-12 06:00:00,2024-12-18 06:00:00,1
+693,139,Backend Developer,Ahmedabad,Part-time,400000,1200000,"[""Tableau"", ""PostgreSQL"", ""Node.js""]",2024-06-18 14:56:00,2024-08-15 14:56:00,0
+694,100,Backend Developer,Pune,Contract,400000,1200000,"[""Machine Learning"", ""Kafka""]",2024-09-24 13:33:00,2024-12-12 13:33:00,1
+695,297,Software Engineer,Kolkata,Internship,800000,1200000,"[""React"", ""Excel"", ""MongoDB"", ""PostgreSQL"", ""Python""]",2024-08-16 08:41:00,2024-10-19 08:41:00,1
+696,172,Backend Developer,Pune,Internship,300000,1000000,"[""Java"", ""AWS""]",2024-09-09 21:45:00,2024-11-24 21:45:00,1
+697,69,Software Engineer,Kolkata,Internship,800000,1500000,"[""Kafka"", ""AWS"", ""Git""]",2024-03-17 06:42:00,2024-05-05 06:42:00,0
+698,28,Backend Developer,Hyderabad,Contract,600000,1000000,"[""Django"", ""Kafka"", ""FastAPI""]",2024-04-17 11:53:00,2024-05-05 11:53:00,1
+699,260,DevOps Engineer,Vadodara,Contract,800000,800000,"[""Kafka"", ""Docker"", ""React"", ""FastAPI"", ""MongoDB""]",2024-11-23 06:26:00,2025-01-19 06:26:00,1
+700,165,Frontend Developer,Pune,Part-time,600000,1500000,"[""MongoDB"", ""Docker"", ""AWS""]",2024-06-07 09:51:00,2024-07-31 09:51:00,0
+701,258,Mobile Developer,Visakhapatnam,Part-time,300000,1500000,"[""Django"", ""Excel"", ""Spark"", ""FastAPI"", ""Node.js""]",2024-03-20 17:13:00,2024-04-14 17:13:00,1
+702,50,ML Engineer,Jaipur,Full-time,600000,2000000,"[""AWS"", ""PostgreSQL"", ""Spark""]",2024-09-19 01:38:00,2024-10-13 01:38:00,1
+703,59,Data Analyst,Jaipur,Full-time,600000,1200000,"[""MongoDB"", ""Django"", ""Git"", ""Java""]",2024-07-01 21:16:00,2024-09-26 21:16:00,0
+704,9,Product Manager,Bhopal,Internship,500000,800000,"[""Spark"", ""Excel"", ""Tableau""]",2024-08-05 15:43:00,2024-09-23 15:43:00,0
+705,111,Frontend Developer,Lucknow,Contract,600000,1200000,"[""Docker"", ""Node.js""]",2024-07-30 05:52:00,2024-10-24 05:52:00,1
+706,250,DevOps Engineer,Delhi,Contract,800000,1500000,"[""FastAPI"", ""Git"", ""Kafka"", ""Java"", ""SQL""]",2024-04-19 01:38:00,2024-06-10 01:38:00,1
+707,153,Full Stack Developer,Hyderabad,Contract,600000,1500000,"[""Data Analysis"", ""Spark"", ""Node.js"", ""Machine Learning"", ""Docker""]",2024-10-07 21:13:00,2024-11-19 21:13:00,1
+708,115,Product Manager,Kolkata,Contract,400000,2000000,"[""Spark"", ""Excel""]",2024-11-10 03:51:00,2024-12-30 03:51:00,1
+709,216,Product Manager,Jaipur,Contract,600000,2000000,"[""Spark"", ""PostgreSQL"", ""Data Analysis"", ""SQL"", ""Python""]",2024-02-11 22:25:00,2024-04-30 22:25:00,1
+710,130,Full Stack Developer,Hyderabad,Internship,600000,2000000,"[""SQL"", ""Spark"", ""PostgreSQL"", ""Docker"", ""Python""]",2024-09-29 02:06:00,2024-12-03 02:06:00,1
+711,285,Mobile Developer,Surat,Contract,300000,1200000,"[""SQL"", ""Kafka"", ""AWS"", ""Git""]",2024-06-24 07:46:00,2024-09-19 07:46:00,0
+712,63,Data Analyst,Kochi,Contract,400000,1500000,"[""AWS"", ""Node.js""]",2024-11-04 17:40:00,2024-12-28 17:40:00,1
+713,184,Data Analyst,Pune,Internship,800000,1200000,"[""PostgreSQL"", ""Python"", ""React""]",2024-08-15 09:01:00,2024-10-05 09:01:00,1
+714,115,Data Analyst,Visakhapatnam,Full-time,300000,800000,"[""Machine Learning"", ""Tableau"", ""Django"", ""Python""]",2024-04-30 11:28:00,2024-06-18 11:28:00,0
+715,133,Mobile Developer,Patna,Part-time,400000,1500000,"[""React"", ""Docker"", ""Java""]",2024-03-02 04:34:00,2024-04-30 04:34:00,1
+716,227,Software Engineer,Jaipur,Internship,800000,1200000,"[""Python"", ""Data Analysis"", ""Docker"", ""Node.js"", ""MongoDB""]",2024-01-05 17:27:00,2024-03-14 17:27:00,1
+717,82,Frontend Developer,Bhopal,Contract,800000,2000000,"[""Django"", ""SQL"", ""FastAPI"", ""Node.js"", ""Kafka""]",2024-07-17 08:09:00,2024-10-06 08:09:00,0
+718,42,Backend Developer,Ahmedabad,Contract,800000,1500000,"[""Git"", ""Data Analysis""]",2024-12-21 09:04:00,2025-01-26 09:04:00,1
+719,238,Backend Developer,Ahmedabad,Contract,400000,1500000,"[""Data Analysis"", ""Django"", ""SQL"", ""Java""]",2024-01-22 22:25:00,2024-02-23 22:25:00,1
+720,165,Product Manager,Hyderabad,Part-time,400000,2000000,"[""MongoDB"", ""Git"", ""AWS"", ""Tableau""]",2024-09-22 17:30:00,2024-10-13 17:30:00,1
+721,292,DevOps Engineer,Jaipur,Part-time,300000,1200000,"[""Tableau"", ""Spark"", ""Excel"", ""Django"", ""PostgreSQL""]",2024-01-23 23:51:00,2024-02-12 23:51:00,1
+722,63,DevOps Engineer,Nagpur,Contract,800000,1500000,"[""PostgreSQL"", ""Spark"", ""Docker"", ""React"", ""Git""]",2024-11-18 11:25:00,2024-12-07 11:25:00,1
+723,111,Cloud Engineer,Kolkata,Full-time,400000,1500000,"[""Data Analysis"", ""Node.js""]",2024-11-12 14:49:00,2025-01-08 14:49:00,1
+724,204,Data Analyst,Bhopal,Part-time,500000,1000000,"[""Django"", ""Data Analysis"", ""PostgreSQL""]",2024-01-12 07:50:00,2024-04-04 07:50:00,1
+725,41,Product Manager,Bengaluru,Part-time,500000,2000000,"[""PostgreSQL"", ""AWS""]",2024-01-05 21:13:00,2024-03-16 21:13:00,0
+726,129,DevOps Engineer,Chandigarh,Contract,500000,1500000,"[""FastAPI"", ""Django"", ""Excel"", ""Git""]",2024-02-29 22:09:00,2024-03-19 22:09:00,1
+727,59,Frontend Developer,Vadodara,Internship,400000,1000000,"[""Java"", ""AWS"", ""Machine Learning""]",2024-04-17 12:12:00,2024-07-10 12:12:00,1
+728,282,Backend Developer,Mumbai,Contract,800000,1500000,"[""MongoDB"", ""Java"", ""SQL""]",2024-04-28 15:38:00,2024-07-24 15:38:00,1
+729,292,QA Engineer,Kolkata,Part-time,600000,1200000,"[""SQL"", ""Machine Learning""]",2024-04-12 10:49:00,2024-06-22 10:49:00,1
+730,80,Software Engineer,Bengaluru,Internship,400000,1500000,"[""AWS"", ""Docker""]",2024-10-28 21:39:00,2024-11-27 21:39:00,0
+731,165,Software Engineer,Kochi,Contract,800000,800000,"[""Excel"", ""Node.js""]",2024-05-16 22:00:00,2024-08-08 22:00:00,1
+732,160,Cloud Engineer,Ahmedabad,Internship,600000,2000000,"[""SQL"", ""Excel"", ""Python""]",2024-04-10 13:37:00,2024-06-17 13:37:00,1
+733,288,Frontend Developer,Ahmedabad,Part-time,600000,1000000,"[""SQL"", ""AWS"", ""Java"", ""Node.js"", ""Excel""]",2024-12-31 21:13:00,2025-02-14 21:13:00,1
+734,216,Data Analyst,Chandigarh,Full-time,800000,800000,"[""Python"", ""Django""]",2024-02-09 19:18:00,2024-04-09 19:18:00,1
+735,297,Backend Developer,Pune,Internship,300000,2000000,"[""Spark"", ""Docker"", ""Data Analysis"", ""Kafka"", ""PostgreSQL""]",2024-11-08 19:18:00,2024-12-11 19:18:00,1
+736,266,QA Engineer,Bengaluru,Full-time,600000,1000000,"[""Node.js"", ""Kafka"", ""MongoDB""]",2024-02-02 01:43:00,2024-04-27 01:43:00,1
+737,47,Cloud Engineer,Lucknow,Contract,300000,800000,"[""AWS"", ""Tableau"", ""Spark""]",2024-08-13 16:15:00,2024-08-31 16:15:00,1
+738,137,Cloud Engineer,Lucknow,Full-time,600000,2000000,"[""Kafka"", ""Tableau"", ""MongoDB"", ""Git""]",2024-05-07 15:18:00,2024-06-07 15:18:00,1
+739,260,Mobile Developer,Kolkata,Full-time,300000,2000000,"[""Git"", ""PostgreSQL""]",2024-03-20 06:37:00,2024-04-19 06:37:00,0
+740,123,QA Engineer,Patna,Part-time,800000,1000000,"[""AWS"", ""SQL"", ""Python""]",2024-11-01 02:00:00,2024-12-22 02:00:00,1
+741,24,ML Engineer,Vadodara,Part-time,400000,800000,"[""Django"", ""Machine Learning""]",2024-03-19 09:09:00,2024-05-16 09:09:00,1
+742,281,Product Manager,Surat,Part-time,800000,2000000,"[""SQL"", ""MongoDB"", ""FastAPI"", ""Docker"", ""Tableau""]",2024-10-13 09:18:00,2024-11-04 09:18:00,1
+743,11,Full Stack Developer,Pune,Part-time,500000,2000000,"[""Java"", ""SQL""]",2024-04-05 18:26:00,2024-05-05 18:26:00,1
+744,270,QA Engineer,Chennai,Contract,800000,1000000,"[""Java"", ""Django"", ""Git""]",2024-06-07 02:03:00,2024-06-24 02:03:00,1
+745,167,Data Analyst,Chandigarh,Internship,800000,2000000,"[""Java"", ""AWS""]",2024-09-02 13:35:00,2024-10-06 13:35:00,1
+746,141,DevOps Engineer,Patna,Full-time,500000,800000,"[""Docker"", ""SQL"", ""MongoDB"", ""Git""]",2024-08-01 00:52:00,2024-09-30 00:52:00,0
+747,145,Product Manager,Kolkata,Full-time,800000,1500000,"[""Docker"", ""Node.js"", ""Django"", ""React"", ""SQL""]",2024-05-12 04:51:00,2024-06-01 04:51:00,1
+748,120,Frontend Developer,Kolkata,Contract,800000,800000,"[""SQL"", ""Java"", ""Data Analysis""]",2024-09-24 08:18:00,2024-10-22 08:18:00,1
+749,123,Frontend Developer,Chandigarh,Internship,400000,1200000,"[""FastAPI"", ""Machine Learning""]",2024-09-01 00:01:00,2024-10-03 00:01:00,1
+750,243,Software Engineer,Coimbatore,Internship,400000,2000000,"[""Java"", ""Tableau"", ""React"", ""Data Analysis"", ""Kafka""]",2024-12-08 02:47:00,2025-02-07 02:47:00,1
+751,300,Data Analyst,Coimbatore,Internship,500000,1200000,"[""PostgreSQL"", ""AWS"", ""FastAPI"", ""Docker""]",2024-06-23 08:14:00,2024-08-14 08:14:00,1
+752,140,Software Engineer,Kolkata,Full-time,500000,2000000,"[""Spark"", ""React""]",2024-04-29 06:14:00,2024-05-20 06:14:00,1
+753,2,DevOps Engineer,Chennai,Internship,500000,2000000,"[""Tableau"", ""SQL""]",2024-09-19 11:15:00,2024-11-15 11:15:00,0
+754,227,Frontend Developer,Ahmedabad,Internship,300000,1000000,"[""Spark"", ""Django"", ""Git""]",2024-12-01 08:49:00,2025-01-14 08:49:00,1
+755,81,Backend Developer,Mumbai,Full-time,500000,1000000,"[""MongoDB"", ""Node.js"", ""PostgreSQL"", ""AWS""]",2024-10-09 10:55:00,2024-10-30 10:55:00,1
+756,203,ML Engineer,Bengaluru,Internship,500000,2000000,"[""Tableau"", ""FastAPI""]",2024-04-18 05:49:00,2024-06-06 05:49:00,1
+757,21,QA Engineer,Surat,Internship,500000,800000,"[""PostgreSQL"", ""Kafka""]",2024-03-26 01:07:00,2024-05-12 01:07:00,1
+758,52,QA Engineer,Mumbai,Internship,300000,1500000,"[""AWS"", ""FastAPI"", ""Data Analysis""]",2024-12-17 20:26:00,2025-01-07 20:26:00,1
+759,238,ML Engineer,Kolkata,Full-time,600000,1200000,"[""Kafka"", ""Django"", ""React""]",2024-07-07 11:14:00,2024-08-20 11:14:00,1
+760,25,Software Engineer,Chennai,Contract,800000,1000000,"[""Docker"", ""SQL"", ""Excel"", ""Machine Learning"", ""Python""]",2024-12-04 05:16:00,2024-12-20 05:16:00,1
+761,137,Software Engineer,Coimbatore,Part-time,500000,1500000,"[""Node.js"", ""Excel"", ""Git"", ""Java""]",2024-04-04 04:35:00,2024-06-17 04:35:00,1
+762,223,Full Stack Developer,Pune,Full-time,500000,2000000,"[""Kafka"", ""Spark"", ""AWS""]",2024-12-10 01:45:00,2025-01-13 01:45:00,1
+763,252,Product Manager,Patna,Internship,600000,2000000,"[""Data Analysis"", ""Node.js"", ""Python"", ""Machine Learning"", ""PostgreSQL""]",2024-04-29 22:17:00,2024-06-18 22:17:00,0
+764,3,Full Stack Developer,Bhopal,Internship,400000,800000,"[""Excel"", ""Tableau"", ""Spark"", ""MongoDB""]",2024-07-06 23:41:00,2024-09-17 23:41:00,1
+765,74,QA Engineer,Indore,Part-time,500000,1200000,"[""Excel"", ""MongoDB"", ""Data Analysis""]",2024-10-17 17:58:00,2025-01-04 17:58:00,1
+766,74,Cloud Engineer,Mumbai,Internship,300000,800000,"[""Python"", ""Excel""]",2024-05-14 20:59:00,2024-05-29 20:59:00,1
+767,7,Product Manager,Bhopal,Contract,800000,1500000,"[""Machine Learning"", ""SQL"", ""FastAPI"", ""PostgreSQL"", ""React""]",2024-02-05 03:41:00,2024-03-28 03:41:00,1
+768,120,Software Engineer,Chandigarh,Internship,500000,1200000,"[""Docker"", ""Git"", ""Python"", ""Django"", ""Tableau""]",2024-06-05 23:47:00,2024-07-25 23:47:00,1
+769,274,Business Analyst,Hyderabad,Part-time,300000,1000000,"[""SQL"", ""Docker"", ""Python"", ""Excel"", ""React""]",2024-04-27 17:09:00,2024-07-17 17:09:00,1
+770,195,Frontend Developer,Bhopal,Contract,500000,1000000,"[""FastAPI"", ""Spark"", ""Kafka"", ""React""]",2024-03-14 15:07:00,2024-05-06 15:07:00,1
+771,228,Backend Developer,Delhi,Internship,400000,1000000,"[""Node.js"", ""Kafka"", ""MongoDB""]",2024-11-19 22:58:00,2025-02-10 22:58:00,1
+772,245,QA Engineer,Lucknow,Full-time,400000,1500000,"[""Docker"", ""Kafka"", ""Machine Learning"", ""Node.js""]",2024-11-08 08:15:00,2024-12-09 08:15:00,1
+773,62,Software Engineer,Coimbatore,Full-time,800000,1200000,"[""Kafka"", ""Python"", ""Docker"", ""Git""]",2024-01-26 05:15:00,2024-03-11 05:15:00,1
+774,268,QA Engineer,Pune,Part-time,400000,1500000,"[""Java"", ""Tableau"", ""Spark"", ""Excel""]",2024-02-17 08:15:00,2024-05-07 08:15:00,0
+775,104,Backend Developer,Lucknow,Full-time,600000,1000000,"[""AWS"", ""FastAPI""]",2024-09-30 20:49:00,2024-10-22 20:49:00,1
+776,97,QA Engineer,Ahmedabad,Part-time,300000,1000000,"[""Docker"", ""Git"", ""Django"", ""React""]",2024-04-20 11:16:00,2024-06-29 11:16:00,1
+777,59,Mobile Developer,Bhopal,Part-time,600000,800000,"[""PostgreSQL"", ""Tableau""]",2024-10-08 03:57:00,2024-11-24 03:57:00,1
+778,220,DevOps Engineer,Bhopal,Internship,800000,1200000,"[""Tableau"", ""React""]",2024-03-14 21:41:00,2024-04-21 21:41:00,1
+779,143,ML Engineer,Surat,Contract,500000,1500000,"[""Node.js"", ""Git"", ""Python"", ""Excel""]",2024-09-19 05:49:00,2024-11-29 05:49:00,1
+780,213,Full Stack Developer,Kolkata,Contract,400000,1500000,"[""Machine Learning"", ""React""]",2024-04-07 07:30:00,2024-05-20 07:30:00,1
+781,30,Cloud Engineer,Chandigarh,Internship,300000,1200000,"[""Kafka"", ""Django"", ""Data Analysis""]",2024-05-04 01:31:00,2024-05-25 01:31:00,1
+782,184,QA Engineer,Chandigarh,Part-time,500000,1500000,"[""AWS"", ""Data Analysis"", ""Django"", ""Spark""]",2024-02-03 01:11:00,2024-04-08 01:11:00,1
+783,9,Business Analyst,Ahmedabad,Contract,300000,1000000,"[""Tableau"", ""Python"", ""Data Analysis"", ""Django"", ""FastAPI""]",2024-06-15 04:06:00,2024-08-19 04:06:00,1
+784,144,Product Manager,Vadodara,Internship,500000,1000000,"[""Django"", ""Machine Learning"", ""React"", ""Git""]",2024-04-14 08:58:00,2024-06-17 08:58:00,1
+785,69,DevOps Engineer,Surat,Full-time,800000,2000000,"[""FastAPI"", ""MongoDB"", ""Java""]",2024-03-17 22:51:00,2024-05-23 22:51:00,1
+786,212,DevOps Engineer,Surat,Internship,400000,1000000,"[""PostgreSQL"", ""Kafka""]",2024-08-08 02:37:00,2024-09-02 02:37:00,0
+787,153,Full Stack Developer,Kochi,Part-time,400000,800000,"[""Docker"", ""Excel"", ""Spark"", ""MongoDB""]",2024-10-28 08:51:00,2024-11-19 08:51:00,1
+788,52,QA Engineer,Nagpur,Internship,600000,1500000,"[""Tableau"", ""Excel"", ""FastAPI""]",2024-07-17 18:50:00,2024-09-27 18:50:00,1
+789,20,Product Manager,Patna,Internship,400000,1000000,"[""MongoDB"", ""Spark""]",2024-01-26 12:14:00,2024-02-13 12:14:00,1
+790,215,Frontend Developer,Vadodara,Internship,300000,800000,"[""Kafka"", ""React"", ""Django"", ""SQL"", ""Data Analysis""]",2024-04-14 21:40:00,2024-06-13 21:40:00,1
+791,113,ML Engineer,Hyderabad,Full-time,500000,2000000,"[""Data Analysis"", ""AWS"", ""Spark"", ""Django"", ""Kafka""]",2024-10-20 16:30:00,2024-12-29 16:30:00,1
+792,230,Cloud Engineer,Jaipur,Part-time,800000,1000000,"[""Django"", ""React"", ""Kafka""]",2024-01-02 01:39:00,2024-02-22 01:39:00,0
+793,279,Product Manager,Patna,Internship,800000,1500000,"[""Excel"", ""FastAPI"", ""MongoDB"", ""Kafka"", ""Spark""]",2024-03-19 23:44:00,2024-04-07 23:44:00,1
+794,191,Backend Developer,Kochi,Internship,600000,800000,"[""PostgreSQL"", ""Git""]",2024-11-15 12:24:00,2024-12-28 12:24:00,1
+795,142,Data Analyst,Kolkata,Internship,800000,2000000,"[""React"", ""SQL""]",2024-05-11 00:41:00,2024-08-04 00:41:00,1
+796,3,Mobile Developer,Kochi,Full-time,600000,1500000,"[""React"", ""Spark"", ""Machine Learning"", ""MongoDB"", ""Data Analysis""]",2024-03-17 17:41:00,2024-04-16 17:41:00,1
+797,88,Business Analyst,Mumbai,Internship,800000,800000,"[""Machine Learning"", ""Kafka"", ""AWS""]",2024-07-31 13:16:00,2024-08-19 13:16:00,1
+798,167,Data Analyst,Kochi,Contract,800000,1500000,"[""FastAPI"", ""Machine Learning"", ""Django"", ""Spark"", ""Excel""]",2024-07-17 13:05:00,2024-09-21 13:05:00,0
+799,103,Frontend Developer,Patna,Internship,400000,2000000,"[""Python"", ""React"", ""Machine Learning"", ""Django""]",2024-06-01 06:34:00,2024-08-21 06:34:00,1
+800,131,Cloud Engineer,Visakhapatnam,Contract,600000,1500000,"[""Machine Learning"", ""PostgreSQL"", ""Data Analysis"", ""FastAPI""]",2024-11-02 02:29:00,2025-01-06 02:29:00,1
+801,14,QA Engineer,Chandigarh,Contract,600000,1000000,"[""Node.js"", ""FastAPI""]",2024-10-10 08:03:00,2024-12-21 08:03:00,1
+802,212,Product Manager,Vadodara,Contract,600000,800000,"[""FastAPI"", ""Kafka""]",2024-07-17 22:20:00,2024-08-18 22:20:00,1
+803,24,Software Engineer,Bengaluru,Part-time,800000,1500000,"[""Django"", ""Kafka"", ""Java"", ""Python"", ""SQL""]",2024-09-07 07:56:00,2024-10-05 07:56:00,1
+804,221,Full Stack Developer,Chennai,Internship,800000,1000000,"[""Excel"", ""Docker"", ""Spark""]",2024-01-13 20:58:00,2024-02-27 20:58:00,1
+805,85,Full Stack Developer,Chandigarh,Part-time,400000,800000,"[""Python"", ""Machine Learning"", ""Git""]",2024-01-16 19:19:00,2024-02-11 19:19:00,1
+806,55,Data Analyst,Kolkata,Part-time,500000,1200000,"[""Machine Learning"", ""Docker"", ""Spark"", ""Java""]",2024-11-27 00:36:00,2025-01-12 00:36:00,1
+807,113,DevOps Engineer,Lucknow,Contract,300000,2000000,"[""FastAPI"", ""Node.js"", ""MongoDB""]",2024-07-18 10:26:00,2024-10-11 10:26:00,1
+808,51,Full Stack Developer,Kolkata,Full-time,600000,800000,"[""Excel"", ""Machine Learning"", ""Git"", ""Tableau""]",2024-09-08 04:03:00,2024-10-16 04:03:00,1
+809,299,Software Engineer,Nagpur,Full-time,800000,2000000,"[""Excel"", ""MongoDB"", ""SQL""]",2024-05-28 14:02:00,2024-08-26 14:02:00,1
+810,50,Mobile Developer,Hyderabad,Internship,600000,1200000,"[""Kafka"", ""Java"", ""Django"", ""Git"", ""Tableau""]",2024-06-04 18:03:00,2024-08-20 18:03:00,0
+811,14,Frontend Developer,Vadodara,Full-time,400000,1500000,"[""Java"", ""Docker"", ""Data Analysis"", ""Spark"", ""Tableau""]",2024-08-27 16:20:00,2024-11-17 16:20:00,1
+812,175,Frontend Developer,Jaipur,Internship,800000,1500000,"[""Excel"", ""PostgreSQL""]",2024-06-19 02:46:00,2024-09-05 02:46:00,1
+813,2,Software Engineer,Jaipur,Full-time,500000,1000000,"[""FastAPI"", ""AWS"", ""Spark""]",2024-09-09 06:14:00,2024-11-27 06:14:00,1
+814,106,Backend Developer,Mumbai,Full-time,800000,1500000,"[""Kafka"", ""Django"", ""Machine Learning"", ""Git""]",2024-01-05 08:49:00,2024-02-05 08:49:00,0
+815,249,Business Analyst,Bengaluru,Internship,500000,1000000,"[""SQL"", ""AWS""]",2024-04-07 07:16:00,2024-07-01 07:16:00,1
+816,250,Frontend Developer,Pune,Contract,300000,1200000,"[""Docker"", ""FastAPI""]",2024-05-24 12:29:00,2024-07-17 12:29:00,1
+817,116,Backend Developer,Hyderabad,Part-time,800000,1000000,"[""MongoDB"", ""Django"", ""React"", ""Excel""]",2024-04-07 02:11:00,2024-05-26 02:11:00,1
+818,20,Software Engineer,Chandigarh,Part-time,800000,1200000,"[""PostgreSQL"", ""Node.js""]",2024-04-26 10:40:00,2024-06-05 10:40:00,1
+819,252,ML Engineer,Jaipur,Full-time,400000,1000000,"[""Data Analysis"", ""Python"", ""React"", ""Django"", ""PostgreSQL""]",2024-05-18 01:25:00,2024-08-12 01:25:00,0
+820,68,Backend Developer,Vadodara,Internship,300000,2000000,"[""Node.js"", ""SQL"", ""Excel""]",2024-01-29 17:41:00,2024-04-26 17:41:00,1
+821,22,Frontend Developer,Coimbatore,Part-time,300000,1500000,"[""AWS"", ""Data Analysis"", ""Java""]",2024-08-25 00:16:00,2024-10-19 00:16:00,1
+822,172,Data Analyst,Chennai,Contract,300000,2000000,"[""Node.js"", ""Docker"", ""Spark"", ""Tableau"", ""Data Analysis""]",2024-09-14 14:12:00,2024-11-02 14:12:00,1
+823,80,Product Manager,Coimbatore,Part-time,400000,1200000,"[""FastAPI"", ""Git"", ""Django"", ""PostgreSQL"", ""Spark""]",2024-05-03 03:24:00,2024-05-22 03:24:00,1
+824,179,ML Engineer,Pune,Full-time,300000,800000,"[""Data Analysis"", ""SQL"", ""Django"", ""FastAPI""]",2024-09-28 01:59:00,2024-12-03 01:59:00,1
+825,173,Cloud Engineer,Surat,Full-time,400000,1200000,"[""React"", ""Node.js""]",2024-07-14 12:30:00,2024-10-06 12:30:00,1
+826,35,Software Engineer,Jaipur,Internship,400000,2000000,"[""Machine Learning"", ""Tableau"", ""PostgreSQL"", ""AWS""]",2024-11-19 17:43:00,2025-02-07 17:43:00,1
+827,23,Business Analyst,Chandigarh,Contract,500000,2000000,"[""Spark"", ""Java"", ""Django"", ""AWS""]",2024-12-18 11:18:00,2025-02-15 11:18:00,1
+828,244,Business Analyst,Coimbatore,Contract,800000,2000000,"[""Tableau"", ""Python"", ""Django"", ""Spark""]",2024-05-03 18:50:00,2024-07-26 18:50:00,1
+829,293,Mobile Developer,Bhopal,Contract,300000,1200000,"[""React"", ""Spark"", ""Python""]",2024-07-17 18:48:00,2024-08-04 18:48:00,1
+830,100,Software Engineer,Visakhapatnam,Full-time,500000,1000000,"[""Machine Learning"", ""Excel""]",2024-01-01 15:29:00,2024-03-18 15:29:00,1
+831,177,Backend Developer,Patna,Part-time,800000,1000000,"[""Excel"", ""AWS"", ""React"", ""Git""]",2024-07-17 14:28:00,2024-08-07 14:28:00,1
+832,115,Backend Developer,Bhopal,Internship,400000,1000000,"[""Spark"", ""Kafka"", ""Tableau"", ""Django""]",2024-12-22 14:37:00,2025-01-18 14:37:00,1
+833,217,Backend Developer,Kochi,Contract,400000,1000000,"[""Node.js"", ""React""]",2024-12-19 00:19:00,2025-01-12 00:19:00,1
+834,159,Mobile Developer,Coimbatore,Contract,300000,1000000,"[""FastAPI"", ""SQL"", ""Python"", ""Docker""]",2024-06-15 09:41:00,2024-08-02 09:41:00,1
+835,254,Data Analyst,Ahmedabad,Part-time,600000,2000000,"[""Excel"", ""Python"", ""Docker"", ""Java"", ""Git""]",2024-07-18 17:05:00,2024-08-01 17:05:00,1
+836,253,Backend Developer,Delhi,Contract,300000,1000000,"[""AWS"", ""Python"", ""Kafka""]",2024-07-20 00:28:00,2024-08-27 00:28:00,1
+837,228,Business Analyst,Chandigarh,Part-time,400000,1200000,"[""Django"", ""SQL"", ""Tableau""]",2024-01-11 03:10:00,2024-02-03 03:10:00,1
+838,9,Full Stack Developer,Ahmedabad,Full-time,400000,2000000,"[""Kafka"", ""FastAPI"", ""Spark"", ""Excel"", ""PostgreSQL""]",2024-01-17 02:10:00,2024-04-16 02:10:00,1
+839,104,DevOps Engineer,Ahmedabad,Internship,400000,800000,"[""Spark"", ""React"", ""FastAPI"", ""Tableau""]",2024-05-30 12:57:00,2024-08-16 12:57:00,0
+840,297,Mobile Developer,Vadodara,Full-time,800000,1500000,"[""SQL"", ""AWS""]",2024-04-07 02:56:00,2024-07-04 02:56:00,1
+841,84,Product Manager,Ahmedabad,Internship,500000,1500000,"[""Kafka"", ""Excel"", ""SQL"", ""Node.js"", ""Git""]",2024-09-20 15:56:00,2024-10-11 15:56:00,1
+842,261,Business Analyst,Pune,Internship,400000,1200000,"[""FastAPI"", ""Kafka"", ""AWS""]",2024-05-23 05:21:00,2024-06-09 05:21:00,0
+843,110,Backend Developer,Ahmedabad,Part-time,400000,1200000,"[""Machine Learning"", ""SQL"", ""Excel""]",2024-12-09 14:43:00,2025-02-23 14:43:00,1
+844,37,Business Analyst,Indore,Contract,600000,800000,"[""Django"", ""Node.js"", ""PostgreSQL"", ""Spark""]",2024-06-05 00:59:00,2024-08-08 00:59:00,0
+845,184,Mobile Developer,Coimbatore,Internship,600000,800000,"[""React"", ""Data Analysis"", ""Tableau"", ""Kafka"", ""Docker""]",2024-01-14 11:46:00,2024-03-20 11:46:00,1
+846,287,Software Engineer,Pune,Contract,600000,1000000,"[""PostgreSQL"", ""Tableau""]",2024-12-11 02:09:00,2025-02-06 02:09:00,1
+847,30,Full Stack Developer,Chennai,Contract,300000,1200000,"[""FastAPI"", ""Docker"", ""Django""]",2024-01-25 09:46:00,2024-03-17 09:46:00,1
+848,207,Full Stack Developer,Ahmedabad,Full-time,300000,1500000,"[""AWS"", ""PostgreSQL"", ""Django""]",2024-02-06 12:03:00,2024-03-23 12:03:00,0
+849,112,Data Analyst,Kolkata,Part-time,800000,1000000,"[""AWS"", ""MongoDB"", ""Django"", ""Data Analysis"", ""Spark""]",2024-12-19 00:58:00,2025-02-16 00:58:00,1
+850,95,Full Stack Developer,Pune,Contract,400000,1500000,"[""SQL"", ""Machine Learning"", ""MongoDB"", ""Docker""]",2024-04-24 15:30:00,2024-07-08 15:30:00,1
+851,75,DevOps Engineer,Hyderabad,Internship,500000,2000000,"[""PostgreSQL"", ""AWS"", ""SQL"", ""Spark"", ""Node.js""]",2024-02-24 04:48:00,2024-05-12 04:48:00,1
+852,63,Backend Developer,Surat,Contract,600000,800000,"[""AWS"", ""Java""]",2024-01-20 13:45:00,2024-04-13 13:45:00,1
+853,267,DevOps Engineer,Coimbatore,Contract,800000,800000,"[""Django"", ""Machine Learning""]",2024-08-29 06:09:00,2024-10-23 06:09:00,1
+854,100,Mobile Developer,Visakhapatnam,Part-time,500000,800000,"[""Python"", ""Docker"", ""Tableau""]",2024-02-08 12:22:00,2024-04-12 12:22:00,1
+855,257,DevOps Engineer,Lucknow,Part-time,600000,800000,"[""FastAPI"", ""Django""]",2024-03-06 16:01:00,2024-05-20 16:01:00,0
+856,99,DevOps Engineer,Chennai,Part-time,300000,1500000,"[""Excel"", ""SQL"", ""Data Analysis"", ""Django""]",2024-01-09 23:09:00,2024-02-22 23:09:00,1
+857,104,ML Engineer,Lucknow,Internship,500000,800000,"[""Python"", ""AWS"", ""Git""]",2024-10-30 10:24:00,2024-11-30 10:24:00,1
+858,182,Cloud Engineer,Bhopal,Internship,500000,800000,"[""Java"", ""Kafka"", ""Tableau"", ""FastAPI""]",2024-10-16 13:14:00,2025-01-08 13:14:00,1
+859,205,Mobile Developer,Indore,Part-time,300000,1200000,"[""Docker"", ""Machine Learning""]",2024-02-14 23:50:00,2024-03-01 23:50:00,1
+860,44,ML Engineer,Coimbatore,Internship,400000,1000000,"[""MongoDB"", ""Java"", ""Machine Learning"", ""Spark""]",2024-04-18 18:40:00,2024-07-05 18:40:00,1
+861,23,Backend Developer,Visakhapatnam,Internship,800000,800000,"[""Spark"", ""Django"", ""Git"", ""PostgreSQL""]",2024-10-04 23:24:00,2024-12-08 23:24:00,1
+862,247,Business Analyst,Hyderabad,Contract,500000,2000000,"[""Django"", ""SQL"", ""Spark""]",2024-12-02 18:42:00,2024-12-28 18:42:00,1
+863,199,Mobile Developer,Lucknow,Contract,800000,1000000,"[""PostgreSQL"", ""AWS"", ""Excel"", ""Python""]",2024-10-12 07:14:00,2024-12-13 07:14:00,1
+864,281,QA Engineer,Jaipur,Contract,600000,1500000,"[""React"", ""Docker""]",2024-11-25 04:27:00,2025-02-06 04:27:00,0
+865,210,Software Engineer,Vadodara,Part-time,500000,800000,"[""PostgreSQL"", ""Spark"", ""MongoDB"", ""FastAPI""]",2024-07-23 17:41:00,2024-08-15 17:41:00,1
+866,279,Backend Developer,Vadodara,Part-time,300000,1200000,"[""Excel"", ""Python"", ""PostgreSQL"", ""Node.js"", ""Tableau""]",2024-01-15 23:04:00,2024-03-29 23:04:00,1
+867,69,Product Manager,Kolkata,Full-time,300000,2000000,"[""AWS"", ""Django"", ""Git"", ""Spark"", ""PostgreSQL""]",2024-03-17 14:38:00,2024-06-02 14:38:00,0
+868,201,ML Engineer,Visakhapatnam,Contract,400000,2000000,"[""Kafka"", ""AWS"", ""Spark"", ""FastAPI"", ""React""]",2024-02-24 15:18:00,2024-04-25 15:18:00,1
+869,141,Data Analyst,Lucknow,Contract,600000,2000000,"[""Git"", ""PostgreSQL"", ""Data Analysis"", ""Tableau""]",2024-01-12 21:25:00,2024-04-01 21:25:00,0
+870,296,Cloud Engineer,Kochi,Internship,800000,800000,"[""FastAPI"", ""SQL"", ""Data Analysis"", ""Docker""]",2024-06-24 20:27:00,2024-09-03 20:27:00,1
+871,247,DevOps Engineer,Kolkata,Full-time,600000,2000000,"[""MongoDB"", ""Data Analysis"", ""PostgreSQL"", ""Spark""]",2024-11-17 07:54:00,2024-12-21 07:54:00,1
+872,299,DevOps Engineer,Lucknow,Part-time,300000,2000000,"[""MongoDB"", ""Git""]",2024-12-14 22:24:00,2025-02-12 22:24:00,0
+873,56,Mobile Developer,Patna,Part-time,500000,800000,"[""MongoDB"", ""Docker""]",2024-05-16 01:37:00,2024-07-24 01:37:00,1
+874,30,DevOps Engineer,Delhi,Internship,300000,800000,"[""Django"", ""Machine Learning""]",2024-04-21 09:52:00,2024-06-09 09:52:00,1
+875,84,Product Manager,Coimbatore,Internship,400000,1000000,"[""Django"", ""Data Analysis"", ""MongoDB""]",2024-07-31 19:26:00,2024-10-14 19:26:00,1
+876,90,Full Stack Developer,Kolkata,Part-time,800000,2000000,"[""Node.js"", ""Java""]",2024-10-16 13:50:00,2025-01-04 13:50:00,1
+877,81,DevOps Engineer,Surat,Full-time,500000,1500000,"[""AWS"", ""PostgreSQL""]",2024-08-30 17:44:00,2024-11-09 17:44:00,0
+878,109,Mobile Developer,Patna,Contract,500000,1200000,"[""Django"", ""Tableau""]",2024-01-08 02:10:00,2024-03-31 02:10:00,1
+879,22,Software Engineer,Nagpur,Part-time,500000,1000000,"[""Data Analysis"", ""Java"", ""Spark"", ""Node.js""]",2024-09-06 21:06:00,2024-11-03 21:06:00,1
+880,205,Business Analyst,Chandigarh,Internship,400000,1000000,"[""Java"", ""Python"", ""Django""]",2024-08-28 22:41:00,2024-11-15 22:41:00,0
+881,232,Full Stack Developer,Hyderabad,Contract,500000,1000000,"[""SQL"", ""Spark""]",2024-06-26 23:43:00,2024-09-09 23:43:00,1
+882,74,Software Engineer,Indore,Part-time,400000,800000,"[""Python"", ""Tableau"", ""FastAPI"", ""Data Analysis"", ""Spark""]",2024-01-02 06:58:00,2024-02-21 06:58:00,0
+883,62,Product Manager,Vadodara,Part-time,400000,800000,"[""FastAPI"", ""MongoDB""]",2024-11-24 00:42:00,2025-02-17 00:42:00,1
+884,176,Business Analyst,Ahmedabad,Part-time,500000,2000000,"[""React"", ""FastAPI""]",2024-04-30 01:16:00,2024-07-02 01:16:00,1
+885,116,DevOps Engineer,Nagpur,Internship,400000,1000000,"[""Kafka"", ""Django""]",2024-07-02 17:52:00,2024-07-29 17:52:00,0
+886,122,Software Engineer,Bhopal,Full-time,800000,1500000,"[""Tableau"", ""MongoDB"", ""Data Analysis""]",2024-12-16 00:08:00,2025-01-11 00:08:00,0
+887,204,Software Engineer,Visakhapatnam,Internship,500000,1500000,"[""Python"", ""PostgreSQL"", ""AWS"", ""Spark""]",2024-09-28 17:04:00,2024-11-15 17:04:00,1
+888,240,ML Engineer,Indore,Part-time,600000,800000,"[""Machine Learning"", ""SQL"", ""Excel"", ""Spark"", ""React""]",2024-06-08 09:51:00,2024-07-06 09:51:00,1
+889,59,Mobile Developer,Patna,Part-time,600000,800000,"[""Data Analysis"", ""Node.js""]",2024-04-02 19:23:00,2024-04-17 19:23:00,0
+890,3,Business Analyst,Surat,Internship,600000,1500000,"[""Docker"", ""SQL""]",2024-07-19 10:54:00,2024-10-05 10:54:00,1
+891,275,Frontend Developer,Delhi,Full-time,500000,1200000,"[""Django"", ""MongoDB""]",2024-11-13 07:54:00,2025-02-02 07:54:00,0
+892,6,Full Stack Developer,Chennai,Full-time,300000,2000000,"[""Java"", ""Git"", ""Machine Learning"", ""Excel""]",2024-11-03 02:38:00,2024-12-18 02:38:00,1
+893,180,DevOps Engineer,Kochi,Internship,400000,1200000,"[""Machine Learning"", ""Spark""]",2024-02-10 17:28:00,2024-04-14 17:28:00,1
+894,265,Full Stack Developer,Hyderabad,Full-time,300000,2000000,"[""Machine Learning"", ""Kafka"", ""Spark"", ""Node.js""]",2024-06-20 23:01:00,2024-08-04 23:01:00,1
+895,15,QA Engineer,Indore,Part-time,300000,1200000,"[""Node.js"", ""Kafka"", ""Java""]",2024-12-19 08:16:00,2025-02-04 08:16:00,0
+896,277,DevOps Engineer,Bengaluru,Internship,800000,1000000,"[""Docker"", ""React"", ""AWS"", ""Spark""]",2024-09-08 12:44:00,2024-10-27 12:44:00,1
+897,88,Full Stack Developer,Bhopal,Part-time,300000,1200000,"[""Spark"", ""Machine Learning""]",2024-02-08 03:45:00,2024-04-23 03:45:00,1
+898,59,Product Manager,Coimbatore,Full-time,800000,1500000,"[""Data Analysis"", ""Docker""]",2024-11-22 01:35:00,2025-01-27 01:35:00,1
+899,101,Backend Developer,Jaipur,Internship,300000,1200000,"[""Java"", ""Excel"", ""FastAPI"", ""Machine Learning"", ""AWS""]",2024-09-22 22:19:00,2024-12-01 22:19:00,1
+900,14,Product Manager,Pune,Part-time,800000,1000000,"[""Tableau"", ""FastAPI""]",2024-10-24 05:20:00,2025-01-07 05:20:00,1
+901,36,QA Engineer,Surat,Internship,300000,1000000,"[""Java"", ""Machine Learning"", ""FastAPI"", ""Git"", ""Kafka""]",2024-11-11 17:48:00,2024-12-04 17:48:00,1
+902,93,Product Manager,Delhi,Internship,400000,1200000,"[""Java"", ""Machine Learning""]",2024-02-17 12:58:00,2024-05-01 12:58:00,1
+903,7,Business Analyst,Kolkata,Internship,300000,2000000,"[""AWS"", ""Excel""]",2024-02-19 00:34:00,2024-03-30 00:34:00,1
+904,35,ML Engineer,Ahmedabad,Full-time,300000,2000000,"[""Excel"", ""Java"", ""MongoDB""]",2024-10-22 07:34:00,2024-12-07 07:34:00,0
+905,74,Cloud Engineer,Visakhapatnam,Part-time,400000,2000000,"[""PostgreSQL"", ""SQL"", ""Data Analysis"", ""Kafka"", ""Git""]",2024-02-10 07:37:00,2024-04-23 07:37:00,1
+906,205,Business Analyst,Mumbai,Full-time,300000,1500000,"[""FastAPI"", ""AWS"", ""Machine Learning"", ""Git"", ""Excel""]",2024-03-13 07:32:00,2024-05-26 07:32:00,0
+907,272,ML Engineer,Chennai,Contract,400000,2000000,"[""Data Analysis"", ""Spark""]",2024-01-18 19:56:00,2024-03-31 19:56:00,1
+908,236,Mobile Developer,Jaipur,Contract,800000,1200000,"[""Git"", ""Tableau""]",2024-06-06 02:14:00,2024-07-05 02:14:00,1
+909,134,Full Stack Developer,Delhi,Internship,500000,2000000,"[""Docker"", ""SQL"", ""Python"", ""Tableau""]",2024-03-28 21:14:00,2024-05-07 21:14:00,1
+910,228,Data Analyst,Mumbai,Part-time,500000,2000000,"[""Excel"", ""SQL"", ""Docker"", ""AWS""]",2024-03-18 20:52:00,2024-04-14 20:52:00,0
+911,6,Business Analyst,Surat,Internship,500000,1200000,"[""MongoDB"", ""Kafka"", ""Docker"", ""React"", ""Tableau""]",2024-10-31 13:18:00,2025-01-03 13:18:00,1
+912,223,Business Analyst,Ahmedabad,Contract,400000,1000000,"[""MongoDB"", ""Spark"", ""SQL"", ""Django""]",2024-10-07 03:47:00,2024-12-17 03:47:00,0
+913,219,Backend Developer,Hyderabad,Part-time,500000,1200000,"[""Data Analysis"", ""SQL"", ""FastAPI"", ""Tableau"", ""Git""]",2024-02-27 00:54:00,2024-03-27 00:54:00,1
+914,199,Full Stack Developer,Vadodara,Full-time,800000,800000,"[""Java"", ""Tableau"", ""Spark"", ""Machine Learning"", ""Kafka""]",2024-12-22 11:43:00,2025-01-14 11:43:00,1
+915,93,Frontend Developer,Mumbai,Part-time,600000,800000,"[""React"", ""MongoDB""]",2024-07-11 09:53:00,2024-10-06 09:53:00,1
+916,83,Full Stack Developer,Nagpur,Part-time,300000,2000000,"[""Java"", ""Django"", ""AWS""]",2024-09-22 09:10:00,2024-11-15 09:10:00,0
+917,13,Business Analyst,Kochi,Contract,400000,1200000,"[""Machine Learning"", ""Tableau"", ""Data Analysis""]",2024-09-06 06:44:00,2024-12-03 06:44:00,1
+918,59,Frontend Developer,Kolkata,Internship,300000,1500000,"[""Tableau"", ""Data Analysis"", ""Node.js"", ""React""]",2024-11-04 23:52:00,2025-01-03 23:52:00,1
+919,183,Data Analyst,Nagpur,Part-time,800000,2000000,"[""MongoDB"", ""Kafka"", ""Spark""]",2024-07-31 18:14:00,2024-09-27 18:14:00,1
+920,255,Data Analyst,Coimbatore,Contract,400000,1500000,"[""Django"", ""FastAPI""]",2024-01-28 09:14:00,2024-04-23 09:14:00,1
+921,84,Business Analyst,Jaipur,Full-time,400000,1200000,"[""FastAPI"", ""Django"", ""AWS"", ""Git"", ""Machine Learning""]",2024-05-24 11:23:00,2024-07-04 11:23:00,1
+922,266,Cloud Engineer,Patna,Contract,400000,1200000,"[""Machine Learning"", ""Spark"", ""Data Analysis""]",2024-06-05 00:26:00,2024-08-08 00:26:00,1
+923,16,Data Analyst,Hyderabad,Part-time,400000,800000,"[""Kafka"", ""Data Analysis"", ""Python""]",2024-04-28 00:55:00,2024-07-21 00:55:00,0
+924,220,Mobile Developer,Chandigarh,Part-time,400000,1000000,"[""React"", ""FastAPI"", ""Java"", ""MongoDB"", ""Tableau""]",2024-01-19 22:01:00,2024-03-18 22:01:00,0
+925,221,Mobile Developer,Jaipur,Full-time,600000,2000000,"[""Kafka"", ""Java"", ""Git"", ""MongoDB""]",2024-02-05 18:06:00,2024-03-21 18:06:00,0
+926,253,Product Manager,Ahmedabad,Contract,300000,1000000,"[""Spark"", ""Kafka""]",2024-09-19 09:02:00,2024-11-09 09:02:00,1
+927,115,Backend Developer,Pune,Contract,500000,1500000,"[""Excel"", ""FastAPI"", ""Spark""]",2024-08-23 09:04:00,2024-10-25 09:04:00,0
+928,115,ML Engineer,Chennai,Full-time,600000,2000000,"[""React"", ""Kafka"", ""Machine Learning""]",2024-12-05 00:52:00,2025-01-11 00:52:00,0
+929,166,Data Analyst,Mumbai,Internship,600000,800000,"[""Git"", ""Spark""]",2024-10-20 02:15:00,2024-11-06 02:15:00,1
+930,27,QA Engineer,Chandigarh,Part-time,400000,1000000,"[""Java"", ""Tableau"", ""PostgreSQL""]",2024-08-23 20:36:00,2024-10-29 20:36:00,1
+931,270,ML Engineer,Jaipur,Internship,500000,1500000,"[""Docker"", ""Spark"", ""Node.js"", ""AWS""]",2024-12-28 14:25:00,2025-03-17 14:25:00,1
+932,107,Frontend Developer,Ahmedabad,Full-time,300000,1000000,"[""Tableau"", ""PostgreSQL""]",2024-07-25 06:55:00,2024-10-08 06:55:00,1
+933,121,Full Stack Developer,Pune,Contract,400000,800000,"[""Node.js"", ""Spark""]",2024-12-07 12:51:00,2025-01-09 12:51:00,0
+934,2,Data Analyst,Bengaluru,Internship,800000,1200000,"[""Java"", ""MongoDB"", ""React""]",2024-02-15 18:18:00,2024-03-01 18:18:00,1
+935,198,ML Engineer,Nagpur,Part-time,400000,1500000,"[""MongoDB"", ""Java""]",2024-12-02 09:06:00,2025-01-23 09:06:00,1
+936,100,Product Manager,Bhopal,Full-time,500000,1000000,"[""Excel"", ""Docker"", ""Git"", ""MongoDB""]",2024-12-19 07:40:00,2025-03-03 07:40:00,1
+937,154,Product Manager,Indore,Part-time,300000,800000,"[""AWS"", ""Python"", ""SQL"", ""Docker"", ""MongoDB""]",2024-03-25 04:09:00,2024-06-15 04:09:00,1
+938,51,ML Engineer,Hyderabad,Contract,300000,2000000,"[""AWS"", ""Java"", ""Spark"", ""Node.js""]",2024-11-06 07:23:00,2025-01-30 07:23:00,0
+939,4,Business Analyst,Jaipur,Part-time,800000,1200000,"[""Tableau"", ""Docker"", ""Django"", ""Git""]",2024-11-05 12:21:00,2025-01-13 12:21:00,1
+940,189,DevOps Engineer,Bengaluru,Internship,400000,1200000,"[""Java"", ""SQL""]",2024-10-16 14:29:00,2024-12-15 14:29:00,1
+941,151,Software Engineer,Bengaluru,Contract,300000,1500000,"[""Machine Learning"", ""Tableau"", ""Kafka"", ""Python"", ""Java""]",2024-06-16 04:11:00,2024-07-03 04:11:00,1
+942,22,Cloud Engineer,Lucknow,Internship,500000,1000000,"[""Python"", ""Spark"", ""Node.js""]",2024-02-25 14:08:00,2024-04-02 14:08:00,1
+943,185,Product Manager,Surat,Part-time,400000,1200000,"[""Excel"", ""PostgreSQL""]",2024-02-13 21:38:00,2024-05-07 21:38:00,1
+944,116,ML Engineer,Kochi,Full-time,400000,1500000,"[""Spark"", ""PostgreSQL""]",2024-01-21 22:44:00,2024-04-02 22:44:00,1
+945,185,Frontend Developer,Bhopal,Internship,500000,2000000,"[""Excel"", ""Docker"", ""Spark"", ""MongoDB""]",2024-10-22 15:32:00,2025-01-19 15:32:00,1
+946,139,Data Analyst,Lucknow,Internship,600000,800000,"[""Excel"", ""MongoDB"", ""Node.js"", ""PostgreSQL""]",2024-10-19 10:07:00,2024-12-12 10:07:00,1
+947,286,DevOps Engineer,Delhi,Part-time,500000,800000,"[""AWS"", ""Node.js"", ""Git"", ""MongoDB""]",2024-01-02 17:32:00,2024-02-22 17:32:00,0
+948,297,Frontend Developer,Ahmedabad,Part-time,500000,1500000,"[""React"", ""Docker""]",2024-12-19 01:36:00,2025-02-19 01:36:00,0
+949,220,Frontend Developer,Patna,Contract,800000,1200000,"[""Tableau"", ""Git"", ""Python"", ""Docker""]",2024-01-09 16:34:00,2024-01-23 16:34:00,1
+950,200,ML Engineer,Ahmedabad,Part-time,300000,1200000,"[""FastAPI"", ""Spark"", ""Java"", ""AWS"", ""Tableau""]",2024-12-27 21:41:00,2025-02-02 21:41:00,1
+951,28,ML Engineer,Hyderabad,Internship,500000,1200000,"[""Machine Learning"", ""PostgreSQL""]",2024-07-21 17:15:00,2024-09-13 17:15:00,1
+952,64,Full Stack Developer,Pune,Contract,300000,1000000,"[""FastAPI"", ""Excel"", ""Django""]",2024-05-14 20:31:00,2024-06-03 20:31:00,1
+953,64,Software Engineer,Jaipur,Contract,500000,2000000,"[""AWS"", ""Django""]",2024-06-02 01:09:00,2024-06-29 01:09:00,1
+954,297,Frontend Developer,Mumbai,Part-time,600000,1500000,"[""AWS"", ""React"", ""FastAPI""]",2024-07-03 06:58:00,2024-08-25 06:58:00,1
+955,253,Product Manager,Kolkata,Full-time,500000,1200000,"[""AWS"", ""Data Analysis"", ""FastAPI"", ""SQL""]",2024-01-28 11:47:00,2024-03-23 11:47:00,0
+956,38,QA Engineer,Chennai,Full-time,300000,2000000,"[""React"", ""Java""]",2024-04-08 02:38:00,2024-05-19 02:38:00,1
+957,14,Software Engineer,Surat,Part-time,800000,2000000,"[""Django"", ""PostgreSQL""]",2024-09-07 15:12:00,2024-11-30 15:12:00,0
+958,221,Business Analyst,Coimbatore,Contract,400000,1000000,"[""FastAPI"", ""Docker""]",2024-12-21 13:55:00,2025-02-22 13:55:00,1
+959,34,Mobile Developer,Pune,Part-time,400000,1200000,"[""React"", ""Tableau""]",2024-10-04 06:14:00,2024-12-25 06:14:00,1
+960,144,DevOps Engineer,Vadodara,Contract,600000,1000000,"[""Excel"", ""Docker"", ""Data Analysis"", ""FastAPI""]",2024-06-05 06:38:00,2024-07-18 06:38:00,1
+961,47,ML Engineer,Ahmedabad,Contract,800000,1200000,"[""Node.js"", ""Python"", ""Java"", ""React"", ""SQL""]",2024-07-07 23:33:00,2024-07-22 23:33:00,0
+962,70,DevOps Engineer,Visakhapatnam,Part-time,300000,800000,"[""Excel"", ""Spark"", ""Git"", ""Machine Learning"", ""MongoDB""]",2024-01-19 05:00:00,2024-02-16 05:00:00,1
+963,279,Data Analyst,Surat,Part-time,300000,1200000,"[""Django"", ""FastAPI"", ""Node.js""]",2024-06-30 01:22:00,2024-07-26 01:22:00,1
+964,2,Full Stack Developer,Bengaluru,Full-time,300000,2000000,"[""Java"", ""Machine Learning""]",2024-04-26 13:31:00,2024-07-10 13:31:00,1
+965,104,ML Engineer,Patna,Part-time,500000,2000000,"[""Django"", ""Tableau"", ""Node.js"", ""Machine Learning""]",2024-07-20 08:39:00,2024-08-16 08:39:00,1
+966,227,Product Manager,Patna,Full-time,300000,1200000,"[""PostgreSQL"", ""Machine Learning"", ""Git""]",2024-06-22 23:13:00,2024-07-17 23:13:00,1
+967,255,Frontend Developer,Jaipur,Internship,500000,2000000,"[""Java"", ""Python""]",2024-07-16 07:57:00,2024-08-25 07:57:00,1
+968,91,Software Engineer,Bengaluru,Internship,600000,1500000,"[""Python"", ""Django"", ""Spark"", ""PostgreSQL"", ""SQL""]",2024-01-16 00:10:00,2024-03-02 00:10:00,1
+969,279,Product Manager,Lucknow,Contract,300000,800000,"[""Spark"", ""AWS"", ""Kafka""]",2024-10-25 11:48:00,2025-01-07 11:48:00,1
+970,130,Mobile Developer,Chennai,Full-time,800000,1200000,"[""AWS"", ""MongoDB""]",2024-09-04 23:11:00,2024-11-19 23:11:00,1
+971,222,Product Manager,Hyderabad,Part-time,300000,1500000,"[""Spark"", ""SQL"", ""Node.js"", ""Data Analysis""]",2024-10-15 21:05:00,2024-11-23 21:05:00,0
+972,232,Cloud Engineer,Lucknow,Full-time,500000,1200000,"[""Python"", ""PostgreSQL"", ""Excel"", ""FastAPI""]",2024-12-19 16:44:00,2025-01-18 16:44:00,1
+973,245,Software Engineer,Ahmedabad,Internship,500000,1000000,"[""Node.js"", ""MongoDB"", ""Java"", ""Kafka""]",2024-04-10 01:38:00,2024-06-29 01:38:00,1
+974,157,Full Stack Developer,Indore,Internship,500000,1500000,"[""MongoDB"", ""Tableau"", ""FastAPI"", ""Kafka""]",2024-11-17 21:14:00,2025-01-05 21:14:00,1
+975,8,Data Analyst,Bhopal,Internship,400000,800000,"[""Git"", ""Kafka""]",2024-03-03 07:06:00,2024-03-27 07:06:00,0
+976,218,QA Engineer,Visakhapatnam,Part-time,600000,800000,"[""Excel"", ""Node.js"", ""Kafka""]",2024-09-29 02:10:00,2024-11-07 02:10:00,0
+977,169,QA Engineer,Pune,Internship,500000,1200000,"[""Git"", ""PostgreSQL"", ""Python"", ""React""]",2024-02-21 02:15:00,2024-05-19 02:15:00,1
+978,29,Data Analyst,Kolkata,Internship,500000,1500000,"[""MongoDB"", ""Data Analysis""]",2024-07-24 17:42:00,2024-08-20 17:42:00,1
+979,93,Frontend Developer,Surat,Contract,600000,1200000,"[""Tableau"", ""Git"", ""React"", ""Excel""]",2024-02-20 09:05:00,2024-04-09 09:05:00,1
+980,35,DevOps Engineer,Chandigarh,Contract,800000,1500000,"[""Git"", ""PostgreSQL"", ""SQL"", ""FastAPI"", ""Machine Learning""]",2024-04-28 20:12:00,2024-05-12 20:12:00,1
+981,172,Mobile Developer,Bengaluru,Part-time,400000,2000000,"[""Tableau"", ""Node.js"", ""SQL"", ""Django"", ""React""]",2024-02-07 13:25:00,2024-04-06 13:25:00,1
+982,156,Product Manager,Pune,Internship,400000,2000000,"[""Docker"", ""Data Analysis"", ""React"", ""AWS""]",2024-02-28 15:55:00,2024-03-24 15:55:00,1
+983,149,Data Analyst,Visakhapatnam,Full-time,500000,1200000,"[""Python"", ""Spark""]",2024-06-11 02:24:00,2024-07-31 02:24:00,1
+984,140,Backend Developer,Mumbai,Part-time,800000,1500000,"[""Java"", ""PostgreSQL""]",2024-04-25 16:47:00,2024-05-10 16:47:00,1
+985,41,Frontend Developer,Hyderabad,Full-time,800000,1500000,"[""Spark"", ""PostgreSQL""]",2024-10-29 13:21:00,2025-01-24 13:21:00,1
+986,300,Mobile Developer,Hyderabad,Part-time,600000,800000,"[""Docker"", ""FastAPI"", ""MongoDB"", ""Python"", ""Kafka""]",2024-02-09 10:28:00,2024-03-27 10:28:00,1
+987,274,ML Engineer,Hyderabad,Part-time,800000,1000000,"[""Data Analysis"", ""Git""]",2024-08-08 13:31:00,2024-10-30 13:31:00,1
+988,31,Data Analyst,Chandigarh,Contract,300000,1200000,"[""Django"", ""Spark""]",2024-09-21 11:29:00,2024-11-12 11:29:00,1
+989,279,Business Analyst,Bengaluru,Full-time,600000,1500000,"[""Data Analysis"", ""Tableau"", ""Java"", ""Spark"", ""Django""]",2024-10-12 10:05:00,2024-11-08 10:05:00,1
+990,211,Product Manager,Bhopal,Part-time,300000,1500000,"[""AWS"", ""Python"", ""Node.js"", ""React""]",2024-12-23 08:39:00,2025-02-26 08:39:00,1
+991,198,Business Analyst,Kolkata,Part-time,800000,2000000,"[""PostgreSQL"", ""React"", ""Excel"", ""FastAPI""]",2024-04-12 23:18:00,2024-05-19 23:18:00,0
+992,238,Software Engineer,Delhi,Full-time,600000,2000000,"[""Git"", ""SQL"", ""Node.js"", ""Spark""]",2024-11-20 19:52:00,2025-01-18 19:52:00,1
+993,266,Product Manager,Visakhapatnam,Internship,300000,1000000,"[""AWS"", ""PostgreSQL""]",2024-11-18 01:11:00,2024-12-30 01:11:00,1
+994,203,QA Engineer,Pune,Part-time,400000,2000000,"[""Node.js"", ""Git"", ""Spark""]",2024-01-27 08:00:00,2024-04-23 08:00:00,1
+995,290,Business Analyst,Bhopal,Internship,400000,1500000,"[""PostgreSQL"", ""Node.js"", ""Java""]",2024-08-06 05:07:00,2024-08-20 05:07:00,1
+996,8,ML Engineer,Patna,Part-time,400000,800000,"[""PostgreSQL"", ""Docker"", ""Excel""]",2024-08-25 11:17:00,2024-11-21 11:17:00,1
+997,260,QA Engineer,Coimbatore,Internship,300000,1500000,"[""Tableau"", ""Spark"", ""React""]",2024-05-10 11:50:00,2024-05-31 11:50:00,0
+998,250,Backend Developer,Patna,Contract,400000,1500000,"[""SQL"", ""FastAPI""]",2024-01-27 08:37:00,2024-04-03 08:37:00,0
+999,15,Software Engineer,Jaipur,Part-time,400000,800000,"[""Spark"", ""Machine Learning"", ""Data Analysis""]",2024-04-18 14:44:00,2024-07-07 14:44:00,1
+1000,226,Product Manager,Delhi,Full-time,500000,1000000,"[""Machine Learning"", ""Tableau"", ""AWS"", ""React""]",2024-10-15 15:00:00,2025-01-08 15:00:00,1

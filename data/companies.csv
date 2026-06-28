@@ -1,0 +1,301 @@
+company_id,company_name,industry,city,state,website,employee_count,subscription_plan,created_at
+1,Srinivasan-Master,Manufacturing,Surat,Kerala,https://mandal.biz/,10,Enterprise,2024-10-27 04:42:00
+2,Hayre and Sons,Edtech,Coimbatore,Punjab,http://sachdeva.org/,500,Premium,2024-06-05 23:04:00
+3,Johal Ltd,Logistics,Patna,Bihar,https://www.devi.com/,100,Basic,2024-07-01 08:40:00
+4,Barman Inc,Healthcare,Lucknow,Kerala,https://www.kumar-lall.org/,100,Premium,2024-03-17 12:27:00
+5,Jaggi LLC,E-commerce,Pune,Uttar Pradesh,http://sundaram.info/,50,Basic,2024-12-29 13:40:00
+6,"Hayer, Jani and Mane",Manufacturing,Indore,Bihar,http://www.setty.com/,500,Premium,2024-10-07 02:56:00
+7,"Wali, Dutta and Chanda",Fintech,Delhi,Gujarat,https://www.guha-gala.com/,10,Enterprise,2024-03-28 18:40:00
+8,Wable Group,Edtech,Surat,Karnataka,https://www.chad.com/,10000,Free,2024-01-10 23:27:00
+9,Khosla Group,SaaS,Kochi,Uttar Pradesh,https://www.dey.org/,1000,Basic,2024-12-05 12:29:00
+10,Khatri-Parmar,SaaS,Coimbatore,Delhi,https://bhatt-boase.org/,10,Basic,2024-09-18 22:57:00
+11,"Gulati, Palla and Manne",Edtech,Jaipur,Maharashtra,https://www.raman.com/,1000,Basic,2024-04-24 20:22:00
+12,Badal-Dugar,Fintech,Ahmedabad,Telangana,http://dhawan.com/,5000,Premium,2024-06-30 14:36:00
+13,Pai-Borra,Edtech,Delhi,Punjab,https://basu.com/,50,Basic,2024-08-09 12:05:00
+14,"Halder, Patla and Srinivas",Gaming,Pune,Maharashtra,http://khurana.org/,10,Basic,2024-03-18 18:51:00
+15,"Chakraborty, Bakshi and Rajagopal",Logistics,Hyderabad,West Bengal,https://www.kala.com/,50,Free,2024-07-24 01:56:00
+16,Rajagopalan-Nagarajan,Consulting,Nagpur,Madhya Pradesh,http://ben.org/,500,Premium,2024-02-14 00:35:00
+17,Raman-Verma,E-commerce,Mumbai,West Bengal,http://www.pathak.com/,50,Basic,2024-10-17 05:42:00
+18,Borah Inc,SaaS,Indore,Haryana,http://mukherjee.net/,500,Free,2024-07-29 00:49:00
+19,Swamy-Dhaliwal,Consulting,Nagpur,Telangana,http://bhandari-peri.com/,10000,Free,2024-10-25 19:41:00
+20,"Shukla, Atwal and Gulati",Logistics,Delhi,Rajasthan,http://www.seth.com/,500,Premium,2024-11-25 15:27:00
+21,"Bhagat, Desai and Padmanabhan",Software,Chandigarh,Gujarat,https://www.borde.com/,10,Basic,2024-01-14 20:02:00
+22,Mahal Inc,Logistics,Delhi,West Bengal,http://www.sur.com/,1000,Free,2024-04-21 01:26:00
+23,Doctor PLC,Manufacturing,Pune,Gujarat,https://www.om.com/,10,Basic,2024-10-29 16:53:00
+24,Dugal Group,Software,Bhopal,Gujarat,http://bhalla.org/,500,Enterprise,2024-06-08 02:37:00
+25,Kakar-Johal,Manufacturing,Lucknow,Andhra Pradesh,http://www.palla.info/,10,Premium,2024-05-13 06:26:00
+26,Sanghvi-Sarkar,Fintech,Indore,Maharashtra,http://www.suresh.biz/,100,Free,2024-04-02 19:40:00
+27,Chaudhary and Sons,Manufacturing,Vadodara,Maharashtra,http://palan-goel.org/,500,Free,2024-10-24 03:48:00
+28,Rao-Palla,Consulting,Hyderabad,Kerala,https://www.garg.com/,100,Basic,2024-10-01 06:26:00
+29,"Bali, Modi and Mishra",SaaS,Coimbatore,Tamil Nadu,http://patla-joshi.info/,1000,Free,2024-03-09 02:28:00
+30,Hayre-Seth,SaaS,Jaipur,Madhya Pradesh,http://master-trivedi.com/,10000,Enterprise,2024-02-17 03:49:00
+31,"Sangha, Muni and Tank",SaaS,Nagpur,Uttar Pradesh,https://parmar.info/,100,Free,2024-12-20 21:50:00
+32,"Agrawal, Nagy and Dalal",Software,Jaipur,Telangana,https://randhawa.org/,10000,Basic,2024-11-24 06:47:00
+33,"Sachdev, Mammen and Nazareth",Fintech,Chandigarh,Bihar,http://www.ahluwalia-munshi.org/,500,Free,2024-12-06 04:57:00
+34,Narula Group,Edtech,Vadodara,Gujarat,https://www.gandhi-samra.com/,10,Premium,2024-05-06 17:25:00
+35,Tata-Parikh,Software,Kolkata,Madhya Pradesh,http://www.ranganathan-reddy.com/,10,Free,2024-09-10 09:35:00
+36,"Ramakrishnan, Kannan and Tripathi",Gaming,Surat,Bihar,http://merchant.biz/,100,Premium,2024-08-29 11:54:00
+37,Shetty LLC,Healthcare,Chandigarh,Delhi,http://www.dugar.com/,100,Free,2024-12-04 22:31:00
+38,Choudhary and Sons,E-commerce,Kolkata,Madhya Pradesh,http://www.manda.biz/,50,Basic,2024-09-22 03:10:00
+39,Tailor Group,Software,Surat,Punjab,http://char.info/,10,Premium,2024-01-14 06:31:00
+40,Sinha-Chand,Consulting,Bengaluru,Bihar,https://www.narasimhan.com/,10,Free,2024-05-07 20:09:00
+41,"Khosla, Munshi and Kapoor",Software,Coimbatore,Karnataka,http://memon.org/,10000,Free,2024-02-19 12:00:00
+42,Kapoor-Pall,Manufacturing,Vadodara,Maharashtra,https://www.solanki.com/,1000,Basic,2024-09-07 22:33:00
+43,Dayal Inc,Consulting,Bhopal,Delhi,http://www.chakraborty.org/,500,Free,2024-10-15 00:31:00
+44,Krish-Bhatnagar,Gaming,Jaipur,Tamil Nadu,http://www.sampath-khare.com/,100,Premium,2024-01-25 08:14:00
+45,Bal-Char,Manufacturing,Lucknow,Kerala,http://agate.org/,5000,Premium,2024-07-23 22:04:00
+46,Chaudry-Sethi,Gaming,Chennai,Karnataka,https://www.pathak.info/,5000,Free,2024-08-26 22:53:00
+47,Venkatesh-Johal,SaaS,Chennai,Rajasthan,https://mahajan-ganguly.com/,10,Free,2024-05-17 20:50:00
+48,Mistry and Sons,Software,Pune,Kerala,http://varkey.net/,500,Free,2024-04-02 16:41:00
+49,"Ray, Nagi and Madan",E-commerce,Nagpur,Gujarat,http://savant.com/,5000,Free,2024-03-13 02:45:00
+50,Prakash LLC,Consulting,Patna,Gujarat,http://bava.com/,500,Basic,2024-07-24 08:55:00
+51,Pingle-Sem,Manufacturing,Patna,Haryana,https://www.raghavan-balan.biz/,50,Premium,2024-12-08 18:28:00
+52,Sampath PLC,E-commerce,Bhopal,Telangana,https://www.patla.com/,1000,Enterprise,2024-09-29 01:11:00
+53,"Lala, Jayaraman and Raghavan",Healthcare,Visakhapatnam,Tamil Nadu,https://patla.info/,1000,Basic,2024-02-13 20:19:00
+54,Bhatia-Rout,E-commerce,Jaipur,Telangana,http://www.choudhry-prasad.biz/,5000,Premium,2024-04-24 21:43:00
+55,"Krishnamurthy, Balakrishnan and Saran",SaaS,Ahmedabad,Rajasthan,http://www.samra-dash.com/,10000,Basic,2024-01-19 19:54:00
+56,Gara Ltd,Software,Coimbatore,Gujarat,http://devan.org/,500,Free,2024-08-27 19:19:00
+57,Pau-Rajagopal,SaaS,Indore,Andhra Pradesh,http://jha-lal.org/,50,Free,2024-04-21 20:16:00
+58,Hayer-Pal,Edtech,Patna,Maharashtra,https://www.sood.org/,10,Free,2024-10-30 05:41:00
+59,"Luthra, Chada and Kibe",SaaS,Visakhapatnam,Haryana,https://chowdhury.net/,10000,Free,2024-04-13 09:25:00
+60,Chahal Inc,Fintech,Chandigarh,Delhi,http://www.nanda-dutta.com/,10000,Enterprise,2024-03-22 03:48:00
+61,Chandra LLC,Gaming,Kochi,Rajasthan,http://www.bumb-sathe.com/,5000,Free,2024-09-24 19:26:00
+62,"Shroff, Chaudhari and Dhillon",Software,Bengaluru,Maharashtra,https://saha.net/,500,Enterprise,2024-08-06 10:32:00
+63,Baria-Vala,Manufacturing,Surat,Punjab,http://www.gera.net/,5000,Free,2024-06-07 04:47:00
+64,Golla Inc,Logistics,Nagpur,Gujarat,https://memon.com/,1000,Free,2024-10-22 06:35:00
+65,"Swaminathan, Varma and Chaudhari",Logistics,Jaipur,Kerala,https://pandit.com/,5000,Enterprise,2024-11-17 21:19:00
+66,Dhaliwal-Oak,E-commerce,Chandigarh,Maharashtra,http://www.grewal.com/,5000,Free,2024-10-21 17:25:00
+67,Maharaj Inc,Healthcare,Coimbatore,Haryana,https://www.dash.com/,50,Premium,2024-07-12 12:38:00
+68,Talwar Group,Software,Coimbatore,Delhi,https://www.banerjee-kapur.com/,100,Free,2024-09-28 12:02:00
+69,Solanki-Garde,Edtech,Vadodara,Kerala,https://www.kapoor-kapoor.com/,500,Premium,2024-04-25 05:43:00
+70,Verma-Contractor,Consulting,Ahmedabad,Bihar,http://gade.com/,10,Free,2024-04-13 00:30:00
+71,"Natt, Dugal and Sur",Software,Surat,Haryana,https://raval-gill.com/,1000,Premium,2024-02-23 19:02:00
+72,Rajan Group,E-commerce,Coimbatore,Kerala,http://www.gala-bassi.net/,500,Basic,2024-01-12 02:22:00
+73,Cherian and Sons,Software,Coimbatore,Kerala,https://www.purohit-sant.com/,10000,Basic,2024-04-25 07:59:00
+74,"Nazareth, Kala and Ramachandran",E-commerce,Chandigarh,Delhi,http://www.korpal.com/,50,Basic,2024-03-17 19:41:00
+75,Chaudhry Inc,E-commerce,Bhopal,Tamil Nadu,http://purohit-narain.com/,10000,Free,2024-04-16 06:49:00
+76,"Deo, Butala and Vyas",SaaS,Visakhapatnam,Punjab,https://magar-mall.org/,10,Free,2024-09-08 22:19:00
+77,Dhaliwal-Pandey,Edtech,Bhopal,Maharashtra,https://bhakta.info/,500,Premium,2024-06-06 07:33:00
+78,Mohan-Dass,Edtech,Delhi,Bihar,http://sabharwal-kashyap.org/,50,Basic,2024-12-10 01:41:00
+79,Agarwal-Lall,Software,Surat,Punjab,https://mander.com/,500,Basic,2024-06-19 10:00:00
+80,Salvi-Patil,Software,Chandigarh,Telangana,https://bir.com/,5000,Free,2024-11-22 20:57:00
+81,Desai-Vaidya,Gaming,Delhi,West Bengal,https://nadkarni-badal.net/,50,Free,2024-08-19 06:13:00
+82,"Karnik, Bakshi and Krishna",Gaming,Bengaluru,Tamil Nadu,http://www.memon-dubey.com/,50,Enterprise,2024-08-29 08:05:00
+83,Chaudhari and Sons,Logistics,Bengaluru,Bihar,https://lad-vyas.com/,500,Premium,2024-03-17 19:20:00
+84,"Kala, Sura and Sundaram",Gaming,Nagpur,Kerala,https://www.sastry.com/,10,Basic,2024-09-17 22:10:00
+85,Gade LLC,E-commerce,Ahmedabad,Rajasthan,http://www.agarwal-jani.net/,100,Basic,2024-02-08 14:33:00
+86,"Kade, Maharaj and Chaudhari",Edtech,Surat,West Bengal,http://devan-gole.com/,100,Premium,2024-08-30 06:03:00
+87,Dhingra-Bassi,Gaming,Bengaluru,Tamil Nadu,https://subramanian.com/,10000,Enterprise,2024-01-16 02:31:00
+88,Bawa-Ben,E-commerce,Bengaluru,Madhya Pradesh,https://www.keer.org/,500,Free,2024-01-31 01:52:00
+89,"Suri, Shah and Kadakia",Manufacturing,Chennai,Gujarat,http://chatterjee.net/,500,Basic,2024-04-13 21:21:00
+90,Wagle-Gulati,Manufacturing,Nagpur,Bihar,https://gola-sagar.com/,50,Basic,2024-05-07 20:51:00
+91,Chahal PLC,Consulting,Kochi,Uttar Pradesh,https://bhat.net/,500,Free,2024-05-13 00:08:00
+92,Tripathi-Varty,Healthcare,Lucknow,Uttar Pradesh,http://www.madan.net/,10000,Free,2024-06-25 03:56:00
+93,Taneja Ltd,Healthcare,Surat,Tamil Nadu,http://agate.com/,5000,Premium,2024-03-06 17:41:00
+94,Iyer Ltd,Edtech,Nagpur,Bihar,https://more.com/,100,Premium,2024-11-26 13:21:00
+95,Setty-Chaudhary,Edtech,Patna,Telangana,https://www.arora.org/,5000,Free,2024-07-04 12:11:00
+96,"Kale, Goyal and Manne",SaaS,Bhopal,Andhra Pradesh,http://balay.org/,100,Free,2024-05-12 00:14:00
+97,"Buch, Sharaf and Kar",E-commerce,Patna,West Bengal,http://kant.com/,1000,Premium,2024-10-20 07:38:00
+98,"Karan, Aggarwal and Varty",SaaS,Bhopal,Madhya Pradesh,https://www.kumar-srinivasan.net/,100,Free,2024-07-23 21:19:00
+99,Balakrishnan Group,Edtech,Pune,West Bengal,http://www.ganesh.info/,10,Premium,2024-05-14 14:02:00
+100,"Zacharia, Sankaran and Brahmbhatt",Logistics,Jaipur,Haryana,http://www.choudhury-thakur.com/,100,Basic,2024-07-22 11:32:00
+101,Gaba-Mand,Healthcare,Vadodara,West Bengal,https://barad.biz/,10000,Premium,2024-01-06 02:35:00
+102,"Bose, Parekh and Dhar",SaaS,Indore,Andhra Pradesh,http://www.sheth.net/,5000,Premium,2024-03-25 14:03:00
+103,"Parikh, Chhabra and Sandhu",E-commerce,Ahmedabad,Punjab,https://chhabra.com/,1000,Free,2024-03-16 16:28:00
+104,Pradhan LLC,Fintech,Bhopal,Andhra Pradesh,https://www.shukla.biz/,5000,Basic,2024-05-18 20:41:00
+105,Dada Ltd,E-commerce,Ahmedabad,Maharashtra,http://www.ramachandran.com/,50,Premium,2024-11-13 22:42:00
+106,Pillai-Chanda,SaaS,Ahmedabad,Punjab,http://www.kale.biz/,100,Free,2024-03-31 08:03:00
+107,"Palla, Sinha and Muni",Edtech,Vadodara,Haryana,http://khalsa.com/,10000,Free,2024-10-01 00:19:00
+108,"Luthra, Pau and Thakkar",Gaming,Coimbatore,Punjab,http://batta.com/,500,Premium,2024-11-17 19:45:00
+109,Brahmbhatt PLC,Consulting,Vadodara,Maharashtra,http://www.hari-som.com/,1000,Premium,2024-07-24 06:56:00
+110,Chowdhury-Chander,E-commerce,Pune,Uttar Pradesh,http://www.jha.com/,50,Free,2024-08-26 03:07:00
+111,Dua-Kaul,Logistics,Surat,Punjab,https://www.bansal-rajagopal.info/,500,Free,2024-10-01 02:21:00
+112,"Menon, Ghosh and Palla",Gaming,Hyderabad,Bihar,http://www.dutta.biz/,500,Free,2024-09-07 06:24:00
+113,Mallick-Talwar,SaaS,Bengaluru,Telangana,https://www.sankaran.com/,5000,Basic,2024-09-10 06:04:00
+114,Prabhakar-Pandya,E-commerce,Mumbai,Kerala,http://www.nigam-kar.com/,5000,Enterprise,2024-02-08 18:44:00
+115,"Manda, Dutt and Jani",Fintech,Indore,Rajasthan,https://www.sarkar-samra.info/,500,Premium,2024-03-02 13:10:00
+116,Dass-Ganesh,E-commerce,Indore,Madhya Pradesh,https://borah-tailor.com/,5000,Basic,2024-10-22 20:46:00
+117,"Sarraf, Arora and Mall",Gaming,Kochi,Haryana,https://dhar.com/,500,Free,2024-02-08 16:08:00
+118,"Bassi, Parsa and Sane",Edtech,Lucknow,Uttar Pradesh,https://www.mani-sengupta.net/,1000,Enterprise,2024-11-18 05:08:00
+119,Prashad LLC,E-commerce,Kochi,Rajasthan,http://rao.com/,5000,Enterprise,2024-10-09 13:28:00
+120,Vaidya-Sunder,Software,Surat,Delhi,http://www.sangha.com/,500,Premium,2024-02-17 20:17:00
+121,Rai-Oza,Consulting,Patna,Gujarat,http://chanda.com/,500,Basic,2024-06-19 14:34:00
+122,Goswami-Kumer,Logistics,Pune,Telangana,http://www.bajaj-lal.com/,100,Enterprise,2024-11-01 16:03:00
+123,"Shroff, Bhat and Vohra",Software,Vadodara,Telangana,https://www.vala.net/,100,Premium,2024-04-24 14:15:00
+124,"Pingle, Pandey and Thakkar",E-commerce,Chandigarh,Tamil Nadu,http://nagi-lall.net/,50,Enterprise,2024-09-01 03:04:00
+125,Prakash-Sen,Logistics,Chandigarh,Punjab,https://palla.com/,50,Premium,2024-02-03 17:07:00
+126,Bhardwaj Ltd,Manufacturing,Chandigarh,Delhi,https://www.wagle-ganesh.info/,500,Free,2024-11-05 00:28:00
+127,Raval-Varma,Software,Nagpur,Uttar Pradesh,https://wable.info/,500,Basic,2024-12-07 19:12:00
+128,"Sankar, Srivastava and Golla",Fintech,Kolkata,Delhi,https://www.vaidya.com/,10000,Premium,2024-06-01 10:15:00
+129,"Ahluwalia, Raval and Sarna",Consulting,Kolkata,Telangana,https://chokshi.com/,500,Premium,2024-03-23 11:20:00
+130,"Dutt, Mander and Sachar",Software,Ahmedabad,Gujarat,https://www.dubey.com/,50,Free,2024-03-30 23:05:00
+131,Sarna Inc,Software,Hyderabad,Karnataka,http://www.din.com/,100,Enterprise,2024-12-23 12:28:00
+132,Borah-Sunder,Logistics,Vadodara,Delhi,https://peri.com/,100,Basic,2024-12-08 19:22:00
+133,Korpal Group,Manufacturing,Surat,Uttar Pradesh,http://www.bahri.com/,10,Free,2024-12-25 15:00:00
+134,Mahal-Chokshi,Logistics,Nagpur,Punjab,https://www.mani.com/,5000,Premium,2024-07-08 17:12:00
+135,Tailor-Narang,Edtech,Delhi,Delhi,http://kapadia.org/,100,Premium,2024-04-20 10:19:00
+136,Baral-Bobal,Logistics,Indore,Andhra Pradesh,http://gupta.com/,10000,Free,2024-07-21 15:39:00
+137,"Sundaram, Bala and Sharaf",Consulting,Coimbatore,West Bengal,http://shanker-bhandari.net/,10000,Enterprise,2024-04-27 13:32:00
+138,Soni-Kaur,Gaming,Ahmedabad,Rajasthan,https://www.cherian.info/,5000,Premium,2024-06-02 21:19:00
+139,Gara-Swaminathan,E-commerce,Patna,Punjab,https://chad.com/,10,Free,2024-07-25 06:48:00
+140,Savant-Singhal,Edtech,Nagpur,Bihar,https://www.shere.com/,500,Premium,2024-10-16 04:40:00
+141,"Kale, Deo and Prabhakar",Software,Indore,Bihar,https://bora.com/,5000,Premium,2024-05-20 04:55:00
+142,Vyas LLC,Manufacturing,Lucknow,Karnataka,http://ahuja.com/,1000,Basic,2024-03-12 02:05:00
+143,Chaudhry Inc,Manufacturing,Pune,Tamil Nadu,http://www.dada.biz/,500,Free,2024-04-18 20:48:00
+144,"Kamdar, Barman and Nagar",Logistics,Delhi,Rajasthan,http://www.bose.com/,1000,Basic,2024-10-04 05:03:00
+145,"Radhakrishnan, Hayre and Luthra",Manufacturing,Patna,Kerala,http://www.sheth-sarin.org/,50,Basic,2024-03-09 03:06:00
+146,"Sood, Bhattacharyya and Baral",Edtech,Mumbai,Telangana,http://mody.biz/,1000,Free,2024-10-30 19:32:00
+147,Gola PLC,Healthcare,Patna,Andhra Pradesh,http://www.choudhury-raj.com/,10000,Enterprise,2024-01-21 03:23:00
+148,Narayan PLC,Software,Bhopal,Madhya Pradesh,https://www.sehgal-dhingra.com/,100,Enterprise,2024-09-07 13:05:00
+149,Sundaram Inc,Gaming,Visakhapatnam,Andhra Pradesh,http://mitra-ramakrishnan.com/,10,Premium,2024-07-17 16:02:00
+150,Banik-Dugar,Healthcare,Delhi,Tamil Nadu,https://www.chacko.com/,5000,Enterprise,2024-01-16 00:55:00
+151,Vohra-Bedi,Logistics,Jaipur,Bihar,https://narasimhan-agate.com/,500,Basic,2024-02-10 22:49:00
+152,Dhar-Krishnamurthy,Healthcare,Hyderabad,Bihar,http://konda.com/,10000,Enterprise,2024-04-18 07:26:00
+153,D’Alia Ltd,Software,Bhopal,Uttar Pradesh,https://thakur-savant.info/,100,Free,2024-02-22 23:56:00
+154,Hari and Sons,Fintech,Hyderabad,Haryana,http://www.rattan.com/,100,Free,2024-06-19 19:40:00
+155,"De, Atwal and Keer",Manufacturing,Chennai,Madhya Pradesh,http://sandal-shere.com/,10,Premium,2024-08-30 19:47:00
+156,Vasa-Ganesh,Fintech,Vadodara,Rajasthan,http://apte.org/,10000,Enterprise,2024-11-14 21:03:00
+157,Bassi LLC,Manufacturing,Bengaluru,Telangana,https://www.raju.biz/,500,Free,2024-09-07 20:26:00
+158,Sarkar-Ghosh,Logistics,Patna,Karnataka,https://www.dugar.org/,10,Enterprise,2024-07-07 18:19:00
+159,"Boase, Barman and Kurian",Consulting,Kolkata,Andhra Pradesh,https://www.mishra-narang.com/,500,Free,2024-10-18 00:56:00
+160,Thakkar-Lanka,Fintech,Nagpur,Bihar,https://sidhu-shenoy.com/,1000,Free,2024-02-12 10:57:00
+161,Seshadri Inc,Healthcare,Nagpur,Maharashtra,https://www.ganesh-shroff.net/,1000,Free,2024-04-17 19:19:00
+162,"Kakar, Ghosh and Verma",Logistics,Kolkata,West Bengal,https://www.ghose.biz/,100,Premium,2024-09-09 06:08:00
+163,Nagi-Kurian,Software,Mumbai,Bihar,https://www.mody-mann.biz/,1000,Basic,2024-02-29 11:12:00
+164,"Mody, Oommen and Maharaj",Logistics,Kolkata,Andhra Pradesh,http://www.balan.com/,5000,Enterprise,2024-01-15 11:14:00
+165,Kaur-Rajagopalan,Edtech,Bhopal,Rajasthan,https://memon.net/,5000,Free,2024-06-06 21:35:00
+166,"Gera, Kale and Deshpande",Consulting,Visakhapatnam,West Bengal,http://konda-kamdar.com/,5000,Premium,2024-10-03 00:55:00
+167,Sahni-Varma,E-commerce,Vadodara,Uttar Pradesh,http://www.sagar.com/,10,Free,2024-05-21 17:56:00
+168,Dixit-Ahluwalia,Logistics,Chandigarh,Gujarat,http://www.jaggi.info/,10,Basic,2024-10-18 23:13:00
+169,"Ranganathan, Bora and Brahmbhatt",Edtech,Lucknow,Maharashtra,https://anand-chaudhary.com/,10000,Free,2024-11-22 14:48:00
+170,Contractor Inc,E-commerce,Hyderabad,Delhi,https://www.rai.com/,5000,Basic,2024-07-08 06:36:00
+171,Kohli-Mahajan,Fintech,Mumbai,Telangana,http://www.parmar.info/,1000,Basic,2024-10-23 02:44:00
+172,"Ravel, Nazareth and Barad",Gaming,Indore,Uttar Pradesh,http://sen.com/,500,Basic,2024-11-15 21:23:00
+173,Pillay Group,Edtech,Bengaluru,Punjab,http://www.bhatt-barad.org/,10000,Free,2024-09-15 12:33:00
+174,"Chanda, Bhatia and Balasubramanian",Software,Jaipur,Kerala,https://aurora.com/,50,Basic,2024-03-14 18:00:00
+175,Sura-Kar,Software,Coimbatore,West Bengal,http://www.prashad.org/,5000,Basic,2024-03-14 10:49:00
+176,Dhingra-Sekhon,Consulting,Chandigarh,Uttar Pradesh,https://www.anand.biz/,1000,Premium,2024-11-07 22:52:00
+177,Gala Group,Consulting,Delhi,Telangana,https://kara.com/,500,Free,2024-08-19 15:13:00
+178,Buch Ltd,Fintech,Chennai,Maharashtra,http://karnik-thakur.info/,100,Enterprise,2024-10-11 13:36:00
+179,Majumdar Inc,E-commerce,Coimbatore,Gujarat,https://www.manne-desai.org/,50,Basic,2024-08-21 08:33:00
+180,Balasubramanian Group,SaaS,Visakhapatnam,Delhi,https://manda.net/,10000,Free,2024-01-12 23:37:00
+181,"Jaggi, Toor and Bhatnagar",Logistics,Hyderabad,Haryana,https://desai-zachariah.org/,100,Free,2024-01-30 23:04:00
+182,Mukhopadhyay-Behl,Consulting,Hyderabad,Telangana,https://som.net/,5000,Premium,2024-07-16 02:31:00
+183,"Master, Suresh and Nayar",Software,Mumbai,Maharashtra,http://mody.org/,100,Basic,2024-07-02 09:46:00
+184,Gokhale-Grover,Fintech,Chennai,West Bengal,https://merchant-bala.com/,50,Basic,2024-09-16 03:00:00
+185,Das Inc,Manufacturing,Lucknow,West Bengal,http://www.ratta-dani.com/,100,Free,2024-06-16 07:44:00
+186,Sehgal-Vyas,Manufacturing,Indore,Karnataka,https://joshi-balay.com/,100,Premium,2024-08-08 02:17:00
+187,Rai-Rajagopalan,E-commerce,Hyderabad,Haryana,http://goda.org/,50,Basic,2024-12-20 23:36:00
+188,Khurana-Anand,Consulting,Surat,Maharashtra,http://www.pal.org/,10,Enterprise,2024-01-30 19:12:00
+189,Goswami-Pingle,Edtech,Hyderabad,Gujarat,https://www.sura-kamdar.com/,50,Basic,2024-02-25 15:51:00
+190,Parmer and Sons,Gaming,Hyderabad,Delhi,https://suri.com/,10,Premium,2024-06-06 16:14:00
+191,Dada Inc,Edtech,Jaipur,Andhra Pradesh,https://swaminathan.com/,5000,Free,2024-07-26 23:21:00
+192,Hayre-Sabharwal,Edtech,Nagpur,Bihar,http://goda.com/,10,Free,2024-07-17 13:45:00
+193,Sanghvi-More,Manufacturing,Lucknow,Punjab,https://www.tandon.info/,10,Enterprise,2024-11-22 01:00:00
+194,Kashyap LLC,Fintech,Bengaluru,Karnataka,http://varghese.com/,5000,Free,2024-12-22 00:07:00
+195,Yohannan-Ghosh,Gaming,Surat,Madhya Pradesh,https://sule.org/,10000,Free,2024-07-07 20:24:00
+196,Mand-Issac,SaaS,Ahmedabad,Karnataka,http://www.butala-dube.com/,50,Basic,2024-11-27 06:24:00
+197,"Dhaliwal, Salvi and Walla",Consulting,Lucknow,Delhi,https://sodhi.com/,100,Free,2024-05-24 12:57:00
+198,Murty and Sons,Edtech,Pune,Andhra Pradesh,https://batta.org/,1000,Free,2024-09-06 08:42:00
+199,Pandya-Banik,Manufacturing,Delhi,Gujarat,https://chawla.biz/,50,Basic,2024-10-19 20:00:00
+200,"Narayan, Maharaj and Manne",Logistics,Vadodara,Gujarat,http://khalsa-jha.com/,10,Basic,2024-05-18 05:33:00
+201,Chahal LLC,Fintech,Nagpur,Punjab,https://balakrishnan-garde.biz/,50,Free,2024-06-18 14:31:00
+202,"Dass, Chaudhary and Vasa",Edtech,Bengaluru,Maharashtra,http://anne.com/,5000,Basic,2024-04-04 14:18:00
+203,Kashyap Ltd,Fintech,Delhi,Bihar,https://www.nanda.org/,100,Basic,2024-06-28 23:29:00
+204,"Chakraborty, Sane and Pandya",Manufacturing,Coimbatore,Kerala,https://www.bhatia.com/,10000,Premium,2024-02-13 11:21:00
+205,"Varma, Sarma and Brar",Logistics,Bengaluru,Punjab,https://nagy.com/,100,Basic,2024-07-07 05:39:00
+206,Agrawal Group,Gaming,Jaipur,Telangana,https://seshadri.com/,5000,Free,2024-03-11 03:30:00
+207,Memon Group,Healthcare,Chennai,Punjab,https://www.kade.com/,100,Free,2024-09-25 15:59:00
+208,Gill LLC,Edtech,Patna,Punjab,http://www.sant.com/,10,Basic,2024-01-12 04:39:00
+209,Pandit-Sheth,Fintech,Surat,Karnataka,https://setty.com/,500,Free,2024-02-24 20:41:00
+210,Bajaj-Shan,Healthcare,Jaipur,Karnataka,https://basu-raju.org/,10,Free,2024-06-20 15:33:00
+211,"Parikh, Bahl and Varma",Fintech,Ahmedabad,Delhi,https://www.bumb-batta.biz/,100,Free,2024-07-13 04:46:00
+212,"Rout, Pradhan and Pal",Logistics,Ahmedabad,Maharashtra,http://www.kumar-taneja.com/,50,Free,2024-03-11 08:54:00
+213,Lad Inc,Fintech,Ahmedabad,Maharashtra,http://lad.org/,10,Free,2024-04-17 02:18:00
+214,Venkatesh-Mander,Gaming,Lucknow,Bihar,http://rama.com/,100,Free,2024-05-24 07:29:00
+215,Dugal Inc,SaaS,Coimbatore,West Bengal,https://www.kalita-wali.net/,10000,Basic,2024-07-09 10:42:00
+216,Kale Ltd,Manufacturing,Chennai,Kerala,http://chandran.org/,50,Premium,2024-08-30 00:42:00
+217,"Kannan, Cherian and Warrior",Edtech,Nagpur,Maharashtra,https://www.sachdev.com/,5000,Free,2024-08-26 12:39:00
+218,Vohra Inc,SaaS,Vadodara,Madhya Pradesh,https://sama-anand.com/,5000,Enterprise,2024-08-18 22:11:00
+219,"Balay, Venkatesh and Sankar",Logistics,Indore,West Bengal,https://dass.com/,1000,Basic,2024-06-05 02:04:00
+220,Chadha-Nath,Healthcare,Bhopal,Maharashtra,http://www.uppal.biz/,10000,Basic,2024-08-10 09:39:00
+221,Nazareth-Buch,Manufacturing,Indore,Uttar Pradesh,https://brahmbhatt.com/,50,Premium,2024-12-27 12:12:00
+222,"Sharma, Mann and Korpal",Healthcare,Patna,Rajasthan,http://www.devan-suresh.biz/,1000,Free,2024-01-21 14:07:00
+223,Padmanabhan LLC,Fintech,Vadodara,Bihar,http://pingle-bhatnagar.com/,100,Basic,2024-01-25 21:49:00
+224,"Datta, Nagi and Sarkar",Logistics,Pune,Karnataka,https://rajagopal.org/,10,Free,2024-03-14 15:52:00
+225,Shah and Sons,Software,Lucknow,Karnataka,https://www.krishnamurthy-warrior.com/,50,Enterprise,2024-07-08 18:46:00
+226,Gera-Warrior,Healthcare,Ahmedabad,West Bengal,http://www.dara-kaur.com/,5000,Enterprise,2024-04-17 17:05:00
+227,Guha and Sons,E-commerce,Ahmedabad,Telangana,https://solanki.org/,10,Basic,2024-02-08 13:25:00
+228,Tiwari-Sastry,Manufacturing,Kochi,Tamil Nadu,https://merchant-sangha.com/,5000,Free,2024-07-30 18:31:00
+229,Kulkarni-Yohannan,Software,Kochi,Delhi,http://www.suresh.com/,10,Basic,2024-09-26 22:37:00
+230,Narayan LLC,Logistics,Bengaluru,Andhra Pradesh,https://baral-panchal.com/,10,Free,2024-09-09 17:57:00
+231,Bhattacharyya LLC,SaaS,Chennai,Telangana,http://www.raghavan-prakash.com/,1000,Free,2024-04-10 15:07:00
+232,"Sagar, Naidu and Sahota",Logistics,Bhopal,Haryana,https://www.swaminathan.info/,1000,Basic,2024-04-03 12:19:00
+233,Brar-Kari,Edtech,Kolkata,Rajasthan,https://www.nori.com/,10000,Free,2024-06-03 10:51:00
+234,"Venkataraman, Kothari and Lall",Consulting,Visakhapatnam,Kerala,http://www.pillay-shanker.com/,100,Premium,2024-10-24 06:28:00
+235,"Sehgal, Sama and Raja",Fintech,Jaipur,Uttar Pradesh,https://basak.info/,5000,Basic,2024-06-26 00:33:00
+236,"Bawa, Keer and Kaul",Software,Bhopal,West Bengal,http://sur-sha.com/,5000,Basic,2024-02-03 02:56:00
+237,Chandran-Bandi,SaaS,Coimbatore,Tamil Nadu,https://www.singh.net/,5000,Free,2024-01-26 01:09:00
+238,Bhakta Inc,SaaS,Jaipur,Andhra Pradesh,http://korpal.net/,1000,Basic,2024-03-28 08:19:00
+239,Sood Ltd,Healthcare,Surat,Madhya Pradesh,http://deshmukh.com/,10000,Free,2024-07-18 13:03:00
+240,Apte Group,E-commerce,Lucknow,Punjab,https://sarin-parsa.com/,10000,Free,2024-08-22 03:07:00
+241,"Loke, Soman and Trivedi",Consulting,Coimbatore,Delhi,https://vala.net/,500,Free,2024-03-27 23:31:00
+242,"Swamy, Parekh and Shroff",SaaS,Ahmedabad,Tamil Nadu,https://www.master.com/,10000,Basic,2024-05-27 18:26:00
+243,Memon-Saha,SaaS,Coimbatore,Kerala,http://www.goel-kar.org/,100,Free,2024-03-05 14:57:00
+244,Char-Bail,Healthcare,Ahmedabad,West Bengal,http://www.varughese-rao.biz/,5000,Basic,2024-11-23 16:53:00
+245,"Sandal, Vohra and Mitra",Consulting,Hyderabad,Gujarat,http://www.karnik.biz/,500,Basic,2024-05-25 03:52:00
+246,Bhasin-Kari,Healthcare,Chandigarh,Tamil Nadu,http://lal.com/,5000,Premium,2024-11-20 11:21:00
+247,Ganguly-Baral,SaaS,Vadodara,Uttar Pradesh,https://chandran-kapoor.com/,5000,Premium,2024-08-23 19:50:00
+248,Gokhale-Mandal,Software,Kochi,Haryana,https://bera-kothari.org/,500,Basic,2024-06-07 20:40:00
+249,Bobal-Balasubramanian,Logistics,Chandigarh,Telangana,https://www.sridhar.com/,10,Enterprise,2024-02-06 15:12:00
+250,Vig Group,Fintech,Jaipur,Delhi,https://dhar.org/,50,Basic,2024-06-28 18:11:00
+251,Sabharwal-Swaminathan,Fintech,Pune,Madhya Pradesh,https://www.hayre.com/,5000,Basic,2024-07-14 14:44:00
+252,"Nagi, Raval and Bir",Edtech,Jaipur,Maharashtra,https://www.padmanabhan.com/,100,Free,2024-11-26 20:10:00
+253,"Vala, Halder and Modi",Logistics,Hyderabad,Uttar Pradesh,https://www.gokhale.com/,500,Free,2024-09-29 11:27:00
+254,"Narula, Basak and Muni",Logistics,Chennai,Haryana,http://www.mammen.info/,5000,Basic,2024-03-20 23:17:00
+255,Kale Group,Healthcare,Surat,Tamil Nadu,https://www.swaminathan.com/,50,Basic,2024-03-10 04:01:00
+256,Brahmbhatt and Sons,Edtech,Chennai,Maharashtra,https://www.bhatnagar-master.info/,100,Free,2024-08-02 09:57:00
+257,Vala PLC,Manufacturing,Indore,Maharashtra,https://borde.info/,500,Free,2024-06-23 05:45:00
+258,"Menon, Dhaliwal and Goel",Software,Hyderabad,Kerala,http://www.talwar.info/,100,Basic,2024-08-02 01:39:00
+259,Deol-Buch,Gaming,Surat,Telangana,https://www.nazareth-bahri.info/,500,Free,2024-01-18 01:36:00
+260,"Sama, Keer and Buch",Healthcare,Pune,Delhi,http://www.bhasin-maharaj.org/,5000,Basic,2024-07-18 23:53:00
+261,Buch-Saini,Manufacturing,Kolkata,Andhra Pradesh,https://www.randhawa.info/,50,Free,2024-01-01 13:46:00
+262,Majumdar LLC,Logistics,Delhi,Rajasthan,https://www.nadig-wali.biz/,1000,Free,2024-11-17 03:43:00
+263,"Sarin, Gaba and Kala",Logistics,Visakhapatnam,Punjab,https://sen.info/,100,Free,2024-06-28 04:13:00
+264,Gokhale Inc,Gaming,Jaipur,Madhya Pradesh,http://www.raghavan-sridhar.com/,100,Free,2024-01-14 01:50:00
+265,"Suri, Apte and Agarwal",Edtech,Delhi,Punjab,http://www.sarna.com/,1000,Free,2024-07-25 23:02:00
+266,Nayar-Goswami,E-commerce,Delhi,Andhra Pradesh,https://acharya.com/,500,Free,2024-04-05 03:53:00
+267,Taneja PLC,Logistics,Hyderabad,Kerala,http://sampath-oak.org/,10000,Basic,2024-03-04 19:24:00
+268,Chahal-Zachariah,SaaS,Patna,Andhra Pradesh,https://vaidya.org/,50,Premium,2024-07-27 00:21:00
+269,"Hari, Gokhale and Amble",Consulting,Nagpur,Gujarat,http://www.radhakrishnan.biz/,50,Free,2024-05-18 21:50:00
+270,"Sinha, Bal and Jhaveri",Healthcare,Jaipur,Haryana,https://swaminathan-wali.com/,50,Free,2024-09-10 01:57:00
+271,Narang-Sule,E-commerce,Kolkata,Delhi,https://agrawal.com/,10000,Basic,2024-08-21 14:10:00
+272,Sahota-Mani,Edtech,Chennai,Punjab,http://www.choudhury.com/,500,Free,2024-11-01 10:58:00
+273,Pal Group,Consulting,Patna,Telangana,https://www.borra-devi.com/,5000,Basic,2024-05-30 05:34:00
+274,Ramaswamy-Mohan,Gaming,Delhi,Delhi,http://aggarwal.com/,500,Premium,2024-12-19 20:30:00
+275,"Sawhney, Kata and Chaudhari",Consulting,Surat,Telangana,https://www.samra.com/,1000,Premium,2024-09-21 01:07:00
+276,"Kulkarni, Swamy and Sarma",Fintech,Bengaluru,Andhra Pradesh,https://www.doshi.net/,50,Free,2024-06-28 05:43:00
+277,Srivastava Inc,Manufacturing,Chennai,Telangana,http://www.kumer.net/,1000,Free,2024-03-25 04:13:00
+278,"Wable, Sangha and Mahajan",SaaS,Kochi,Gujarat,http://khatri.org/,10,Free,2024-09-25 00:25:00
+279,Kapur PLC,Healthcare,Pune,Tamil Nadu,http://www.hayre.info/,100,Basic,2024-11-08 12:35:00
+280,Vala-Kade,E-commerce,Nagpur,Maharashtra,https://www.varghese-das.info/,100,Premium,2024-12-31 05:26:00
+281,Saraf PLC,Fintech,Indore,Kerala,http://gole-dhar.com/,5000,Free,2024-11-19 09:08:00
+282,Barad-Swaminathan,SaaS,Patna,Telangana,http://swaminathan.com/,50,Basic,2024-10-19 15:03:00
+283,Virk Inc,Edtech,Hyderabad,Haryana,https://raval.com/,100,Basic,2024-02-09 23:24:00
+284,Goda-Panchal,Manufacturing,Delhi,Tamil Nadu,http://dube-dube.biz/,500,Basic,2024-02-07 01:09:00
+285,"Saraf, Goyal and Warrior",Manufacturing,Nagpur,West Bengal,http://www.raval-sarraf.info/,10000,Basic,2024-07-06 08:18:00
+286,"Sawhney, Yohannan and Sachdev",Fintech,Patna,Kerala,https://www.subramaniam.com/,10,Premium,2024-05-15 06:31:00
+287,"Bath, Parmer and Sarma",SaaS,Delhi,Karnataka,https://kari.com/,1000,Basic,2024-08-22 01:21:00
+288,Sunder LLC,Software,Kolkata,Gujarat,http://kunda.biz/,500,Premium,2024-03-27 07:28:00
+289,Bhakta Ltd,Edtech,Jaipur,Rajasthan,http://www.mammen.info/,5000,Free,2024-06-15 12:00:00
+290,Guha-Ramachandran,E-commerce,Visakhapatnam,Andhra Pradesh,https://www.yadav.org/,100,Premium,2024-02-13 18:37:00
+291,"Rege, Ramaswamy and Bumb",Software,Indore,Gujarat,http://www.mitra.com/,10000,Free,2024-04-30 05:55:00
+292,Sodhi-Gopal,Edtech,Indore,Uttar Pradesh,https://jani-pall.info/,1000,Free,2024-02-29 02:52:00
+293,Ranganathan Ltd,SaaS,Coimbatore,Gujarat,https://www.shroff.net/,10,Free,2024-11-04 22:10:00
+294,"Mistry, Karan and Trivedi",SaaS,Pune,Andhra Pradesh,https://www.vaidya.biz/,1000,Free,2024-11-01 09:08:00
+295,"Dyal, Loyal and Munshi",Edtech,Chennai,Haryana,http://loke.com/,10000,Basic,2024-06-27 07:34:00
+296,Thakur-Sibal,E-commerce,Bengaluru,Punjab,http://sura.com/,500,Free,2024-09-01 12:05:00
+297,Nagy-Keer,SaaS,Indore,Gujarat,https://ramanathan.info/,5000,Basic,2024-03-22 21:16:00
+298,Saxena-Shan,Logistics,Coimbatore,Haryana,http://www.dhaliwal.biz/,10000,Basic,2024-04-30 13:27:00
+299,Radhakrishnan-Chad,Software,Kochi,Madhya Pradesh,https://www.bandi.com/,1000,Free,2024-12-05 09:03:00
+300,Apte-Deshpande,Consulting,Kolkata,Kerala,https://bhasin.org/,10000,Premium,2024-08-29 16:13:00
